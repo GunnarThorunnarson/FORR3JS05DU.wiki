@@ -1,2 +1,3 @@
-Welcome to the FORR3JS05DU wiki! <br>
-Efni bætist við jafnóðum... (í vinnslu)
+#### Sjá Efnisyfirlit
+efni bætist við jafnt og þétt er líður á önnina.
+(Í vinnslu)
