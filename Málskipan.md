@@ -2,10 +2,9 @@
 1. Lesson 1: What is JavaScript
 1. Lesson 2: Data and variables 
 
-#### JavaScript Fundamentals
+#### JavaScript Fundamentals (https://javascript.info/first-steps)
 
 
-#### Tímaverkefni ()
-
-#### Gagnvirkar æfingar
+Tímaverkefni ()
+Gagnvirkar æfingar
 
