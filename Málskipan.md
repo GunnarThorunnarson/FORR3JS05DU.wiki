@@ -4,7 +4,7 @@
   * Lesson 1: What is JavaScript
   * Lesson 2: Data and variables 
 
-* [JavaScript Fundamentals](https://javascript.info/first-steps)
+* [JavaScript Fundamentals (geyma föllin)](https://javascript.info/first-steps)
 
 
 #### Tímaverkefni og æfingar 
