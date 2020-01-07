@@ -1,12 +1,9 @@
 ### Efnisyfirlit
 
-#### Málfræði
+#### ECMASCRIPT
 
-* [Málskipan]()
-* [Föll]()
-* [Objects]()
-* [Prototype]()
-* [Gagnaskipan]()
+* [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
+
 
 <!--
 ### Canvas
