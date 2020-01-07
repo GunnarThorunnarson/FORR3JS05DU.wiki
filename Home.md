@@ -1,3 +1,3 @@
-#### Sjá Efnisyfirlit
-efni bætist við jafnt og þétt er líður á önnina.
-(Í vinnslu)
+#### Alls konar efni og bjargir er viðkemur JavaScript
+Efni bætist við jafnt og þétt er líður á önnina. 
+
