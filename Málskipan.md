@@ -7,7 +7,7 @@
 * [JavaScript Fundamentals (geyma föllin)](https://javascript.info/first-steps)
 
 
-#### Tímaverkefni og æfingar 
+#### Tímaverkefni og æfingar (væntanlegt)
 * verkefni frá kennara - lausnir 
 * Gagnvirkar æfingar
 
