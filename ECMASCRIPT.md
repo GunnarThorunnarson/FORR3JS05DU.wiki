@@ -1,5 +1,5 @@
 ### Spurningar og dæmi frá kennara
-#### [Svör og lausnir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ECMASCRIPT_lausnir)
+[Svör og lausnir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ECMASCRIPT_lausnir)
 
 #### Grunnatriði í málskipan
 1. Hvað er null og undefined?
