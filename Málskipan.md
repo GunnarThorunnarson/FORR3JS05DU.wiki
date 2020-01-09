@@ -8,5 +8,5 @@
 * [Eloquent JavaScript (vefbók með kóðadæmum)](https://eloquentjavascript.net/)
 #### Æfingar, spurningar og lausnir
 * [spurningar, dæmi og lausnir frá kennara](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ECMASCRIPT) 
-* [freeCodeCamp - gagnvirkar æfingar](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
-* [freeCodeCamp - gagnvirkar æfingar ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
+* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
+* [freeCodeCamp - ES6 (gagnvirkar æfingar )](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
