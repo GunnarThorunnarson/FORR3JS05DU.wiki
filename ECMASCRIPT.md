@@ -1,7 +1,7 @@
-## Spurningar og dæmi frá kennara
+### Spurningar og dæmi frá kennara
 #### [Svör og lausnir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ECMASCRIPT_lausnir)
 
-### Grunnatriði í málskipan
+#### Grunnatriði í málskipan
 1. Hvað er null og undefined?
 1. Hvað gerir 'use strict' í JavaScript kóða?
 1. Hver er munurinn á let, var og const?
@@ -13,4 +13,4 @@ while (x >= 1) {
     x = x - 1;
 }
   ```
-### Föll (væntanlegt)
+#### Föll (væntanlegt)
