@@ -1,9 +1,10 @@
 ### Efnisyfirlit
 
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
-* [Bækur og æfingar]()
 
 <!--
+* [Bækur og æfingar]()
+
 ### Canvas
 
 ### DOM
