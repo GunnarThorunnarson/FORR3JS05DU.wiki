@@ -5,7 +5,7 @@
   * Lesson 2: Data and variables 
 * [JavaScript Fundamentals (vefur) - geyma föllin)](https://javascript.info/first-steps)
 * [MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-* _[Eloquent JavaScript (vefbók)](https://eloquentjavascript.net/)_
+
 
 #### Æfingar, spurningar og lausnir
 * [spurningar, dæmi og lausnir frá kennara](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ECMASCRIPT) 
