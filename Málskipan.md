@@ -6,7 +6,7 @@
 1. [JavaScript Fundamentals (geyma föllin; 14 - 17)](https://javascript.info/first-steps)
 
 #### Documentation
-[MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+* [MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 
 
 #### Málfræðiæfingar og spurningar
