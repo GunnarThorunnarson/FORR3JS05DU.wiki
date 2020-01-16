@@ -3,6 +3,11 @@
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
 * [Föll og keyrslur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-og-keyrslur)
 <!--
+
+* Objects
+* Class og Prototype
+* Málskipan II - Data types https://javascript.info/data-types
+* Föll II      - https://javascript.info/advanced-functions
 * [Bækur og æfingar]()
 
 ### Canvas
