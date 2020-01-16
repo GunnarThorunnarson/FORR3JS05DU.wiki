@@ -8,6 +8,8 @@
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 
 <!--
+1. [Advanced working with functions](https://javascript.info/advanced-functions)
+
 #### keyrslur, stafli og heap
 
 -->
