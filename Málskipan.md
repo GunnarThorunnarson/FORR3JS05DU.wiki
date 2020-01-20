@@ -4,11 +4,9 @@
    * Lesson 1: What is JavaScript
    * Lesson 2: Data and variables 
 
-
 1. [JavaScript Fundamentals (geyma föllin; 14 - 17)](https://javascript.info/first-steps)
-1. [Arrays](https://javascript.info/array)
 
-  
+
 #### Documentation
 * [MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 
