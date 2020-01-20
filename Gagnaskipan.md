@@ -9,6 +9,3 @@
 
 1. [MDN: Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
-#### Málfræðiæfingar og spurningar
-* [Æfingar og spurningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
-
