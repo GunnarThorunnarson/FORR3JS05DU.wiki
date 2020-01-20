@@ -1,8 +1,9 @@
+<!--
 #### Bækur
 
-* [You don´t know JavaScript (6 bækur)(]https://github.com/getify/You-Dont-Know-JS)
+* [You don´t know JavaScript (6 bækur)](https://github.com/getify/You-Dont-Know-JS)
 
-<!--
+
 ### Myndbönd
 
 
