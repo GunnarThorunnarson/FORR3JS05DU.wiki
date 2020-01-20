@@ -9,7 +9,3 @@
 
 #### Documentation
 * [MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-
-
-#### Málfræðiæfingar og spurningar
-* [Æfingar og spurningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
