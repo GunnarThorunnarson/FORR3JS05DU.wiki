@@ -6,6 +6,7 @@
    * Lesson 6: Arrays
 
 1. [JavaScript Fundamentals (geyma föllin; 14 - 17)](https://javascript.info/first-steps)
+1. [Arrays](https://javascript.info/array)
 
   
 #### Documentation
