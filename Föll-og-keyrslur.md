@@ -7,6 +7,11 @@
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 
+
+#### Málfræðiæfingar og spurningar
+* [Æfingar og spurningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
+
+
 <!--
 1. [Advanced working with functions](https://javascript.info/advanced-functions)
 
