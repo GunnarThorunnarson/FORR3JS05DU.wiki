@@ -6,12 +6,12 @@
 * [Föll og keyrslur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-og-keyrslur)
 * [Arrays](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnaskipan)
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
+* [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
 
 #### Námsefni 
 
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Æfingar og spurningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
-* [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
 <!--
 
 * Objects
