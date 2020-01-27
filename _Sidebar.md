@@ -11,7 +11,7 @@
 
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Æfingar og spurningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
-
+* [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
 <!--
 
 * Objects
