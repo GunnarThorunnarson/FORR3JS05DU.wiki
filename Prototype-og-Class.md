@@ -1,5 +1,5 @@
-<!--
-##### Prototype og Class
+
+##### Prototype og Class (í vinnslu)
 
 Bjargir:
 * [A Beginner's Guide to JavaScript's Prototype (myndband og grein)](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
@@ -13,4 +13,3 @@ Bjargir:
 * [The Definitive guide to Object-Oriented JavaScript (myndband)](http://www.objectplayground.com/) 
 
 
--->
