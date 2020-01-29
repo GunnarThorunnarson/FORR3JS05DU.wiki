@@ -28,7 +28,6 @@ console.log(age);
 
 #### Föll (væntanlegt)
 
-#### Objects (í vinnslu)
-* [Objects: Verkefni og lausnir]() 
+* [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Objects_lausnir.md) 
 
 #### Prototype og class (í vinnslu)
