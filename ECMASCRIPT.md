@@ -1,4 +1,4 @@
-### Spurningar og dæmi frá kennara
+### Spurningar, verkefni og lausnir frá kennara
 
 * [Grunnatriði í málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/malskipan.md)
 * Föll (í vinnslu)
