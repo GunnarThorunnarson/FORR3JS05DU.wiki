@@ -1,5 +1,5 @@
 ### Spurningar og dæmi frá kennara
-[Svör og lausnir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ECMASCRIPT_lausnir)
+[Svör og lausnir (ekki allt)](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ECMASCRIPT_lausnir)
 
 #### Grunnatriði í málskipan
 
@@ -27,3 +27,8 @@ console.log(age);
 
 
 #### Föll (væntanlegt)
+
+#### Objects (í vinnslu)
+* [Objects: Verkefni og lausnir]() 
+
+#### Prototype og class (í vinnslu)
