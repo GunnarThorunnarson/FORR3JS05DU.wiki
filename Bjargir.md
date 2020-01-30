@@ -6,6 +6,10 @@
 
 * [The Modern JavaScript Tutorial](https://javascript.info/)
 
+#### JavaScript (myndrænar skýringar)
+
+* [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
+
 #### Documentation
 
 * [MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
