@@ -4,7 +4,7 @@
    * Lesson 5: Functions
 
 1. [JavaScript Fundamentals (kafli: 14 - 17)](https://javascript.info/first-steps)
-
+1. [Hoisting](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 
 
