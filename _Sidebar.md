@@ -1,4 +1,6 @@
 ### Efnisyfirlit
+#### Verkefni
+* [Verkefni 1 (væntanlegt)](#)
 
 #### Málfræði
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
