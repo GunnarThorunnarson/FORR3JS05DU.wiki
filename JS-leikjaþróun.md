@@ -1,4 +1,4 @@
-### Leikjaþróun með JavaScript
+#### Leikjaþróun með JavaScript
 
 * [Game development](https://developer.mozilla.org/en-US/docs/Games)
 
