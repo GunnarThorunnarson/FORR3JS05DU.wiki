@@ -10,9 +10,8 @@
 * [Málfræðifingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
 
 #### Námsefni 
-
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
-
+* [Canvas]()
 <!--
 
 
