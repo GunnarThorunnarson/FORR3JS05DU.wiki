@@ -7,18 +7,14 @@
 * [Arrays](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnaskipan)
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
 * [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
+* [Málfræðifingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
 
 #### Námsefni 
 
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
-* [Æfingar og spurningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
+
 <!--
 
-* Objects
-* Class og Prototype
-* Málskipan II - Data types https://javascript.info/data-types
-* Föll II      - https://javascript.info/advanced-functions
-* [Bækur og æfingar]()
 
 ### Canvas
 
