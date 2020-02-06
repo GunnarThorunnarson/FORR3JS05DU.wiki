@@ -10,8 +10,8 @@
 * [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
 * [Málfræðifingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
 
-#### Námsefni 
-* [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
+#### Ýmis viðfangsefni
+* [Námsefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 * [JS leikjaþróun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JS-leikja%C3%BEr%C3%B3un)
 <!--
