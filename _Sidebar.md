@@ -1,7 +1,6 @@
 ### Efnisyfirlit
 
 #### Málfræði
-
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
 * [Föll og keyrslur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-og-keyrslur)
 * [Arrays](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnaskipan)
@@ -15,13 +14,8 @@
 * [JS leikjaþróun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JS-leikja%C3%BEr%C3%B3un)
 <!--
 
-
-### Canvas
-
-### DOM
-
-### Events
-
-### UI Components
+DOM
+Events
+UI Components
 -->
 
