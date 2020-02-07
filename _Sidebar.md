@@ -8,7 +8,7 @@
 * [Arrays](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnaskipan)
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
 * [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
-* [Málfræðifingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
+* [Málfræðiæfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
 
 #### Ýmis viðfangsefni
 * [Námsefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
