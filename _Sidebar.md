@@ -5,7 +5,7 @@
 #### Efnistök 
 * [Námsefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-* [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JS-leikja%C3%BEr%C3%B3un-og-hermun)
+* [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
 
 <!--
 DOM
