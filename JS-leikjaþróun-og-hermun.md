@@ -1,4 +1,4 @@
-### Hermun (e. simulation)
+## Hermun (e. simulation)
 
 * [Object building practice](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)
 * [Khan Academy: Natural Simulations](https://www.khanacademy.org/computing/computer-programming/programming-natural-simulations)
@@ -6,7 +6,7 @@
 * [Project: Electronic Life](https://eloquentjavascript.net/2nd_edition/07_elife.html)
 
 
-### Leikjaþróun með JavaScript
+## Leikjaþróun 
 
 * [Game development](https://developer.mozilla.org/en-US/docs/Games)
 
