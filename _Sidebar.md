@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 #### Verkefni
-* [Verkefni 1 (15%)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni1.md)
+* [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni1.md)
 
 #### Efnistök 
 * [Námsefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
