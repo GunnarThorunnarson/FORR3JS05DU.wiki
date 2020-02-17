@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 #### Verkefni
-* [Verkefni 1 (væntanlegt)](#)
+* [Verkefni 1 (15%)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni1.md)
 
 #### Málfræði
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
