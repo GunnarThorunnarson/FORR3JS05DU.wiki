@@ -8,7 +8,7 @@
 
 ### Sýnidæmi
 * [Whitespace](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Whitespace#The_issue)
-* [NodeList og HTMLCollection:]()
+* [NodeList og HTMLCollection](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/DOMinterfaces%2Chtml)
 
 
 -->
