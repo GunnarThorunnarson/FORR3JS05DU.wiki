@@ -32,6 +32,8 @@
     Day 27:	Click and Drag to scroll
     Day 30: 	Whack a mole game (textContent, setTimeout, click)
 
+* [Making webpages interactive with events (KhanAcademy)](https://www.khanacademy.org/computing/computer-programming/html-css-js/html-js-dom-events/v/making-webpages-interactive-with-events)
+
 #### Kóðasýnidæmi
 * [Samanburður á Event Listeners](https://codepen.io/anon/pen/BWLwbN)
 * [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
@@ -40,8 +42,8 @@
 * [Event loop (smelltu nokkrum sinnum)](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)
 
 #### Myndbönd
-* [Call Stack & Event Loop - myndband](https://www.youtube.com/watch?v=mk0lu9MKBto)
+* [Call Stack & Event Loop](https://www.youtube.com/watch?v=mk0lu9MKBto)
 * [this og bind() aðferðin](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e)
-* [Myndband:  Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
-* [Making webpages interactive with events (KhanAcademy)](https://www.khanacademy.org/computing/computer-programming/html-css-js/html-js-dom-events/v/making-webpages-interactive-with-events)
+* [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
+
 -->
