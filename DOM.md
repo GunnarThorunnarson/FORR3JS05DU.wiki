@@ -20,7 +20,7 @@
 
 ## Tímaæfingar: DOM Queries 
 
-   1. DOM tré: Teiknaðu upp einfalda vefsíðu sem inniheldur fyrirsögn og lista og merktu inn heitin.
+   1. DOM tré: Teiknaðu upp einfalda vefsíðu sem inniheldur fyrirsögn og lista og merktu inn e. data types.
    1. Prófaðu og skoðaðu einfalda vefsíðu með [Live DOM Viewer](http://software.hixie.ch/utilities/js/live-dom-viewer/) einfalda vefsíðu 
    1. Prófaðu [Web deveolper og console](https://javascript.info/dom-nodes#see-it-for-yourself) með DOM í huga.
    1. Skoðaðu dæmin og lausnir, sjá Tasks neðst í kaflanum: https://javascript.info/dom-navigation
