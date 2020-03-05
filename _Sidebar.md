@@ -6,9 +6,8 @@
 * [Námsefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 * [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
-
+* [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 <!--
-DOM
 Events
 UI Components
 -->
