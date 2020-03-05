@@ -2,7 +2,6 @@
 
 ### Lesefni
 * [MDN: Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
-   * [HTML DOM API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API)
 * [Document](https://javascript.info/document)
 
 ### Ýmsar vefgreinar
