@@ -22,12 +22,11 @@
    1. Prófaðu og skoðaðu einfalda vefsíðu með [Live DOM Viewer](http://software.hixie.ch/utilities/js/live-dom-viewer/) einfalda vefsíðu 
    1. Prófaðu [Web deveolper og console](https://javascript.info/dom-nodes#see-it-for-yourself) með DOM í huga.
    1. Skoðaðu dæmin og lausnir, sjá Tasks neðst í kaflanum: https://javascript.info/dom-navigation
-   1. Skoðaðu [DOM Query sýnidæmin[(http://javascriptbook.com/code/c05/) (notaðu webdeveloper til að sjá virkni)
+   1. Skoðaðu [DOM Query sýnidæmin](http://javascriptbook.com/code/c05/) (notaðu webdeveloper til að sjá virkni)
 
 <!--
 ## Tímaæfingar: DOM Manipulation 
    1. [7 Javascript Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
-   1. []()
 
      4. Attributes and properties: https://javascript.info/dom-attributes-and-properties
      5. Modifying the document: https://javascript.info/modifying-document
