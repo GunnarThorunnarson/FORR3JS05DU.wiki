@@ -3,7 +3,7 @@
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni1.md)
 
 #### Efnistök 
-* [Námsefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
+* [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 * [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
