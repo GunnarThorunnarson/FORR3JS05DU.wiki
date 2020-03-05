@@ -1,6 +1,8 @@
 <!--
 ## DOM
+
 #### Bjargir
+
 * [MDN: Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
 * [MDN: The HTML DOM API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API)
 * [Document: Manipulate a web-page using JavaScrip](https://javascript.info/document)
@@ -12,6 +14,7 @@
 * [NodeList og HTMLCollection](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/DOMinterfaces%2Chtml)
 
 ## Events
+
 #### Bjargir
 * [MDN: Event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 * [Callback](#)
