@@ -1,4 +1,4 @@
-## Bjargir
+### Bjargir
 
 * [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 * [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
