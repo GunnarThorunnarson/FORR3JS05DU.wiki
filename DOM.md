@@ -19,7 +19,6 @@
 
 ## Sýnidæmi og æfingar
 
-   1. DOM tré: Teiknaðu upp einfalda vefsíðu sem inniheldur fyrirsögn og lista og merktu inn e. data types.
    1. Prófaðu [Live DOM Viewer](http://software.hixie.ch/utilities/js/live-dom-viewer/).
    1. Skoðaðu [sýnidæmin](http://javascriptbook.com/code/c05/) (notaðu web developer í vafra til að sjá JS virkni)
    1. Skoðaðu dæmin og lausnir, sjá Tasks neðst í kaflanum: 
