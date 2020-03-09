@@ -17,22 +17,13 @@
 * [Whitespace](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Whitespace#The_issue)
 * [NodeList og HTMLCollection](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/DOMinterfaces%2Chtml)
 
-## Tímaæfingar: DOM Queries 
+## Sýnidæmi og æfingar
 
    1. DOM tré: Teiknaðu upp einfalda vefsíðu sem inniheldur fyrirsögn og lista og merktu inn e. data types.
-   1. Prófaðu og skoðaðu einfalda vefsíðu með [Live DOM Viewer](http://software.hixie.ch/utilities/js/live-dom-viewer/) einfalda vefsíðu 
-   1. Prófaðu [Web deveolper og console](https://javascript.info/dom-nodes#see-it-for-yourself) með DOM í huga.
-   1. Skoðaðu dæmin og lausnir, sjá Tasks neðst í kaflanum: https://javascript.info/dom-navigation
-   1. Skoðaðu [DOM Query sýnidæmin](http://javascriptbook.com/code/c05/) (notaðu webdeveloper til að sjá virkni)
-
-<!--
-## Tímaæfingar: DOM Manipulation 
-   1. [7 Javascript Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
-
-     4. Attributes and properties: https://javascript.info/dom-attributes-and-properties
-     5. Modifying the document: https://javascript.info/modifying-document
-     6. Styles and classes: https://javascript.info/styles-and-classes
-     7. Element size and scrolling: https://javascript.info/size-and-scroll
-     8. Coordinates: https://javascript.info/coordinates
-
--->
+   1. Prófaðu [Live DOM Viewer](http://software.hixie.ch/utilities/js/live-dom-viewer/).
+   1. Skoðaðu [sýnidæmin](http://javascriptbook.com/code/c05/) (notaðu web developer í vafra til að sjá JS virkni)
+   1. Skoðaðu dæmin og lausnir, sjá Tasks neðst í kaflanum: 
+       1. https://javascript.info/dom-navigation
+       1. Attributes and properties: https://javascript.info/dom-attributes-and-properties
+       1. Modifying the document: https://javascript.info/modifying-document
+       1. Styles and classes: https://javascript.info/styles-and-classes
