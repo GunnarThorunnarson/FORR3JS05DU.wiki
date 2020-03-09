@@ -7,10 +7,7 @@
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 * [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
-<!--
-Events
-UI Components
--->
+* [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
 #### Málfræði
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
