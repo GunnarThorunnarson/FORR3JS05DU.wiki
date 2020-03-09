@@ -1,8 +1,8 @@
 ### Bjargir
-
 * [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 * [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
 * [JavaScript30: DOM og EVENTS tutorials (myndbönd)](https://javascript30.com/)
+
     - Day 1:	Drum kit  (keyCode, data attribute)
     - Day 10:	Form (multiple checkboxes, click)
     - Day 12:	Key sequence detection (keyboard)
