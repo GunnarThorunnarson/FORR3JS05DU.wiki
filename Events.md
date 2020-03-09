@@ -31,6 +31,3 @@
 * [Margir Event Handlers (StopPropagation)](http://codepen.io/anon/pen/OpRjzE)
 * [Event Delegation  (Event listener á parent element)](http://codepen.io/gunnith/pen/MyjQbm?editors=1010)
 * [Event loop (smelltu nokkrum sinnum)](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)
-
-
--->
