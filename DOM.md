@@ -17,12 +17,12 @@
 * [Whitespace](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Whitespace#The_issue)
 * [NodeList og HTMLCollection](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/DOMinterfaces%2Chtml)
 
-## Sýnidæmi og æfingar
+### Sýnidæmi og æfingar
 
    1. Prófaðu [Live DOM Viewer](http://software.hixie.ch/utilities/js/live-dom-viewer/).
    1. Skoðaðu [sýnidæmin](http://javascriptbook.com/code/c05/) (notaðu web developer í vafra til að sjá JS virkni)
    1. Skoðaðu dæmin og lausnir, sjá Tasks neðst í kaflanum: 
-       1. https://javascript.info/dom-navigation
+       1. Walking the DOM https://javascript.info/dom-navigation
        1. Attributes and properties: https://javascript.info/dom-attributes-and-properties
        1. Modifying the document: https://javascript.info/modifying-document
        1. Styles and classes: https://javascript.info/styles-and-classes
