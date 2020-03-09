@@ -26,8 +26,8 @@
 -->
 
 ### Kóðasýnidæmi
-* [Samanburður á Event Listeners](https://codepen.io/anon/pen/BWLwbN)
-* [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
-* [Margir Event Handlers (StopPropagation)](http://codepen.io/anon/pen/OpRjzE)
-* [Event Delegation  (Event listener á parent element)](http://codepen.io/gunnith/pen/MyjQbm?editors=1010)
-* [Event loop (smelltu nokkrum sinnum)](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)
+1. [Samanburður á Event Listeners](https://codepen.io/anon/pen/BWLwbN)
+1. [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
+1. [Margir Event Handlers (StopPropagation)](http://codepen.io/anon/pen/OpRjzE)
+1. [Event Delegation  (Event listener á parent element)](http://codepen.io/gunnith/pen/MyjQbm?editors=1010)
+1. [Event loop (smelltu nokkrum sinnum)](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)
