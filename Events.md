@@ -1,6 +1,6 @@
 <!--
 
-### Bjargir
+## Bjargir
 * [MDN: Event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 * [Callback](#)
 * [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
@@ -29,11 +29,9 @@
 * [Event Delegation  (Event listener á parent element)](http://codepen.io/gunnith/pen/MyjQbm?editors=1010)
 * [Event loop (smelltu nokkrum sinnum)](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)
 
-### Myndbönd
+### Event Loop, this og binding (myndbönd)
 * [Call Stack & Event Loop](https://www.youtube.com/watch?v=mk0lu9MKBto)
 * [this og bind() aðferðin](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e)
 * [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
 
-### Æfingar 
-* 
 -->
