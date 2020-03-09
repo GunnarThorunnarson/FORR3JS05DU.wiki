@@ -1,7 +1,7 @@
 ### Bjargir
-* [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
-* [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
-* [JavaScript30: DOM og EVENTS tutorials (myndbönd)](https://javascript30.com/)
+- [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
+- [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
+- [JavaScript30: DOM og EVENTS tutorials (myndbönd)](https://javascript30.com/)
 
     - Day 1:	Drum kit  (keyCode, data attribute)
     - Day 10:	Form (multiple checkboxes, click)
@@ -16,10 +16,10 @@
     - Day 27:	Click and Drag to scroll
     - Day 30: 	Whack a mole game (textContent, setTimeout, click)
 
-* [Call Stack & Event Loop](https://www.youtube.com/watch?v=mk0lu9MKBto)
-* [Using bind() in javascript](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e)
-* [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
-* [MDN:Event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
+- [Call Stack & Event Loop](https://www.youtube.com/watch?v=mk0lu9MKBto)
+- [Using bind() in javascript](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e)
+- [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
+- [MDN:Event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 
 <!--
 * [Making webpages interactive with events (KhanAcademy)](https://www.khanacademy.org/computing/computer-programming/html-css-js/html-js-dom-events/v/making-webpages-interactive-with-events)
