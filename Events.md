@@ -16,7 +16,7 @@
     - Day 27:	Click and Drag to scroll
     - Day 30: 	Whack a mole game (textContent, setTimeout, click)
 
-- [Call Stack & Event Loop](https://www.youtube.com/watch?v=mk0lu9MKBto)
+- [Call Stack & Event Loop](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)
 - [Using bind() in javascript](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e)
 - [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
 - [MDN:Event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
@@ -30,4 +30,4 @@
 1. [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
 1. [Margir Event Handlers (StopPropagation)](http://codepen.io/anon/pen/OpRjzE)
 1. [Event Delegation  (Event listener á parent element)](http://codepen.io/gunnith/pen/MyjQbm?editors=1010)
-1. [Event loop (smelltu nokkrum sinnum)](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)
+
