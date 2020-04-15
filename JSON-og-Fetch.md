@@ -5,7 +5,6 @@
 
 ### Fetch 
 [Fetching data from the server](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data) (vefgrein).
-
 #### Kóðasýnidæmi
 
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
