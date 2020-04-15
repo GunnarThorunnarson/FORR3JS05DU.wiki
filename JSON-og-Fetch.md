@@ -1,7 +1,7 @@
 ### JSON
 - [JSON og Stringify og Parse aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/1_JSON_stingify_parse.js)
-
 - Sýndiæmi: [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/2_JSON_EXAMPLES.json)
+- [JSON Lint validator](https://jsonlint.com/)
 
 ### Fetch og JSON
 1. Sýnidæmi: [Fetch og promise](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/synidaemi.fetch_promise_json.html)
