@@ -11,9 +11,8 @@
 * [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 * [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-<!--
-* [Gagnaskipan](#)
--->
+* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+
 
 #### Málfræði
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
