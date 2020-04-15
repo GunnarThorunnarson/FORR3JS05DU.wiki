@@ -4,7 +4,10 @@
 - [JSON Lint validator](https://jsonlint.com/)
 
 ### Fetch og JSON
-1. Myndband: [Day 6: AJAX Type Ahead](https://courses.wesbos.com/account/access/5bb3548d0d84587c7c882dea/view/194130156)
+Fetching data from the server
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
+
+1. Myndband: [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/
 1. Sýnidæmi: [Fetch og promise](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/synidaemi.fetch_promise_json.html)
 1. Sýnidæmi: [Að birta JSON gögn með for lykkju](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/forlykkja.html)
 1. Sýnidæmi: [Að færa JSON gögn í fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/nyttfylki.html)
