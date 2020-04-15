@@ -4,7 +4,7 @@
 - [JSON Lint validator](https://jsonlint.com/)
 
 ### Fetch og JSON
-Fetching data from the server
+Fetching data from the server (vefgrein) <br>
 https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
 
 1. Myndband: [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/
