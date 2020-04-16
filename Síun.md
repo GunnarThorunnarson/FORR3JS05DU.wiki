@@ -5,7 +5,7 @@
 
 * Að búa til lista eða töflu í JavaScript skrá, í hvert skipti sem skilyrði t.d. slider gildi breytist frá notanda 
 * Að lesa/skanna html síðuna , bæta svo við eða fjarlægja fremstu og/eða öftustu raðir í lista eða töflu með JavaScript. 
-* Að búa til lista item (li) eða töfluröð fyrir hverja gagnafærslu og nota show/hide með style.display í CSS. DOM óbreytt.
+* Að búa til lista item (li) eða töfluröð fyrir hverja gagnafærslu og nota show/hide með style.display í CSS.
   - Við notum 1 x fylki fyrir gögn (notum einnig fyrir síun)
   - Við notum 1 x fylki fyrir framsetningu (gögn + html)
   - berum saman gildi sem er lesið úr slider við gildi úr array (gögn) í JavaScript.
