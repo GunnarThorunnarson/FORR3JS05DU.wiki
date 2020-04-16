@@ -1,5 +1,5 @@
 
-## Að sía (filter) útfrá skilyrðum (gögn) og birta upplýsingar með html/css?
+### Að sía (filter) útfrá skilyrðum (gögn) og birta upplýsingar (gögn og html/css)?
 
 **Hugsanlegar lausnir:**
 
@@ -20,7 +20,7 @@
    3. [Dynamically Filtering an Array](http://javascriptbook.com/code/c12/dynamic-filter.html)
 
 
-## Tutorials: Filter og sorting 
+### Tutorials: Filter og sorting 
 
 - [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
 
