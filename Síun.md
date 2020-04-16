@@ -1,13 +1,11 @@
 
-### Að sía (filter) útfrá skilyrðum (gögn) og birta upplýsingar (gögn og html/css)?
+### Að sía (filter) útfrá skilyrðum (gögn) og birta upplýsingar (gögn og html/css) á vefsíðu
 
 **Hugsanlegar lausnir:**
 
-* Að búa til lista eða töflu hvert skipti sem td. slider gildi breytist. DOM Manipulate aðgerðir eru dýrar
-
-* Að lesa html skrá og bæta við / fjarlægja fremstu og/eða aftöstu raðir í lista eða töflu í JavaScript. DOM fyrispurnir og DOM Manipulate aðgerðir
-
-* Að búa til lista item (li) eða töfluröð fyrir hverja færslu. og nota show/hide með t.d. style.display. DOM óbreytt
+* Að búa til lista eða töflu í JavaScript skrá, í hvert skipti sem skilyrði t.d. slider gildi breytist frá notanda 
+* Að lesa/skanna html síðuna , bæta svo við eða fjarlægja fremstu og/eða öftustu raðir í lista eða töflu með JavaScript. 
+* Að búa til lista item (li) eða töfluröð fyrir hverja gagnafærslu og nota show/hide með style.display í CSS. DOM óbreytt.
 
    - Við notum 1 x fylki fyrir gögn (notum einnig fyrir síun)
    - Við notum 1 x fylki fyrir framsetningu (gögn + html)  
