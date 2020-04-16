@@ -7,10 +7,9 @@
 * Að lesa/skanna html síðuna , bæta svo við eða fjarlægja fremstu og/eða öftustu raðir í lista eða töflu með JavaScript. 
 * Að búa til lista item (li) eða töfluröð fyrir hverja gagnafærslu og nota show/hide með style.display í CSS. DOM óbreytt.
   - Við notum 1 x fylki fyrir gögn (notum einnig fyrir síun)
-  - Við notum 1 x fylki fyrir framsetningu (gögn + html)  
+  - Við notum 1 x fylki fyrir framsetningu (gögn + html)
   - berum saman gildi sem er lesið úr slider við gildi úr array (gögn) í JavaScript.
   - birtum (display í css) listaröð eða töfluröð (búum ekki til aftur) sem uppfyllir skilyrðin.
-	
      Sýnidæmi með jQuery:
      1. [Static Filtering of Data Using forEach()](http://javascriptbook.com/code/c12/filter-foreach.html)
      2. [Static Filtering of Data Using filter()](http://javascriptbook.com/code/c12/filter-filter.html) 
