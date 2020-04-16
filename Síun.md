@@ -13,6 +13,7 @@
 3. [Dynamically Filtering an Array](http://javascriptbook.com/code/c12/dynamic-filter.html)
 
 <br>
+
 ### Hvernig getum við unnið með sliderUI og síun?
 
 **Hugsanlegar lausnir:**
