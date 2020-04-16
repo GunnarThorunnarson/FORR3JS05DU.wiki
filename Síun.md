@@ -14,7 +14,7 @@
 
 <br>
 
-### Hvernig getum við unnið með síun og t.d. sliderUI?
+## Hvernig getum við unnið með síun og t.d. sliderUI?
 
 **Hugsanlegar lausnir:**
 
