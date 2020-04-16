@@ -1,5 +1,5 @@
 
-## Hvernig vinnum við með síu (filtering) og birtingu  gagna með html og css?
+## Að sía (filter) útfrá skilyrðum (gögn) og birta upplýsingar með html/css?
 
 **Hugsanlegar lausnir:**
 
