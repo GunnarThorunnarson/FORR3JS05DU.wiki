@@ -14,10 +14,10 @@
    - berum saman gildi sem er lesið úr slider við gildi úr array (gögn) í JavaScript.
    - birtum (display í css) listaröð eða töfluröð (búum ekki til aftur) úr framsetningarfylki sem uppfyllir skilyrðin.
 	
-   **Sýnidæmi með jQuery:**
-   1. [Static Filtering of Data Using forEach()](http://javascriptbook.com/code/c12/filter-foreach.html)
-   2. [Static Filtering of Data Using filter()](http://javascriptbook.com/code/c12/filter-filter.html) 
-   3. [Dynamically Filtering an Array](http://javascriptbook.com/code/c12/dynamic-filter.html)
+     Sýnidæmi með jQuery:
+     1. [Static Filtering of Data Using forEach()](http://javascriptbook.com/code/c12/filter-foreach.html)
+     2. [Static Filtering of Data Using filter()](http://javascriptbook.com/code/c12/filter-filter.html) 
+     3. [Dynamically Filtering an Array](http://javascriptbook.com/code/c12/dynamic-filter.html)
 
 
 ### Tutorials: Filter og sorting 
