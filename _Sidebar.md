@@ -12,7 +12,7 @@
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 * [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 * [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-
+* [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 
 #### Málfræði
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
