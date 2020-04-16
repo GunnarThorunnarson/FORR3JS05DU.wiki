@@ -1,5 +1,5 @@
 
-## Hvernig vinnum við með síu (filtering) og birtingu (t.d. inntaksaðgerð frá notanda)?
+## Hvernig vinnum við með síu (filtering) og birtingu  gagna með html og css?
 
 **Hugsanlegar lausnir:**
 
