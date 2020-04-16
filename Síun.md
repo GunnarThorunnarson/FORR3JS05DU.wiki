@@ -12,7 +12,7 @@
 2. [Static Filtering of Data Using filter()](http://javascriptbook.com/code/c12/filter-filter.html) 
 3. [Dynamically Filtering an Array](http://javascriptbook.com/code/c12/dynamic-filter.html)
 
-
+<br>
 ### Hvernig getum við unnið með sliderUI og síun?
 
 **Hugsanlegar lausnir:**
