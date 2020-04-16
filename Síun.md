@@ -9,7 +9,7 @@
   - Við notum 1 x fylki fyrir gögn (notum einnig fyrir síun)
   - Við notum 1 x fylki fyrir framsetningu (gögn + html)  
   - berum saman gildi sem er lesið úr slider við gildi úr array (gögn) í JavaScript.
-  - birtum (display í css) listaröð eða töfluröð (búum ekki til aftur) úr framsetningarfylki sem uppfyllir skilyrðin.
+  - birtum (display í css) listaröð eða töfluröð (búum ekki til aftur) sem uppfyllir skilyrðin.
 	
      Sýnidæmi með jQuery:
      1. [Static Filtering of Data Using forEach()](http://javascriptbook.com/code/c12/filter-foreach.html)
