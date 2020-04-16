@@ -13,7 +13,7 @@
 3. [Dynamically Filtering an Array](http://javascriptbook.com/code/c12/dynamic-filter.html)
 
 
-## Hvernig getum við unnið með síun og inntak frá notanda t.d. með slider?
+### Hvernig getum við unnið með síun og inntak frá notanda t.d. með slider?
 
 **Hugsanlegar lausnir:**
 
@@ -24,7 +24,7 @@
 * Að búa til lista item (li) eða töfluröð fyrir hverja færslu. og nota show/hide með t.d. style.display. DOM óbreytt
 
 
-## Tutorials: Filter og sorting 
+### Tutorials: Filter og sorting 
 
 - [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
 
