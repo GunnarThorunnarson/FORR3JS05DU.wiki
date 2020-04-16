@@ -1,14 +1,3 @@
-## Hvernig getum við unnið með sliderUI og síun (filtering)?
-
-### Hugsanlegar lausnir:
-
-* Að búa til lista eða töflu hvert skipti sem slider gildi breytist. DOM Manipulate aðgerðir eru dýrar
-
-* Að lesa html skrá og bæta við / fjarlægja fremstu og/eða aftöstu raðir í lista eða töflu í JavaScript. DOM fyrispurnir og DOM Manipulate aðgerðir
-
-* Að búa til lista item (li) eða töfluröð fyrir hverja færslu. og nota show/hide með t.d. style.display. DOM óbreytt
-
-
 ## Hvernig vinnum við með síu (filtering)?
 
 ### Ein hugsanleg lausn:
@@ -22,3 +11,15 @@
 1. [Static Filtering of Data Using forEach()](http://javascriptbook.com/code/c12/filter-foreach.html)
 2. [Static Filtering of Data Using filter()](http://javascriptbook.com/code/c12/filter-filter.html) 
 3. [Dynamically Filtering an Array](http://javascriptbook.com/code/c12/dynamic-filter.html)
+
+
+## Hvernig getum við unnið með sliderUI og síun?
+
+### Hugsanlegar lausnir:
+
+* Að búa til lista eða töflu hvert skipti sem slider gildi breytist. DOM Manipulate aðgerðir eru dýrar
+
+* Að lesa html skrá og bæta við / fjarlægja fremstu og/eða aftöstu raðir í lista eða töflu í JavaScript. DOM fyrispurnir og DOM Manipulate aðgerðir
+
+* Að búa til lista item (li) eða töfluröð fyrir hverja færslu. og nota show/hide með t.d. style.display. DOM óbreytt
+
