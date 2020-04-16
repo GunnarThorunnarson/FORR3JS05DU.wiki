@@ -1,12 +1,4 @@
-## Hvernig getum við unnið með sliderUI?
-
-### Undirbúningur:
-
-1. Skilja Array með objecta
-2. Skilja Array og array aðferðir
-3. Rifja upp að búa til HTML lista eða töflu
-4. læra á UISlider safn
-5. Fara yfir DOM manipulation aðferðir.
+## Hvernig getum við unnið með sliderUI og síun (filtering)?
 
 ### Hugsanlegar lausnir:
 
@@ -19,7 +11,7 @@
 
 ## Hvernig vinnum við með síu (filtering)?
 
-### Ein hugsanleg leið:
+### Ein hugsanleg lausn:
 
 - Við notum 1 x fylki fyrir gögn 
 - Við notum 1 x fylki fyrir framsetningu (html og css template) 
