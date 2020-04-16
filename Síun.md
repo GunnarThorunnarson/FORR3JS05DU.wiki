@@ -14,7 +14,7 @@
 
 <br>
 
-### Hvernig getum við unnið með sliderUI og síun?
+### Hvernig getum við unnið með síun og t.d. sliderUI?
 
 **Hugsanlegar lausnir:**
 
@@ -25,7 +25,7 @@
 * Að búa til lista item (li) eða töfluröð fyrir hverja færslu. og nota show/hide með t.d. style.display. DOM óbreytt
 
 
-### Kóðasýnidæmi
+## Tutorials: Filter og sorting 
 
 - [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
 
