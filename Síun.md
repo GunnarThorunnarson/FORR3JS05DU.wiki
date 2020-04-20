@@ -1,5 +1,5 @@
 
-### Að sía (filter) útfrá skilyrðum (gögn) og birta upplýsingar (gögn og html/css) á vefsíðu
+### Að sía (filter) útfrá skilyrðum (gögn) og birta gögn + html/css.
 
 **Hugsanlegar lausnir:**
 
