@@ -15,10 +15,10 @@
 * [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 
 #### Málfræði
+* [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
 * [Föll og keyrslur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-og-keyrslur)
 * [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
 * [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
-* [Málfræðiæfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/%C3%86fingar-og-spurningar)
-* [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
+
