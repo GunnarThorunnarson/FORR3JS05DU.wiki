@@ -1,4 +1,4 @@
-# JavaScrippt Málfræði (e. syntax)
+# JavaScript Málfræði (e. syntax)
 
 ## Myndbönd
 1. [Scrimba:Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript)
