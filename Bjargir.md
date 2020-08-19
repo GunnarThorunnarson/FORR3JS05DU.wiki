@@ -4,14 +4,14 @@
 * [Udacity: myndbönd og gagnvirkar æfingar](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
 
 ## Scrimba: Gagnvirk myndbönd 
-* [Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript)
-* [Introduction to JavaScript: Interactive ](https://scrimba.com/course/gintrotojavascript)
-* [Learn modern JavaScript](https://scrimba.com/course/ges6)
+1. [Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript)
+1. [Introduction to JavaScript: Interactive ](https://scrimba.com/course/gintrotojavascript)
+2. [Learn modern JavaScript](https://scrimba.com/course/ges6)
 
-#### líka hægt að sjá á youtube [Learn JavaScript - Full Course for Beginners - youtube](https://www.youtube.com/watch?v=PkZNo7MFNFg)
-#### gagnvirkar æfingar sjá freeCodeCamp's: 
-https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/
-https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/
+**Gagnvirkar æfingar sjá freeCodeCamp's:**
+- https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/
+- https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/
+*sömu ennslumyndbönd erá youtube [Learn JavaScript - Full Course for Beginners - youtube](https://www.youtube.com/watch?v=PkZNo7MFNFg)*
 
 
 ## Vefrit / bækur
