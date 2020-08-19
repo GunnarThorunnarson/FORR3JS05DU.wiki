@@ -1,6 +1,13 @@
+### JavaScrippt Málfræði (e. syntax)
+
+## Myndbönd
 * [Udacity: myndbönd og gagnvirkar æfingar](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
+* [Learn JavaScript - Full Course for Beginners](https://www.youtube.com/watch?v=PkZNo7MFNFg)
+
+## Vefrit / bækur
 * [The Modern JavaScript Tutorial](https://javascript.info/)
 * [MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+
 * [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 
 <!-- 
