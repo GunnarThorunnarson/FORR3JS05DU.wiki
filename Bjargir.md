@@ -8,17 +8,19 @@
 1. [Introduction to JavaScript: Interactive ](https://scrimba.com/course/gintrotojavascript)
 2. [Learn modern JavaScript](https://scrimba.com/course/ges6)
 
-**Gagnvirkar æfingar sjá freeCodeCamp's:**
+###Gagnvirkar æfingar sjá freeCodeCamp's:
 - https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/
 - https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/
 - *sömu kennslumyndbönd eru á youtube [Learn JavaScript - Full Course for Beginners - youtube](https://www.youtube.com/watch?v=PkZNo7MFNFg)*
 
+## Skýringarmyndbönd
+* [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 
 ## Vefrit / bækur
 * [The Modern JavaScript Tutorial](https://javascript.info/)
 * [MDN: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+* [Eloquent JavaScript](https://eloquentjavascript.net/)
 
-* [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 
 <!-- 
 
