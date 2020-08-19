@@ -5,15 +5,6 @@
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni4.md)
 
-#### Efnistök 
-
-* [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-* [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
-* [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
-* [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-* [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
-
 #### Málfræði
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 * [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan)
@@ -22,3 +13,11 @@
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
 * [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
 
+
+#### Efnistök 
+* [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+* [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
+* [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
+* [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+* [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
