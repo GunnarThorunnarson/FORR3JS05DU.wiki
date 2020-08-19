@@ -1,12 +1,17 @@
 # JavaScrippt Málfræði (e. syntax)
 
 ## Myndbönd
-* [Udacity: myndbönd og gagnvirkar æfingar](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
 * [Scrimba:Introduction to JavaScript: Interactive ](https://scrimba.com/course/gintrotojavascript)
 * [Scrimba:Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript)
 * [Scrimba:Learn modern JavaScript](https://scrimba.com/course/ges6)
-  * [Learn JavaScript - Full Course for Beginners - youtube engar auglýsingar](https://www.youtube.com/watch?v=PkZNo7MFNFg)
+
+* [Udacity: myndbönd og gagnvirkar æfingar](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
 * [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
+
+<!--
+
+  * [Learn JavaScript - Full Course for Beginners - youtube engar auglýsingar](https://www.youtube.com/watch?v=PkZNo7MFNFg)
+-->
 
 ## Gagnvirkar æfingar
 
