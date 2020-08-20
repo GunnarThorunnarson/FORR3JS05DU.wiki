@@ -1,9 +1,11 @@
 ### Efnisyfirlit
 #### Verkefni
+<!--
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni4.md)
+-->
 
 #### Málfræði
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
@@ -16,7 +18,7 @@
 
 #### Efnistök 
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-* [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun)
+<!-- * [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun) -->
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 * [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 * [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
