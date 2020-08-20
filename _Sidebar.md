@@ -15,7 +15,6 @@
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
 * [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
 
-
 #### Efnistök 
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
