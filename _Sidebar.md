@@ -18,8 +18,9 @@
 
 #### Efnistök 
 * [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-<!-- * [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun) -->
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 * [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 * [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 * [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
+
+<!-- * [Hermun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Hermun) -->
