@@ -5,7 +5,7 @@
 
 ---
 
-Fylgdu Beau Carnes í _Learn Basic JavaScript_ myndböndunum  og gerðu gagnvirkar æfingarnar í _Introduction to JavaScript_ í _freeCodeCamp_: 
+Fylgdu Beau Carnes í _Learn Basic JavaScript_ myndböndunum  og gerðu gagnvirkar æfingarnar í _Introduction to JavaScript_ í freeCodeCamp: 
 
 1. 0:00:00 Introduction
 1. 0:01:24 Running JavaScript
