@@ -2,6 +2,8 @@
 1. [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
 2. [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
+---
+
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 1.  Write Reusable JavaScript with Functions
