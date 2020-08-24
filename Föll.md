@@ -18,6 +18,6 @@ Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar 
 
 ---
 
-### Föll á mismunandi hátt (geyma)
+### Föll á mismunandi hátt (í vinnslu)
 
 * [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
