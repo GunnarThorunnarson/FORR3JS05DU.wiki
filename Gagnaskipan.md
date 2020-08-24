@@ -1,5 +1,5 @@
 
-### Gagnaskipan (geyma)
+### Gagnaskipan 
 JavaScript 30 [myndbönd](https://javascript30.com/)
 
 - Day 4:    Array Cardio Day 1 (23 mín)
