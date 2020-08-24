@@ -5,7 +5,7 @@
 
 ---
 
-### Annað stuðningsefni
+### Stuðningsefni
 
 - [Myndbönd: Udacity, Intro to JavaScript](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
    * Lesson 1: What is JavaScript
