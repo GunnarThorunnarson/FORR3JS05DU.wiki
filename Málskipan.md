@@ -4,10 +4,10 @@
    - [Líka á youtube](https://www.youtube.com/watch?v=PkZNo7MFNFg)
 2. [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
-#### Vika 1:
-Fylgdu Beau Carnes í Learn Basic Javascript og gerðu eftirfarandi gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp. 
 
-1. comments
+#### Fylgdu Beau Carnes í Learn Basic Javascript og gerðu eftirfarandi gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp: 
+
+1. Comment Your JavaScript Code
 2. data types & variables
 3. Storing Values with the Assignment Operator
 4. Initializing Variables with the Assignment Operator
@@ -19,19 +19,7 @@ Fylgdu Beau Carnes í Learn Basic Javascript og gerðu eftirfarandi gagnvirkar �
 10. Divide One Number by Another with JavaScript _(má sleppa)_
 11. Increment a Number with JavaScript 
 12. Decrement a Number with JavaScript
-13. 
-
-
-
-
-#### Vika 2:
-
-#### Vika 3:
-
-...
-word blanks
-
----
+13. Create Decimal Numbers with JavaScript
 
 ### Annað Stuðningsefni
 
