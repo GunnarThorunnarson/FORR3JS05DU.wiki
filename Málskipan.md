@@ -1,6 +1,5 @@
 ### Málskipan
-1. 
-[Scrimba:Learn basic JavaScript (myndbönd)](https://scrimba.com/course/gbasicjavascript)
+1. [Scrimba:Learn basic JavaScript (myndbönd)](https://scrimba.com/course/gbasicjavascript)
 
 2. [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
