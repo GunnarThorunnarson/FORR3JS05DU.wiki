@@ -1,4 +1,4 @@
-### Málskipan
+### Grunnatriðin í JavaScript
 
 1. [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
    - _eða á [youtube](https://www.youtube.com/watch?v=PkZNo7MFNFg)_
