@@ -3,7 +3,7 @@
 
 1. [Scrimba:Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript)
 2. [Scrimba:Learn modern JavaScript](https://scrimba.com/course/ges6)
-3. [Udacity: myndbönd og gagnvirkar æfingar](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
+3. [Udacity: myndbönd](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
 4. [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 
 ## Gagnvirkar æfingar
