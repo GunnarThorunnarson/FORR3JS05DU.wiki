@@ -1,6 +1,6 @@
 
-1. [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
-2. [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
+* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
+* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
 ---
 
@@ -20,4 +20,4 @@ Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar 
 
 ### Föll á mismunandi hátt (geyma)
 
-1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
+* [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
