@@ -1,3 +1,7 @@
+Í vinnslu
+
+**Objects**
+
 1:49:11 Build Objects
 1:50:46 Dot Notation
 1:51:33 Bracket Notation
@@ -11,6 +15,15 @@
 2:01:00 Nested Objects
 2:01:53 Nested Arrays
 2:03:06 Record Collection
+
+---
+
+Sjá Gagnaskipan líka.
+
+---
+
+**Statements**
+
 2:10:15 While Loops
 2:11:35 For Loops
 2:13:56 Odd Numbers With a For Loop
@@ -26,6 +39,12 @@
 2:32:36 parseInt Function with a Radix
 2:33:29 Ternary Operator
 2:34:57 Multiple Ternary Operators
+
+---
+
+**ES6**
+
+
 2:36:57 var vs let
 2:39:02 var vs let scopes
 2:41:32 const Keyword
@@ -46,9 +65,12 @@
 3:10:43 Simple Fields
 3:12:24 Declarative Functions
 
-#### Kennsluefni 
+
+#### Annað efni um Objects
+
 1. [Udacity: myndbönd og gagnvirkar æfingar](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
    * Lesson 7: Objects
+
 1. [JavaScript Fundamentals: Object](https://javascript.info/object)
 
 
