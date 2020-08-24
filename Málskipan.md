@@ -4,8 +4,9 @@
 2. Skráðu þig hjá freeCodeCamp, gerðu eftirfarandi gagnvirkar æfingar.
 [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
+---
 
-### Annað stuðningsefni
+#### Annað stuðningsefni
 
 - [Myndbönd: Udacity, Intro to JavaScript](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
    * Lesson 1: What is JavaScript
