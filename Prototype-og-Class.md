@@ -1,3 +1,12 @@
+3:12:56 class Syntax
+3:15:11 getters and setters
+3:20:25 import vs require
+3:22:33 export
+3:23:40 * to Import
+3:24:50 export default
+3:25:26 Import a Default Export
+
+---
 
 ### Prototype og Class (í vinnslu Haust 2020)
 
