@@ -4,8 +4,9 @@
    - [Líka á youtube](https://www.youtube.com/watch?v=PkZNo7MFNFg)
 2. [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
+---
 
-#### Fylgdu Beau Carnes í Learn Basic Javascript og gerðu eftirfarandi gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp: 
+Fylgdu Beau Carnes í Learn Basic Javascript og gerðu eftirfarandi gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp: 
 
 1. Comment Your JavaScript Code
 2. data types & variables
@@ -20,6 +21,8 @@
 11. Increment a Number with JavaScript 
 12. Decrement a Number with JavaScript
 13. Create Decimal Numbers with JavaScript
+
+---
 
 ### Annað Stuðningsefni
 
