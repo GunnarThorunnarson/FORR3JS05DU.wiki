@@ -7,6 +7,7 @@
 #### Vika 35 - (25. - 28. ágúst)
 
   - Kennt í Microsoft Teams (fjarkennsla)
+  - Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Málskipan](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/M%C3%A1lskipan).
 
 ---
 
