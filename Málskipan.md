@@ -7,11 +7,11 @@
 
 ### Annað stuðningsefni
 
-1. [Myndbönd: Udacity, Intro to JavaScript](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
+- [Myndbönd: Udacity, Intro to JavaScript](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
    * Lesson 1: What is JavaScript
    * Lesson 2: Data and variables 
  
-1. [Lesefni: JavaScript Fundamentals (geyma föllin; 14 - 17 fyrir viku 2)](https://javascript.info/first-steps)
+- [Lesefni: JavaScript Fundamentals (geyma föllin; 14 - 17 fyrir viku 2)](https://javascript.info/first-steps)
 
 
 
