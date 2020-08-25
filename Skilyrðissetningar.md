@@ -1,4 +1,3 @@
-### Fara hratt yfir (sleppa)
 
 Understanding Boolean Values
 Use Conditional Logic with If Statements
