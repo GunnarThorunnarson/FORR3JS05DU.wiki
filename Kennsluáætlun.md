@@ -11,6 +11,9 @@
 ---
 
 #### Vika 36 - (31.08. - 06.09)
+
+  - Föll: Sjá nánar [föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
+
 #### Vika 37 - (07.09. - 13.09)
 #### Vika 38 
 #### Vika 39 
