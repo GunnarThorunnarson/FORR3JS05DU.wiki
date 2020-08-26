@@ -6,8 +6,9 @@
 
 * [Grunnmálfræðiatriðin](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Grunnm%C3%A1lfr%C3%A6%C3%B0iatri%C3%B0in)
 * [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
+* [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-og-keyrslur)
 <!--
-* [Föll og keyrslur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-og-keyrslur)
+
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
 * [Prototype og Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Prototype-og-Class)
 -->
