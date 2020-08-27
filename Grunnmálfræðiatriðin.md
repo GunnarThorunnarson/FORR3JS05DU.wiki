@@ -6,7 +6,7 @@
 
 Fylgdu Beau Carnes í **Learn Basic JavaScript** myndböndunum  og gerðu gagnvirkar æfingarnar í **Introduction to JavaScript** í freeCodeCamp: 
 
-Það er **ekki** leyfilegt lað nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar sem lausn.
+Það er **ekki** leyfilegt lað nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar.
 
 1. Comment Your JavaScript Code
 1. Declare JavaScript Variables
