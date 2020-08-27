@@ -12,12 +12,10 @@
 
 
 #### Vika 36 - (31.08. - 06.09)
-<!--
+
   - Föll: Fylgdu Beau Carnes í Learn Basic Javascript og gerðu gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp. Sjá nánar [föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
   - Lestu vegreinina Function Definitions in JavaScript
-  - 
-
--->
+  - Meira væntanlegt!
 
 #### Vika 37 - (07.09. - 13.09)
 #### Vika 38 
