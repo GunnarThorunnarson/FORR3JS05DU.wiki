@@ -6,6 +6,7 @@
 
 Fylgdu Beau Carnes í **Learn Basic JavaScript** myndböndunum  og gerðu gagnvirkar æfingarnar í **Introduction to JavaScript** í freeCodeCamp: 
 
+-- Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
 
 1. Comment Your JavaScript Code
 1. Declare JavaScript Variables
@@ -43,7 +44,6 @@ Fylgdu Beau Carnes í **Learn Basic JavaScript** myndböndunum  og gerðu gagnvi
 1. Use Bracket Notation to Find the Nth-to-Last Character in a String
 1. Word Blanks
 
-Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar.
 
 ---
 
