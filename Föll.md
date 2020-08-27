@@ -6,6 +6,9 @@
 
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
+-- Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
+
+
 1.  Write Reusable JavaScript with Functions
 1.  Passing Values to Functions with Arguments
 1.  Global Scope and Functions
