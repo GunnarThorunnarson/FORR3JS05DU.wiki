@@ -5,15 +5,15 @@
 #### Vika 35 - (25. - 28. ágúst)
 
   - Kennt í Microsoft Teams (fjarkennsla)
-  - Grunnmálfræðiatriðin: Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Grunnmálfræðiatriðin](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Grunnm%C3%A1lfr%C3%A6%C3%B0iatri%C3%B0in).
-  - Fylki: Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
+  - **Grunnmálfræðiatriðin**: Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Grunnmálfræðiatriðin](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Grunnm%C3%A1lfr%C3%A6%C3%B0iatri%C3%B0in).
+  - **Fylki**: Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
 
 ---
 
 
 #### Vika 36 - (31.08. - 06.09)
 
-  - Föll: Fylgdu Beau Carnes í Learn Basic Javascript og gerðu gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp. Lestu líka vegreinina Function Definitions in JavaScript. Sjá nánar [föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
+  - **Föll**: Fylgdu Beau Carnes í Learn Basic Javascript og gerðu gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp. Lestu líka vegreinina Function Definitions in JavaScript. Sjá nánar [föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
  
   - Meira væntanlegt!
 
