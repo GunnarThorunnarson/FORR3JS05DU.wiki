@@ -6,6 +6,9 @@
 
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
+-- Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
+
+
 1.  Store Multiple Values in one Variable using JavaScript Arrays
 1.  Nest one Array within Another Array
 1.  Access Array Data with Indexes
