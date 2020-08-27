@@ -5,7 +5,7 @@
 1. Comparison with the Strict Equality Operator
 1. Practice comparing different values
 1. Comparison with the Inequality Operator
-1. **Comparison with the Strict Inequality Operator** 
+1. Comparison with the Strict Inequality Operator 
 1. Comparison with the Greater Than Operator
 1. Comparison with the Greater Than Or Equal To Operator
 1. Comparison with the Less Than Operator
