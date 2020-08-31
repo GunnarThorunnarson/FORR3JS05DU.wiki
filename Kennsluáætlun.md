@@ -16,7 +16,7 @@
   - Þessa viku verður kennt í stofu H207 í skólanum. 
   - Ég verð einnig með Teams opið fyrir þá nemendur sem komast ekki vegna COVID.
   - Fyrirlestur um föll á þriðjudag, vinnutími á fimmtudag.
-  - [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll) Fylgdu Beau Carnes í Learn Basic Javascript og gerðu gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp. Lestu líka vegreinina Function Definitions in JavaScript. Sjá nánar [föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
+  - [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll) Fylgdu Beau Carnes í Learn Basic Javascript og gerðu gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp. Lestu líka vegreinina Function Definitions in JavaScript. 
   - [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
 
 ---
