@@ -7,6 +7,8 @@
 * [Grunnmálfræðiatriðin](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Grunnm%C3%A1lfr%C3%A6%C3%B0iatri%C3%B0in)
 * [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 * [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
+* [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
+
 <!--
 
 * [Object](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Object)
