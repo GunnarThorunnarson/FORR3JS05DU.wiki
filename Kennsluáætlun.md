@@ -13,7 +13,8 @@
 ---
 
 #### Vika 36 - (31.08. - 06.09)
-  - Þessa viku verður kennt í skólastofunni í skólanum fyrir þá sem vilja mæta í skólann og í Teams fyrir þá sem vilja eða þurfa að vera heima (frjálst val).
+  - Þessa viku verður kennt í stofu H207 í skólanum. 
+  - Ég verð einnig með Teams opið fyrir þá nemendur sem komast ekki vegna COVID.
   - Fyrirlestur um föll (þriðjudaginn), vinnutími (miðvikudag).
   - **Föll**: Fylgdu Beau Carnes í Learn Basic Javascript og gerðu gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp. Lestu líka vegreinina Function Definitions in JavaScript. Sjá nánar [föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
   - [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
