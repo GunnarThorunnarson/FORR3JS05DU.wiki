@@ -5,7 +5,7 @@
 #### Vika 35 - (25. - 28. ágúst)
 
   - Kennt í Microsoft Teams (fjarkennsla)
-  - **Grunnmálfræðiatriðin**: Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Grunnmálfræðiatriðin](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Grunnm%C3%A1lfr%C3%A6%C3%B0iatri%C3%B0in).
+  - **Grunnmálfræðiatriðin**: Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir).
   - **Fylki**: Fylgdu Beau Carnes í _Learn Basic Javascript_ og gerðu gagnvirku æfingarnar í _Introduction to JavaScript_ í freeCodeCamp. Sjá nánar [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
 
   - Ath. Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. 
@@ -21,6 +21,8 @@
 ---
 
 #### Vika 37 - (07.09. - 13.09)
+
+
 #### Vika 38 
 #### Vika 39 
 #### Vika 40 
