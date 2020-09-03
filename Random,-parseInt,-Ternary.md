@@ -2,7 +2,8 @@
 Fylgdu Beau Carnes í myndböndunum(6 mín) [Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) <br>
 Gerðu gagnvirkar æfingarnar í [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 :
-**Það má sleppa síðustu tveimur æfingunum sem eru um Recursion (endurkvæmni).
+
+**Ath**. Það má sleppa síðustu tveimur æfingunum sem eru um Recursion (endurkvæmni).
 
 
 **Random**
