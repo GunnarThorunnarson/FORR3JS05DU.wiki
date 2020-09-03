@@ -4,7 +4,7 @@
 
 #### Málfræði
 
-1. [Grunnmálfræðiatriðin](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Grunnm%C3%A1lfr%C3%A6%C3%B0iatri%C3%B0in)
+1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
 1. [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
