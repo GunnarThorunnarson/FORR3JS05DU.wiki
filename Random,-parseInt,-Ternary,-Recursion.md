@@ -1,10 +1,7 @@
-* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
-* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
----
-
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (6 mín) <br>
-Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
+Fylgdu Beau Carnes í myndböndunum(6 mín) [Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) <br>
+Gerðu gagnvirkar æfingarnar í [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
+:
 
 **Random**
 1. Generate Random Fractions with JavaScript
