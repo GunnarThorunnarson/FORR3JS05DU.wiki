@@ -2,6 +2,8 @@
 Fylgdu Beau Carnes í myndböndunum(6 mín) [Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) <br>
 Gerðu gagnvirkar æfingarnar í [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 :
+**Það má sleppa síðustu tveimur æfingunum sem eru um Recursion (endurkvæmni).
+
 
 **Random**
 1. Generate Random Fractions with JavaScript
@@ -16,7 +18,5 @@ Gerðu gagnvirkar æfingarnar í [freeCodeCamp - Introduction to JavaScript (gag
 1. Use the Conditional (Ternary) Operator
 1. Use Multiple Conditional (Ternary) Operators
 
-
-**Ath** Sleppum Recursion (endurkvæmni)
 
 ---
