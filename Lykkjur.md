@@ -3,7 +3,8 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (6 mín) og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
+Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (6 mín) <br>
+Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 1. Iterate with JavaScript While Loops
 1. Iterate with JavaScript For Loops
