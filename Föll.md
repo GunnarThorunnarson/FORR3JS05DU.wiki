@@ -4,9 +4,8 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (15 mín) og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
-
--- Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
+Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (15 mín). <br>
+Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 
 1.  Write Reusable JavaScript with Functions
