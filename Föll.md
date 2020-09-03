@@ -20,6 +20,5 @@ Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCode
 
 ---
 
-### Föll á mismunandi hátt 
-
-* [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
+### Skoðið eftirfarandi
+* [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
