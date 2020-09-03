@@ -31,5 +31,7 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 #### Skoðaðu eftirfarandi
 
 * [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
+* [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
+
 
 ---
