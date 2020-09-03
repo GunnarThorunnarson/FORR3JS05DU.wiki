@@ -18,4 +18,5 @@ Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCode
 1.  Manipulate Arrays With unshift()
 1.  Shopping List
 
+---
 
