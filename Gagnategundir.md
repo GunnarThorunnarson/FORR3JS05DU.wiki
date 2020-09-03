@@ -44,9 +44,6 @@ Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCode
 1. Use Bracket Notation to Find the Nth-to-Last Character in a String
 1. Word Blanks
 
-
--- Ath. það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
-
 ---
 
  
