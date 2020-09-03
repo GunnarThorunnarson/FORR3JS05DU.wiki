@@ -7,9 +7,6 @@
 
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
--- Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
-
-
 1. Build JavaScript Objects
 1. Accessing Object Properties with Dot Notation
 1. Accessing Object Properties with Bracket Notation
