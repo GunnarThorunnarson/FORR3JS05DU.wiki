@@ -1,7 +1,9 @@
 [Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_H20.pdf) 
 
 ## Vikuskipulag 
+
 ---
+
 #### Vika 35 - (25. - 28. ágúst)
 
   - Kennt í Microsoft Teams (fjarkennsla)
