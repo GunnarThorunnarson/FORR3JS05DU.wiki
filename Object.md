@@ -5,7 +5,7 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
+Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (14 mín) og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 1. Build JavaScript Objects
 1. Accessing Object Properties with Dot Notation
