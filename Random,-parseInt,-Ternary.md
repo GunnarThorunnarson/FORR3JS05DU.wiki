@@ -16,8 +16,4 @@ Gerðu gagnvirkar æfingarnar í [freeCodeCamp - Introduction to JavaScript (gag
 1. Use the Conditional (Ternary) Operator
 1. Use Multiple Conditional (Ternary) Operators
 
-**Recursion**
-1. Use Recursion to Create a Countdown
-1. Use Recursion to Create a Range of Numbers
-
 ---
