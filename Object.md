@@ -1,6 +1,14 @@
-Í vinnslu
+**Í vinnslu**
 
-#### Gagnvirkar æfingar
+* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
+* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
+
+---
+
+Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
+
+-- Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
+
 
 1. Build JavaScript Objects
 1. Accessing Object Properties with Dot Notation
@@ -16,6 +24,7 @@
 1. Accessing Nested Arrays
 1. Record Collection
 
+---
 
 #### Meira um um Objects
 
