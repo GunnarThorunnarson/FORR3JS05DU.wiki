@@ -1,6 +1,7 @@
 Í vinnslu
 
-#### Objects
+#### Gagnvirkar æfingar
+
 1. Build JavaScript Objects
 1. Accessing Object Properties with Dot Notation
 1. Accessing Object Properties with Bracket Notation
@@ -19,7 +20,6 @@
 #### Meira um um Objects
 
 * [Vefgrein: JavaScript Fundamentals: Object](https://javascript.info/object)
-
 * [Myndbönd: Intro to JavaScritp á Udacity (þarf að skrá sig inn)](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated)
    * Sjá Lesson 7: Objects
 
