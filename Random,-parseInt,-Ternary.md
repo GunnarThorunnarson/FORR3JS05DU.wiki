@@ -16,5 +16,7 @@ Gerðu gagnvirkar æfingarnar í [freeCodeCamp - Introduction to JavaScript (gag
 1. Use the Conditional (Ternary) Operator
 1. Use Multiple Conditional (Ternary) Operators
 
-_**Ath sleppum Recursion (endurkvæmni)**_
+
+**Ath** Sleppum Recursion (endurkvæmni)
+
 ---
