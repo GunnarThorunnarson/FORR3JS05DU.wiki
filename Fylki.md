@@ -4,7 +4,7 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum. <br>
+Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (10 mín). <br>
 Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 1.  Store Multiple Values in one Variable using JavaScript Arrays
