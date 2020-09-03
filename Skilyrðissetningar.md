@@ -3,9 +3,8 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (35 mín) og gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
-
--- Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. --
+Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (35 mín). <br>
+Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 1. Understanding Boolean Values
 1. Use Conditional Logic with If Statements
