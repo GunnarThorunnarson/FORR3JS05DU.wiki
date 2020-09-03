@@ -22,8 +22,8 @@
 
 #### Vika 37 - (07.09. - 13.09)
 
-  - Þriðjudagur: Fyrirlestur um Objects í stofu H207 í skólanum. 
-  - Fimmtudagur: Vinnutími í Teams þar sem ég er til aðstoðar.
+  - **Þriðjudagur**: Fyrirlestur um Objects í stofu H207 í skólanum. 
+  - **Fimmtudagur**: Vinnutími í Teams þar sem ég er til aðstoðar.
   - Viðfangefni vikunnar: 
     1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
     1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
