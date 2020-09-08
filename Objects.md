@@ -24,6 +24,12 @@ Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCode
 
 ---
 
+#### Tilbúnir Objectar
+* [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
+* [Host Objects (web apis; DOM, BOM osfrv)](https://developer.mozilla.org/en-US/docs/Web/API)
+
+---
+
 #### Meira um um Objects
 
 * Vefgrein: [JavaScript Fundamentals: Object](https://javascript.info/object)
