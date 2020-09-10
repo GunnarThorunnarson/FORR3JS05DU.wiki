@@ -1,3 +1,12 @@
+
+
+#### Skoðaðu eftirfarandi áður en þú heldur áfram með Learn modern JavaScript
+
+* [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
+* [IIFEE]()
+
+---
+
 Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
 :
@@ -27,7 +36,4 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 #### Skoðaðu eftirfarandi
 
 * [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
-* [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 
-
----
