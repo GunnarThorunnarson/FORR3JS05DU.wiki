@@ -1,9 +1,9 @@
 
 
-Skoðaðu eftirfarandi **áður** en þú heldur áfram með Learn modern JavaScript
+Skoðaðu eftirfarandi 
 
 * [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-* [Immediately Invoked Function Expression (IIFE)](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
+
 
 ---
 
@@ -36,4 +36,4 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 #### Skoðaðu eftirfarandi
 
 * [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
-
+* [Immediately Invoked Function Expression (IIFE)](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
