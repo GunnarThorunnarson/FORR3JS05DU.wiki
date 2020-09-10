@@ -3,7 +3,7 @@
 Skoðaðu eftirfarandi **áður** en þú heldur áfram með Learn modern JavaScript
 
 * [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-* [IIFEE](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
+* [Immediately Invoked Function Expression (IIFE)](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
 
 ---
 
