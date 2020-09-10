@@ -3,7 +3,7 @@
 Skoðaðu eftirfarandi 
 
 * [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-
+* [Myndband: Immediately Invoked Function Expression (IIFE)](https://scrimba.com/c/cp3VQgS9)
 
 ---
 
@@ -36,4 +36,4 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 #### Skoðaðu eftirfarandi
 
 * [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
-* [Immediately Invoked Function Expression (IIFE)](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
+* [Vefgrein: IIFE](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
