@@ -36,7 +36,7 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Write Concise Declarative Functions with ES6
 
 ---
-#### Skoðið eftirfarandi 
+#### Skoðið einnig eftirfarandi 
 - [includes](https://scrimba.com/c/c7vd2fV)
 - [Sets](https://scrimba.com/c/cKLZQsD)
 ---
