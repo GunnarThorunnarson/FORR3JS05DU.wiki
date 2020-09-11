@@ -11,8 +11,8 @@
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
 1. [Random, parseInt, Ternary](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Random,-parseInt,-Ternary)
-<!--
 1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
+<!--
 1. [Prototype og Class]()
 -->
 
