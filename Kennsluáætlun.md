@@ -31,15 +31,19 @@
     1. [Random, parseInt, Ternary](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Random,-parseInt,-Ternary)
 
 ---
-
+<!--
 #### Vika 38 - (14.09 - 20.09)
 
   - **Þriðjudagur**: Vinnutími í stofu H207 í skólanum. 
   - **Fimmtudagur**: Vinnutími í stofu H207 í skólanum. 
-  - Viðfangefni vikunnar: 
-    1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
-  
-#### Vika 39 
+  - Viðfangefni vikunnar: [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
+
+#### Vika 39 - (21.09 - 27.09)
+
+  - **Þriðjudagur**: Fyrirlestur um Prototype og Class í stofu H207 í skólanum. 
+  - **Fimmtudagur**: Vinnutími í stofu H207 í skólanum. 
+  - Viðfangefni vikunnar: [Class og Prototype]()
+-->
 #### Vika 40 
 #### Vika 41 
 #### Vika 42 
