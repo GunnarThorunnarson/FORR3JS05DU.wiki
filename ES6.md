@@ -19,7 +19,7 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Prevent Object Mutation
 1. Use Arrow Functions to Write Concise Anonymous Functions
 1. Write Arrow Functions with Parameters
-1. Set Default Parameters for Your Functions
+1. Set Default Parameters for Your Functions  _(Skoða **IIFE* fyrst til að skilja)_
 1. Use the Rest Parameter with Function Parameters
 1. Use the Spread Operator to Evaluate Arrays In-Place
 1. Use Destructuring Assignment to Extract Values from Objects
