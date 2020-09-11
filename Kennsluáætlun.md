@@ -7,7 +7,7 @@
 #### Vika 35 - (25. - 28. ágúst)
 
   - Kennt í Microsoft Teams (fjarkennsla)
-  - Viðfangefni vikunnar:[Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) og [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
+  - Viðfangefni vikunnar; [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) og [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
   - **Ath**. Það er **ekki** leyfilegt að nota / afrita sýnidæmin úr scrimba myndböndunum yfir í freeCodeCamp æfingarnar. 
 
 ---
