@@ -17,8 +17,6 @@ Fylgdu Beau Carnes í Scrimba myndböndunum (13 mín) [Learn modern JavaScript](
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
 :
 
-**Slepptu síðustu 4 æfingunum um Promise**
-
 1. Use class Syntax to Define a Constructor Function
 1. Use getters and setters to Control Access to an Object
 1. Create a Module Script
@@ -27,6 +25,8 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Use * to Import Everything from a File
 1. Create an Export Fallback with export default
 1. Import a Default Export
+
+**Slepptu síðustu 4 æfingunum um Promise**
 
 ---
 
