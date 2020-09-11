@@ -1,5 +1,7 @@
 ### Skoðið eftirfarandi
 
+---
+
 #### Prototype
 1. [Prototype - kennari sýnidæmi]()
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
