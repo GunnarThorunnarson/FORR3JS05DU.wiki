@@ -1,5 +1,9 @@
+#### Skoðið eftirfarandi
 
-### Class og prototype (í vinnslu Haust 2020)
+* [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
+* [Myndband og vefgrein: A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
+* [Vefgrein: Prototypes](https://javascript.info/prototypes)
+* [Vefgrein: Class](https://javascript.info/classes)
 
 ---
 
@@ -26,12 +30,5 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Handle a Rejected Promise with catch
 
 ---
-#### Skoðið eftirfarandi
-
-* [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
-* [Myndband og vefgrein: A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
-* [Vefgrein: Prototypes](https://javascript.info/prototypes)
-* [Vefgrein: Class](https://javascript.info/classes)
-
 
 
