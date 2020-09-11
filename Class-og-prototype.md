@@ -7,9 +7,9 @@
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
 
 #### Class
-1. [Class, MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-1. [Classes, myndband](https://scrimba.com/c/cQnMDHD)
-1. [Classes, vefgrein](https://javascript.info/classes)
+1. [Class (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+1. [Classes(myndband)](https://scrimba.com/c/cQnMDHD)
+1. [Classes(vefgrein)](https://javascript.info/classes)
 
 ---
 
