@@ -6,7 +6,8 @@
 * [Vefgrein: Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 * [Myndband: Function Expression](https://scrimba.com/c/cGmJDkt7)
 * [Vefgrein: Function Expressions](https://javascript.info/function-expressions)
-* [Vefgrein: IIFE](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
+* [Vefgrein: IIFE (úrelt)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
+
 
 ---
 
