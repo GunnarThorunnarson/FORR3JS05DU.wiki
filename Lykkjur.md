@@ -18,5 +18,5 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 
 ---
-#### Sjá einnig
+#### Skoðið eftirfarandi
 1. [For of loop](https://scrimba.com/c/cdK4Muk)
