@@ -32,7 +32,13 @@
 
 ---
 
-#### Vika 38 
+#### Vika 38 - (14.09 - 20.09)
+
+  - **Þriðjudagur**: Vinnutími í stofu H207 í skólanum. 
+  - **Fimmtudagur**: Vinnutími í stofu H207 í skólanum. 
+  - Viðfangefni vikunnar: 
+    1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
+  
 #### Vika 39 
 #### Vika 40 
 #### Vika 41 
