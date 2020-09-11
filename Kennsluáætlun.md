@@ -16,7 +16,7 @@
   
   - **Þriðjudagur**: Fyrirlestur um föll í stofu H207 í skólanum. 
   - **Fimmtudagur**: Vinnutími í Teams þar sem ég er til aðstoðar.
-  - Fylgdu Beau Carnes í Learn Basic Javascript og gerðu gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp. Lestu líka vegreinina Function Definitions in JavaScript. Sjá nánar [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll) og [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
+  - Viðfangsefni vikunnar; [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll) og [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
 
 ---
 
