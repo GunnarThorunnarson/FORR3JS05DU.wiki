@@ -2,17 +2,13 @@
 
 ---
 
-#### Prototype
-1. [Prototype - kennari sýnidæmi]()
+#### Prototype 
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
 1. [Myndband/vefgrein: A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
 
 #### Class
 1. [MDN: Class](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-1. [Class basic syntax](https://javascript.info/class)
-1. [Class inheritance](https://javascript.info/class-inheritance)
-1. [Static methods](https://javascript.info/static-properties-methods)
-1. [Private and protected properties and methods](https://javascript.info/private-protected-properties-methods)
+1. [Classes](hhttps://javascript.info/classes)
 
 ---
 
