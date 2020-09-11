@@ -37,6 +37,6 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 
 ---
 #### Skoðið eftirfarandi 
-1. [includes()](https://scrimba.com/c/c7vd2fV)
-
+- [includes](https://scrimba.com/c/c7vd2fV)
+- [Sets](https://scrimba.com/c/cKLZQsD)
 ---
