@@ -13,7 +13,7 @@
 
 ---
 
-Fylgdu Beau Carnes í Scrimba myndböndunum (13 mín) [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
+Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
 :
 
