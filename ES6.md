@@ -3,7 +3,7 @@
 Skoðaðu eftirfarandi 
 
 * [Vefgrein: Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-* [Myndabnd: Function Expression](https://scrimba.com/c/cGmJDkt7)
+* [Myndband: Function Expression](https://scrimba.com/c/cGmJDkt7)
 * [Myndband: Immediately Invoked Function Expression (IIFE)](https://scrimba.com/c/cp3VQgS9)
 
 ---
