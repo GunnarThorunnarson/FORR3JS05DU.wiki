@@ -1,6 +1,7 @@
 ### Skoðið eftirfarandi
 
 #### Prototype
+1. [Prototype - kennari sýnidæmi]()
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
 1. [Myndband og vefgrein: A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
 1. [Vefgrein: Prototypes](https://javascript.info/prototypes)
