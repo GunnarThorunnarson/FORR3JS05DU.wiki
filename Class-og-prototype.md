@@ -16,7 +16,8 @@
 Fylgdu Beau Carnes í Scrimba myndböndunum (13 mín) [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
 :
-** Slepptu síðustu 4 æfingunum um Promise**
+
+**Slepptu síðustu 4 æfingunum um Promise**
 
 1. Use class Syntax to Define a Constructor Function
 1. Use getters and setters to Control Access to an Object
