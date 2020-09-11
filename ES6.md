@@ -1,10 +1,12 @@
 
 
-Skoðaðu eftirfarandi 
+### Skoðaðu eftirfarandi 
 
+* [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 * [Vefgrein: Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 * [Myndband: Function Expression](https://scrimba.com/c/cGmJDkt7)
-* [Myndband: Immediately Invoked Function Expression (IIFE)](https://scrimba.com/c/cp3VQgS9)
+* [Vefgrein: Function Expressions](https://javascript.info/function-expressions)
+* [Vefgrein: IIFE](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
 
 ---
 
@@ -33,8 +35,3 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Write Concise Declarative Functions with ES6
 
 ---
-
-#### Skoðaðu eftirfarandi
-
-* [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
-* [Vefgrein: IIFE](https://medium.com/@nataliecardot/immediately-invoked-function-expressions-iifes-explained-501baf835396)
