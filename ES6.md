@@ -17,7 +17,7 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Declare a Read-Only Variable with the const Keyword
 1. Mutate an Array Declared with const
 1. Prevent Object Mutation
-1. Use Arrow Functions to Write Concise Anonymous Functions
+1. Use Arrow Functions to Write Concise Anonymous Functions _(Sjá **Function Expression** áður)_
 1. Write Arrow Functions with Parameters
 1. Set Default Parameters for Your Functions  _(Sjá **IIFE** áður)_
 1. Use the Rest Parameter with Function Parameters
