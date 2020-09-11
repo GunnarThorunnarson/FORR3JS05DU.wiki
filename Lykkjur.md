@@ -19,4 +19,4 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
 ---
 #### Sjá einnig
-1. [For of lykkja](https://scrimba.com/c/cdK4Muk)
+1. [For of loop](https://scrimba.com/c/cdK4Muk)
