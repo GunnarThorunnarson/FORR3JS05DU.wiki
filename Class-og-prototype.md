@@ -3,8 +3,8 @@
 ---
 
 #### Prototype 
+1. [Myndband og vefgrein: A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
-1. [Myndband/vefgrein: A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
 
 #### Class
 1. [MDN: Class](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
