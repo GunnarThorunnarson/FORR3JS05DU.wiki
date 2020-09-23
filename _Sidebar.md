@@ -12,7 +12,6 @@
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni4.md)
 -->
----
 
 #### Málfræði
 
@@ -26,7 +25,7 @@
 1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
----
+
 #### Efnisþættir
 
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
