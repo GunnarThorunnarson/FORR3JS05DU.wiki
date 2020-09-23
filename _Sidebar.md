@@ -11,7 +11,7 @@
 -->
 
 #### Efnisþættir
-1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+- [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 <!--
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 * [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
