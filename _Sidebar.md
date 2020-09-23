@@ -14,11 +14,11 @@
 1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
+---
+
+1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 
 <!--
-
-#### Efnistök 
-* [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 * [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 * [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 * [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
