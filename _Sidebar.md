@@ -2,6 +2,8 @@
 * [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kennslu%C3%A1%C3%A6tlun)
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 
+---
+
 #### Málfræði
 
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
