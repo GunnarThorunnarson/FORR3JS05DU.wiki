@@ -3,7 +3,6 @@
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 
 #### Verkefni
-
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni1.md)
 <!--
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni2.md)
@@ -11,8 +10,16 @@
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/verkefni4.md)
 -->
 
-#### Málfræði
+#### Efnisþættir
+1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+<!--
+* [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
+* [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+* [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
+-->
 
+#### Málfræði
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
@@ -24,16 +31,6 @@
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
 
-#### Efnisþættir
-
-1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-
-<!--
-* [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
-* [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-* [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
--->
 
 
 
