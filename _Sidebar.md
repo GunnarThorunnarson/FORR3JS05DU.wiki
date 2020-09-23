@@ -2,8 +2,6 @@
 * [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kennslu%C3%A1%C3%A6tlun)
 * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir)
 
----
-
 #### Verkefni
 
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni1.md)
