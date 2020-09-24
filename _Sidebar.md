@@ -12,12 +12,6 @@
 
 #### Efnisþættir
 - [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-<!--
-* [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
-* [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-* [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
--->
 
 #### Málfræði
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
@@ -30,7 +24,12 @@
 1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
-
+<!--
+* [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
+* [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+* [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
+-->
 
 
 
