@@ -44,7 +44,7 @@
 
 ---
 
-#### Vika 40 - (28.09 - 04.20)
+#### Vika 40 - (28.09 - 04.10)
 
   - **Þriðjudagur**: Microsoft Teams. Námsmat, fara yfir Verkefni 1 í tíma með hverjum nemanda. 
   - **Fimmtudagur**: Microsoft Teams. Fyrirlestur um Canvas og vinnutími. 
@@ -52,7 +52,14 @@
 
 ---
 
-#### Vika 41 
+#### Vika 41 - (05.10 - 1.10)
+
+  - **Þriðjudagur**: Teams. Vinnutími, Verkefni 2
+  - **Fimmtudagur**: Teams. Vinnutími, Verkefni 2 
+  - Viðfangefni vikunnar: [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni2.md)
+
+---
+
 #### Vika 42 
 #### Vika 43
 #### Vika 44 
