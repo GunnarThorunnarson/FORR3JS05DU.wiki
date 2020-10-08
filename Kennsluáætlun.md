@@ -66,15 +66,26 @@
   - **Fimmtudagur**: Teams. Verkefni 3, vinnutími
   - Viðfangefni vikunnar er [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 
+---
+
 #### Vika 43 - (19.10 - 25.10)
 
-<!--
-  - **Þriðjudagur**: Teams. Events fyrirlestur
+
+  - **Þriðjudagur**: Events fyrirlestur
   - **Fimmtudagur**: Vetrarfrí
   - Viðfangefni vikunnar er [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
--->
 
-#### Vika 44 
+---
+
+#### Vika 44  - (26.10 - 1.11)
+
+
+  - **Þriðjudagur**: Vinnutími, Verkefni 3
+  - **Fimmtudagur**: Vinnutími, Verkefni 3
+  - Viðfangefni vikunnar er [Verkefni 3]()
+
+---
+
 #### Vika 45 
 #### Vika 46 
 #### Vika 47 
