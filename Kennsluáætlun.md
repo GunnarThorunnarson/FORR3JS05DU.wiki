@@ -52,7 +52,7 @@
 
 ---
 
-#### Vika 41 - (05.10 - 1.10)
+#### Vika 41 - (05.10 - 11.10)
 
   - **Þriðjudagur**: Teams. Vinnutími, Verkefni 2
   - **Fimmtudagur**: Teams. Vinnutími, Verkefni 2 
@@ -60,7 +60,12 @@
 
 ---
 
-#### Vika 42 
+#### Vika 42 - (12.10 - 18.10)
+
+  - **Þriðjudagur**: Teams. DOM fyrirlestur
+  - **Fimmtudagur**: Teams. Verkefni 3, vinnutími
+  - Viðfangefni vikunnar er DOM
+
 #### Vika 43
 #### Vika 44 
 #### Vika 45 
