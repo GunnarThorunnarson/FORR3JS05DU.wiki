@@ -82,7 +82,6 @@
 
   - **Þriðjudagur**: Vinnutími, Verkefni 3
   - **Fimmtudagur**: Vinnutími, Verkefni 3
-  - Viðfangefni vikunnar er [Verkefni 3]()
 
 ---
 
