@@ -64,7 +64,7 @@
 
   - **Þriðjudagur**: Teams. DOM fyrirlestur
   - **Fimmtudagur**: Teams. Verkefni 3, vinnutími
-  - Viðfangefni vikunnar er DOM
+  - Viðfangefni vikunnar er [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 
 #### Vika 43 - (19.10 - 25.10)
 <!--
