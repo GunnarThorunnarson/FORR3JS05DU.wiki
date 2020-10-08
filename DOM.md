@@ -2,7 +2,8 @@
 
 ### Lesefni
 * [MDN: Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
-* [Document](https://javascript.info/document)
+* [MDN: Document API](https://developer.mozilla.org/en-US/docs/Web/API/Document)
+* [Vefgrein: Document](https://javascript.info/document)
 * [Khan Academy: DOM (myndbönd)](https://www.khanacademy.org/computing/computer-programming/html-css-js/js-and-the-dom/pt/the-dom-document-object-model)
 
 ### Ýmsar vefgreinar
