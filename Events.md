@@ -3,10 +3,10 @@
 #### Greinar og myndbönd
 - [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 - [Events: Section 7](https://www.javascripttutorial.net/javascript-dom/)
-- Beau og Events (youtube)
+- [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
+- Beau og Events (youtube):
   1. [DOM Events](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3)
   1. [AddEventListener()](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
-- [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
 
 #### Event Loop
 - [JavaScript Visualized: Event Loop](https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif)
