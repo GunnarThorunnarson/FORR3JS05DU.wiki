@@ -67,11 +67,11 @@
   - Viðfangefni vikunnar er [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 
 #### Vika 43 - (19.10 - 25.10)
-<!--
 
+<!--
   - **Þriðjudagur**: Teams. Events fyrirlestur
-  - **Fimmtudagur**: Teams. Vetrarfrí
-  - Viðfangefni vikunnar er Events
+  - **Fimmtudagur**: Vetrarfrí
+  - Viðfangefni vikunnar er [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 -->
 
 #### Vika 44 
