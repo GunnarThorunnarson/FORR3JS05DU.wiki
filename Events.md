@@ -1,6 +1,6 @@
 - [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 - [MDN Webdocs: Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event)
-- [Events: Section 7](https://www.javascripttutorial.net/javascript-dom/)
+- [Events: (Section 7)](https://www.javascripttutorial.net/javascript-dom/)
 - [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
 - Beau og Events (youtube):
   1. [DOM Events](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3)
