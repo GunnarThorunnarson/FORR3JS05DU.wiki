@@ -5,8 +5,10 @@
 #### Verkefni
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni2.md)
+* [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni3.md)
 
 #### Efnisþættir
+
 - [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 - [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 - [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
