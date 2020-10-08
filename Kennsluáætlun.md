@@ -66,7 +66,14 @@
   - **Fimmtudagur**: Teams. Verkefni 3, vinnutími
   - Viðfangefni vikunnar er DOM
 
-#### Vika 43
+#### Vika 43 - (19.10 - 25.10)
+<!--
+
+  - **Þriðjudagur**: Teams. Events fyrirlestur
+  - **Fimmtudagur**: Teams. Vetrarfrí
+  - Viðfangefni vikunnar er Events
+-->
+
 #### Vika 44 
 #### Vika 45 
 #### Vika 46 
