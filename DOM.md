@@ -1,4 +1,3 @@
-### Lesefni
 * [JavaScript DOM](https://www.javascripttutorial.net/javascript-dom/)
 * [MDN: Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
 * [MDN: Document API](https://developer.mozilla.org/en-US/docs/Web/API/Document)
