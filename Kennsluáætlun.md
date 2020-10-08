@@ -80,8 +80,9 @@
 #### Vika 44  - (26.10 - 1.11)
 
 
-  - **Þriðjudagur**: Vinnutími, Verkefni 3
-  - **Fimmtudagur**: Vinnutími, Verkefni 3
+  - **Þriðjudagur**: Vinnutími
+  - **Fimmtudagur**: Vinnutími
+  - Viðfangefni vikunnar er [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni3.md)
 
 ---
 
