@@ -21,6 +21,8 @@
 - [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
 - [MDN:Event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 
+- [JavaScript Visualized: Event Loop](https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif)
+
 <!--
 * [Making webpages interactive with events (KhanAcademy)](https://www.khanacademy.org/computing/computer-programming/html-css-js/html-js-dom-events/v/making-webpages-interactive-with-events)
 -->
