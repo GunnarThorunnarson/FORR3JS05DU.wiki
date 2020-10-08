@@ -1,11 +1,15 @@
+#### MDN Webdocs: DOM
+* [Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+* [Document API](https://developer.mozilla.org/en-US/docs/Web/API/Document)
+
+#### Bjargir
 * [JavaScript DOM](https://www.javascripttutorial.net/javascript-dom/)
-* [MDN: Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
-* [MDN: Document API](https://developer.mozilla.org/en-US/docs/Web/API/Document)
+* [Beau: DOM (myndbönd)](https://www.youtube.com/playlist?list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO)
 
 <!--
 * [Vefgrein: Document](https://javascript.info/document)
-* [Khan Academy: DOM (myndbönd)](https://www.khanacademy.org/computing/computer-programming/html-css-js/js-and-the-dom/pt/the-dom-document-object-model)
 -->
+
 <!--
 ### Ýmsar vefgreinar
 
