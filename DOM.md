@@ -2,7 +2,7 @@
 * [Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
 * [Document API](https://developer.mozilla.org/en-US/docs/Web/API/Document)
 
-#### DOM 
+#### Kennsluefni
 * [JavaScript DOM](https://www.javascripttutorial.net/javascript-dom/)
 * Beau og DOM (youtube): 
    1. [Selecting & Changing Website Elements (DOM manipulation)](https://www.youtube.com/watch?v=eaLKqoB9Fu0&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=1)
