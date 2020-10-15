@@ -8,7 +8,7 @@
 * [How whitespace is handled by HTML, CSS, and in the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Whitespace#The_issue)
 * [NodeList og HTMLCollection](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/DOMinterfaces.html)
 
---
+---
 
 #### Document Object Model (DOM) 
 
