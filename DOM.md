@@ -2,6 +2,7 @@
 * [Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
 * [Document API](https://developer.mozilla.org/en-US/docs/Web/API/Document)
 
+---
 
 #### DOM 
 
@@ -16,6 +17,8 @@
     - [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList)
     - [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
 1. [Listi yfir öll möguleg interfaces (types of objects)](https://developer.mozilla.org/en-US/docs/Web/API#Interfaces)
+
+---
 
 #### Greinar og myndbönd
 * [JavaScript DOM](https://www.javascripttutorial.net/javascript-dom/)
