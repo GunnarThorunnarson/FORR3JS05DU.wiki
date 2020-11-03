@@ -6,6 +6,7 @@
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni3.md)
+* [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni4.md)
 
 #### Efnisþættir
 
