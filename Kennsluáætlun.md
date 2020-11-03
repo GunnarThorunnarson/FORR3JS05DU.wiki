@@ -98,6 +98,8 @@
   - **Þriðjudagur**: Vinnutími
   - **Fimmtudagur**: Vinnutími 
 
+---
+
 #### Vika 47 
 #### Vika 48 
 #### Vika 49 
