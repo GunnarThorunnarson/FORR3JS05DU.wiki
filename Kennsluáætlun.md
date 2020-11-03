@@ -86,8 +86,18 @@
 
 ---
 
-#### Vika 45 
-#### Vika 46 
+#### Vika 45 - (2.11 - 8.11)
+
+  - **Þriðjudagur**: Fyrirlestur UI states og síun
+  - **Fimmtudagur**: Vinnutími, verkefni 4
+
+---
+
+#### Vika 46 - (9.11 - 15.11)
+
+  - **Þriðjudagur**: Vinnutími
+  - **Fimmtudagur**: Vinnutími 
+
 #### Vika 47 
 #### Vika 48 
 #### Vika 49 
