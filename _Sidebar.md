@@ -13,6 +13,7 @@
 - [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 - [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 - [State based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/State-based-UI)
+- [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 
 #### Málfræði
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
