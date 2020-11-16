@@ -15,6 +15,7 @@
 - [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 - [State based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/State-based-UI)
 - [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
+- [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 
 #### Málfræði
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
@@ -27,10 +28,7 @@
 1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
-<!--
-* [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-* [Filter](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
--->
+
 
 
 
