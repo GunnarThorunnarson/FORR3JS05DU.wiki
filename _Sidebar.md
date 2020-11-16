@@ -15,6 +15,7 @@
 - [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 - [State based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/State-based-UI)
 - [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
+- [Templates](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 - [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 
 #### Málfræði
