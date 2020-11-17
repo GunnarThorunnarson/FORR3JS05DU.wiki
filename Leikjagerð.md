@@ -1,9 +1,7 @@
 
-#### Leikjaþróun 
+### Leikjaþróun 
 - [Web Game development](https://developer.mozilla.org/en-US/docs/Games)
 
-
----
 
 #### Tutorials: Vanilla JavaScript Games
 
@@ -12,7 +10,7 @@
 
 ---
 
-#### Skynjarar í snjallsíma
+### Skynjarar í snjallsíma
 
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
 - [Generic Sensor API playground](https://intel.github.io/generic-sensor-demos/)
@@ -20,7 +18,6 @@
 - [Web of things hjá W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
 - [Simulate Device Orientation With Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/device-mode/orientation)
 
----
 
 #### Leikir með símaskynjurum
 - [5 Mobile Games You Control in Crazy Ways](https://www.makeuseof.com/tag/mobile-games-crazy-control/)
