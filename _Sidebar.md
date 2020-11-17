@@ -7,7 +7,7 @@
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni4.md)
-* [Verkefni 5: SPA](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-SPA.md)
+* [Verkefni 5: App](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-SPA.md)
 * [Verkefni 5: Leikur](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-Leikur.md)
 
 
