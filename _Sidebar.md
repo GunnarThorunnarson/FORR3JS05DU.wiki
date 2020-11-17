@@ -21,7 +21,7 @@
 - [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 - [Templates](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 - [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-- [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikja%C3%BEr%C3%B3un)
+- [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
 #### Málfræði
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
