@@ -6,6 +6,7 @@
 ## Fetch 
 
 - [Fetching data from the server](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data) (vefgrein).
+- [Fetch API tutorial](https://www.javascripttutorial.net/javascript-fetch-api/)
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 
 #### Kóðasýnidæmi
