@@ -1,13 +1,14 @@
-## JSON
+### JSON
 - [JSON og Stringify og Parse aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/1_JSON_stingify_parse.js)
 - Sýndiæmi: [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/2_JSON_EXAMPLES.json)
 - [JSON Lint validator](https://jsonlint.com/)
 
-## Fetch 
+---
 
+### Fetch 
 - [Fetching data from the server](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data) (vefgrein).
 - [Fetch API tutorial](https://www.javascripttutorial.net/javascript-fetch-api/)
-- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
+
 
 #### Kóðasýnidæmi
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
@@ -15,7 +16,8 @@
 1. Sýnidæmi: [Að birta JSON gögn með for lykkju](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/forlykkja.html)
 1. Sýnidæmi: [Að færa JSON gögn í fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/nyttfylki.html)
 
+---
 
-
-## APIs
+#### Vefur  
 - [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction) vefgrein.
+- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
