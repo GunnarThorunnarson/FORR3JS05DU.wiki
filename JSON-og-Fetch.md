@@ -20,4 +20,5 @@
 
 #### Vefur  
 - [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction) vefgrein.
+- [LocalStorage tutorial](https://www.javascripttutorial.net/web-apis/javascript-localstorage/)
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
