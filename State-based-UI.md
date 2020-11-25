@@ -1,4 +1,6 @@
+<!--
 [What is the state of an app?](https://mfrachet.github.io/create-frontend-framework/state/intro.html#understanding-with-a-concrete-example)
+-->
 
 ### DOM manipulation 
 
