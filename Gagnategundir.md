@@ -46,4 +46,4 @@ Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCode
 
 ---
 
- 
+Fleiri string aðferðir; .includes(), .startsWith(), .endsWith()
