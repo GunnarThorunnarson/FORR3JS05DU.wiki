@@ -1,7 +1,3 @@
-
-# Templates
-
-
 ## Aðferðir til að vinna með innihald.
 - [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
 - [insertAdjacentHTML](https://www.javascripttutorial.net/javascript-dom/javascript-insertadjacenthtml/)
@@ -173,7 +169,8 @@ document.body.prepend(fragment);
 Sjá nánar [DocumentFragment](https://www.javascripttutorial.net/javascript-dom/javascript-documentfragment/)
 
 ---
-<br><br>
+
+<br>
 
 # Ítarefni
 
