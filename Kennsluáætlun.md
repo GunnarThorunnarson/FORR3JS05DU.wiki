@@ -100,7 +100,8 @@
 
 ---
 
-#### Vika 47 
-#### Vika 48 
-#### Vika 49 
-#### Vika 50 
+#### Vika 47, 48 og 49
+
+  - Lokaverkefni, vinnutími.
+
+---
