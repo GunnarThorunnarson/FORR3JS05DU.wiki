@@ -102,6 +102,6 @@
 
 #### Vika 47, 48 og 49
 
-  - Lokaverkefni, vinnutími.
+  - Lokaverkefni.
 
 ---
