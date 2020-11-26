@@ -147,7 +147,7 @@ function template(data){
     	let li = document.createElement('li');
     	li.textContent = `${obj.item}: ${obj.price} kr.`;
     	return li;
-	});
+    });
     ulNode.append(...nodes) // Bætum li við ul
     document.body.appendChild(ulNode); // Birtum lista í html.
 }
