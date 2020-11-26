@@ -134,6 +134,12 @@ document.body.appendChild(container);
 ## createElement API + template literal + map 
 
 ```JavaScript
+
+// Data object
+let data = {
+	products: [ { item: 'Vara 1', price: 1000 }, { item: 'Vara 2',  price: 9000 } ]
+};
+
 // data er array með item og price
 function template(data){
     let ulNode = document.createElement('ul');
@@ -145,6 +151,7 @@ function template(data){
     ulNode.append(...nodes) // Bætum li við ul
     document.body.appendChild(ulNode); // Birtum lista í html.
 }
+template(data.products);
 ```
 
 ---
