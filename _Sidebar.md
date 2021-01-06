@@ -13,9 +13,9 @@
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
 <!-- 1. [Random, parseInt, Ternary](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Random,-parseInt,-Ternary) -->
-
-#### Verkefni
 <!--
+#### Verkefni
+
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni3.md)
