@@ -4,7 +4,7 @@
 
 ---
 
-#### Vika 1 - (04.01. - 10.01)
+#### Vika 1 (04.01. - 10.01)
 
 1. Kynning á JavaScript og umhverfi.
 1. Gagnvirkar æfingar með FreeCodeCamp og gagnvirk myndbandssýnidæmi með Scrimba. 
@@ -22,6 +22,8 @@
 
 ---
 
+<!--
+
 #### Vika 3
 
 1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
@@ -29,7 +31,7 @@
 
 ---
 
-<!--
+
 
 #### Vika 4
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
