@@ -13,7 +13,6 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 1. Iterate Through an Array with a For Loop
 1. Nesting For Loops
 1. Iterate with JavaScript Do...While Loops
-1. Replace Loops using Recursion
 1. Profile Lookup
 
 
