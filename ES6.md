@@ -1,10 +1,13 @@
 _Vor2021, í vinnslu/endurskoðun_
 
-### Skoðaðu eftirfarandi 
+### Meira um föll
 
+1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
+1. [Function Expressions (myndband)](https://scrimba.com/c/cGmJDkt7)
+1. [Function Expressions (vefgrein)](https://javascript.info/function-expressions)
 1. [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
-1. [Vefgrein: IIFE (úrelt)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
+1. [Vefgrein: IIFE (úrelt)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 
 ---
 
@@ -33,7 +36,8 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Write Concise Declarative Functions with ES6
 
 ---
-#### Skoðið einnig eftirfarandi 
+
+### Skoðið einnig eftirfarandi 
 - [includes](https://scrimba.com/c/c7vd2fV)
 - [Sets](https://scrimba.com/c/cKLZQsD)
 ---
