@@ -1,5 +1,4 @@
 
-### Skoðaðu eftirfarandi
 1. [Basic Functions](https://javascript.info/function-basics) 
 1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
