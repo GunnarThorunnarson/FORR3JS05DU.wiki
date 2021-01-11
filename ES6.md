@@ -3,9 +3,6 @@
 ### Skoðaðu eftirfarandi 
 
 * [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
-* [Vefgrein: Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-* [Myndband: Function Expression](https://scrimba.com/c/cGmJDkt7)
-* [Vefgrein: Function Expressions](https://javascript.info/function-expressions)
 * [Vefgrein: IIFE (úrelt)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 
 
