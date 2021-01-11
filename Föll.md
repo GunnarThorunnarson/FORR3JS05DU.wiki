@@ -3,8 +3,9 @@
 1. [Basic Functions](https://javascript.info/function-basics) 
 1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-1. [Myndband: Function Expressions](https://scrimba.com/c/cGmJDkt7)
-1. [Vefgrein: Function Expressions](https://javascript.info/function-expressions)
+1. [Function Expressions (myndband)](https://scrimba.com/c/cGmJDkt7)
+1. [Function Expressions (vefgrein)](https://javascript.info/function-expressions)
+1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 
 ---
 
