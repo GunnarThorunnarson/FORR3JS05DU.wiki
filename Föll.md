@@ -1,12 +1,18 @@
 
-* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
-* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
+### Skoðaðu eftirfarandi
+1. [Basic Functions](https://javascript.info/function-basics) 
+1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
+1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 
 ---
+
+### Verkefni
 
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (15 mín). <br>
 Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
+* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
+* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
 1.  Write Reusable JavaScript with Functions
 1.  Passing Values to Functions with Arguments
@@ -20,6 +26,3 @@ Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCode
 
 ---
 
-### Skoðið eftirfarandi
-* [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
-* [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
