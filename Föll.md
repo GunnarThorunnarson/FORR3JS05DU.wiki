@@ -1,4 +1,4 @@
-
+### Föll og gildissvið (scope)
 1. [Basic Functions](https://javascript.info/function-basics) 
 1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
 
