@@ -2,9 +2,9 @@ _Vor2021, í vinnslu/endurskoðun_
 
 ### Skoðaðu eftirfarandi 
 
-* [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
-* [Vefgrein: IIFE (úrelt)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
-
+1. [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
+1. [Vefgrein: IIFE (úrelt)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
+1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 
 ---
 
