@@ -1,6 +1,6 @@
 _Vor2021, í vinnslu/endurskoðun_
 
-### Meira um föll
+### Föll II
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 1. [Function Expressions (myndband)](https://scrimba.com/c/cGmJDkt7)
