@@ -6,7 +6,7 @@
 
 ---
 
-### Verkefni
+### Vekefni og skýringar
 
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (15 mín). <br>
 Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
