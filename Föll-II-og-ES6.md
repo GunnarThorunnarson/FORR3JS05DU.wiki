@@ -7,7 +7,7 @@ _Vor2021, í vinnslu/endurskoðun_
 1. [Function Expressions (vefgrein)](https://javascript.info/function-expressions)
 1. [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
-1. [Vefgrein: IIFE (úrelt)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
+1. [Vefgrein: IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 
 ---
 
