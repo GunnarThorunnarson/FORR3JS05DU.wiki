@@ -1,6 +1,5 @@
 #### Tilbúnir Objectar
 * [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
-* [Host Objects (web apis; DOM, BOM osfrv)](https://developer.mozilla.org/en-US/docs/Web/API)
 
 #### Objects
 
