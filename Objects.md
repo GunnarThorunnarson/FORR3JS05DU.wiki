@@ -1,9 +1,9 @@
-
+* [JavaScript Fundamentals: Object](https://javascript.info/object)
 * [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
-* Vefgrein: [JavaScript Fundamentals: Object](https://javascript.info/object)
-* Myndbönd: [Intro to JavaScript á Udacity (þarf að skrá sig inn)](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated) Sjá Lesson 7: Objects
+
 <!--
-* Ítarefni-Vefgrein: [Object methods, "this"](https://javascript.info/object-methods)
+* Myndbönd: [Intro to JavaScript á Udacity (þarf að skrá sig inn)](https://auth.udacity.com/sign-in?next=https%3A%2F%2Fclassroom.udacity.com%2Fauthenticated) Sjá Lesson 7: Objects
+* Vefgrein: [Object methods, "this"](https://javascript.info/object-methods)
 -->
 
 ---
