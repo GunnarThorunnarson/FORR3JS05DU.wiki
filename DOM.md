@@ -1,5 +1,6 @@
 
 #### Greinar og myndbönd
+* [Host Objects (web apis; DOM, BOM osfrv)](https://developer.mozilla.org/en-US/docs/Web/API)
 * [JavaScript DOM (vefgrein)](https://www.javascripttutorial.net/javascript-dom/)
 * Beau og DOM (youtube): 
    1. [Selecting & Changing Website Elements (DOM manipulation)](https://www.youtube.com/watch?v=eaLKqoB9Fu0&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=1)
