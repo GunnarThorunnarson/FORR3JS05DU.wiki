@@ -22,6 +22,6 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Create an Export Fallback with export default
 1. Import a Default Export
 
-**Slepptu síðustu 4 æfingunum um Promise**
+_Slepptu síðustu 4 æfingunum um Promise_
 
 ---
