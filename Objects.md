@@ -1,5 +1,3 @@
-**Í vinnslu**
-
 * [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
 * [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
