@@ -9,6 +9,10 @@ _Vor2021, í vinnslu/endurskoðun_
 1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 1. [Vefgrein: IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 
+### Skoðaðu 
+- [includes](https://scrimba.com/c/c7vd2fV)
+- [Sets](https://scrimba.com/c/cKLZQsD)
+
 ---
 
 Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
@@ -29,17 +33,14 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Write Concise Object Literal Declarations Using Object Property Shorthand
 1. Write Concise Declarative Functions with ES6
 
-Sleppa: 
-1. _Use Destructuring Assignment to Extract Values from Objects_
-1. _Use Destructuring Assignment to Assign Variables from Objects_
-1. _Use Destructuring Assignment to Assign Variables from Nested Objects_
-1. _Use Destructuring Assignment to Assign Variables from Arrays_
-1. _Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements_
-1. _Use Destructuring Assignment to Pass an Object as a Function's Parameters_
+**Sleppa:** 
+- _Use Destructuring Assignment to Extract Values from Objects_
+- _Use Destructuring Assignment to Assign Variables from Objects_
+- _Use Destructuring Assignment to Assign Variables from Nested Objects_
+- _Use Destructuring Assignment to Assign Variables from Arrays_
+- _Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements_
+- _Use Destructuring Assignment to Pass an Object as a Function's Parameters_
 
 ---
 
-### Skoðið einnig eftirfarandi 
-- [includes](https://scrimba.com/c/c7vd2fV)
-- [Sets](https://scrimba.com/c/cKLZQsD)
----
+
