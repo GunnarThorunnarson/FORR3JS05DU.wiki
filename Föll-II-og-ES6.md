@@ -25,7 +25,6 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Set Default Parameters for Your Functions  _(Sjá **IIFE** áður)_
 1. Use the Rest Parameter with Function Parameters
 1. Use the Spread Operator to Evaluate Arrays In-Place
-1. _Use Destructuring Assignment
 1. Create Strings using Template Literals
 1. Write Concise Object Literal Declarations Using Object Property Shorthand
 1. Write Concise Declarative Functions with ES6
