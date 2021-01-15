@@ -1,6 +1,6 @@
 _Vor2021, í vinnslu/endurskoðun_
 
-### Föll II
+#### Föll II
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 1. [Function Expressions (myndband)](https://scrimba.com/c/cGmJDkt7)
@@ -9,9 +9,6 @@ _Vor2021, í vinnslu/endurskoðun_
 1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 1. [Vefgrein: IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 
-### Skoðaðu 
-- [includes](https://scrimba.com/c/c7vd2fV)
-- [Sets](https://scrimba.com/c/cKLZQsD)
 
 ---
 
@@ -42,5 +39,9 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 - _Use Destructuring Assignment to Pass an Object as a Function's Parameters_
 
 ---
+
+#### Includes og Sets 
+- [includes](https://scrimba.com/c/c7vd2fV)
+- [Sets](https://scrimba.com/c/cKLZQsD)
 
 
