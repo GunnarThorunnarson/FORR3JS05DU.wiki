@@ -13,7 +13,6 @@ Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://sc
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
 :
 
-1. Use class Syntax to Define a Constructor Function
 1. Use getters and setters to Control Access to an Object
 1. Create a Module Script
 1. Use export to Share a Code Block
@@ -22,6 +21,8 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 1. Create an Export Fallback with export default
 1. Import a Default Export
 
-_Slepptu síðustu 4 æfingunum um Promise_
+Sleppa:
+- _Use class Syntax to Define a Constructor Function_
+- _síðustu 4 æfingunum um Promise_
 
 ---
