@@ -14,7 +14,7 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 :
 1. Use class Syntax to Define a Constructor Function
 1. Use getters and setters to Control Access to an Object
-1. Create a Module Script
+1. Create a Module Script (Understanding the Difference between import and require)
 1. Use export to Share a Code Block
 1. Reuse JavaScript Code Using import
 1. Use * to Import Everything from a File
