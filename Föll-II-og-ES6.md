@@ -1,5 +1,3 @@
-_Vor2021, í vinnslu/endurskoðun_
-
 #### Föll II
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
