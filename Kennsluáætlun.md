@@ -22,8 +22,6 @@
 
 ---
 
-<!--
-
 #### Vika 3 (18.01 - 24.01)
 
 1. [Föll II og ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II-og-ES6)
