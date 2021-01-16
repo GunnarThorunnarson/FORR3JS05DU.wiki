@@ -24,14 +24,14 @@
 
 <!--
 
-#### Vika 3
+#### Vika 3 (18.01 - 24.01)
 
-1. [ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/ES6)
+1. [Föll II og ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II-og-ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
 ---
 
-
+<!--
 
 #### Vika 4
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
