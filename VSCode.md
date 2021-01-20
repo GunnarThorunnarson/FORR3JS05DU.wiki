@@ -1,5 +1,8 @@
-Dæmi 2 `console.log("inline code");` er það ekki.
- 
+Dæmi 2 `var example = true` sfs
+
+sdf
+
+
 ```JavaScript
 console.log("dæmi");
 // comment  
