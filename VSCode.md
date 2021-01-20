@@ -9,7 +9,7 @@
 
 #### Að keyra JavaScript skrá í VS Code
 
-    ```JavaScript
+    ```
     Click View→terminal
     Type: node YourFileName.js
     ```
