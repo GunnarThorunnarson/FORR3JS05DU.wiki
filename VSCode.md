@@ -30,7 +30,7 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
     <title>Document</title>
 </head>
 <body>
-<script src="app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
 ```
