@@ -9,10 +9,8 @@
 
 #### Að keyra JavaScript skrá í VS Code
 
-    ```
-    Click View→terminal
-    Type: node YourFileName.js
-    ```
+ 1. Click View→terminal
+ 1. Type: node YourFileName.js
 
 Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum fylgir [npm](https://www.npmjs.com/) (ein sog pip er fyrir python) sem er package manager.
 
