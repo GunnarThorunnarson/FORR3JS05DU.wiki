@@ -1,4 +1,4 @@
-### JavaScript og Visual Studio Code editor [JavaScript in Visual Studio Code](https://code.visualstudio.com/docs/languages/javascript)
+#### [JavaScript in Visual Studio Code](https://code.visualstudio.com/docs/languages/javascript)
 - IntelliSense
 - Snippets
 - JSDoc support
@@ -7,7 +7,7 @@
 
 --- 
 
-### Að keyra JavaScript skrá í VS Code
+#### Að keyra JavaScript skrá í VS Code
     ```JavaScript
     Click View→terminal
     Type: node YourFileName.js
@@ -17,7 +17,7 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 
 ---
 
-### Að keyra JavaScript í html skrá
+#### Að keyra JavaScript í html skrá
 1. Búðu til JavaScript skrá og gefðu henni heiti t.d. `app.js`
 1. Búðu til html skrá t.d. `index.html` og vísaðu á JavaScript skrá með html taginu `<script>`
 
