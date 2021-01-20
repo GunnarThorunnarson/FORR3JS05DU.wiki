@@ -1,5 +1,6 @@
 ### Efnisyfirlit
 * [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kennslu%C3%A1%C3%A6tlun)
+* [Visual Studio Code](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 <!-- * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir) -->
 
 #### Málfræði
