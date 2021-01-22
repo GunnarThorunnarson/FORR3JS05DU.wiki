@@ -3,6 +3,16 @@
 * [Visual Studio Code](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 <!-- * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir) -->
 
+#### Verkefni
+* [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
+* [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md)
+<!--
+* [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni3.md)
+* [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni4.md)
+* [Verkefni 5: App](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-SPA.md)
+* [Verkefni 5: Leikur](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-Leikur.md)
+-->
+
 #### Málfræði
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
@@ -12,18 +22,6 @@
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
 1. [Föll II & ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II-og-ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
-
-
-#### Verkefni
-
-* [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
-* [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md)
-<!--
-* [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni3.md)
-* [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni4.md)
-* [Verkefni 5: App](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-SPA.md)
-* [Verkefni 5: Leikur](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-Leikur.md)
--->
 
 #### Efnisþættir
 
@@ -37,6 +35,9 @@
 - [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 - [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 -->
+
+
+
 
 
 
