@@ -24,10 +24,11 @@
 * [Verkefni 5: App](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-SPA.md)
 * [Verkefni 5: Leikur](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-Leikur.md)
 -->
-<!--
+
 #### Efnisþættir
 
 - [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+<!--
 - [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 - [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 - [State based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/State-based-UI)
