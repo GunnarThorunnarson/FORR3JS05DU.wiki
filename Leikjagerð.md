@@ -7,10 +7,11 @@
 
 - [2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 - [Code Asteroids in JavaScript (1979 Atari game) - tutorial](https://www.youtube.com/watch?v=H9CSWMxJx84)
+- [Learn Javascript through a Game](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 
 ---
-
-### Skynjarar í snjallsíma
+<!--
+### Símaleikir með notkun á skynjurum.
 
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
 - [Generic Sensor API playground](https://intel.github.io/generic-sensor-demos/)
@@ -23,9 +24,6 @@
 - [5 Mobile Games You Control in Crazy Ways](https://www.makeuseof.com/tag/mobile-games-crazy-control/)
 - [Getting The Ball Rolling With DeviceMotion](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html)
 - [2D maze game with device orientation (Phaser library)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/HTML5_Gamedev_Phaser_Device_Orientation)
-
-
-<!--
-- [Creating HTML5 Games in Vanilla JavaScript](https://medium.com/@snggeng/creating-html5-games-in-vanilla-javascript-part-i-4b37ba947e10)
-- [Learn Javascript through a Game](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 -->
+
+
