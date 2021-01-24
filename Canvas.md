@@ -23,13 +23,9 @@ Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mo
 Í app.js
 
 ```
+// canvas er breyta sem geymir vísun á <canvas> í html skrá.
 var canvas = document.getElementById('tutorial');
 var ctx = canvas.getContext('2d');
 
 ```
-
-<!--
-* [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
-* [Project: Electronic Life](https://eloquentjavascript.net/2nd_edition/07_elife.html)
--->
  
