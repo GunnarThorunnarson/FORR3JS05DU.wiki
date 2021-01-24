@@ -4,7 +4,7 @@ Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mo
 #### Canvas uppsetning
 Í index.html
 
-```
+```HTML
 <!DOCTYPE html>
 <html>
 <head>
