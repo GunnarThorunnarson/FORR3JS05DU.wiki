@@ -5,5 +5,7 @@
 1. [Khan Academy: Natural Simulations](https://www.khanacademy.org/computing/computer-programming/programming-natural-simulations)
 
 <!--
-http://buildnewgames.com/simulating-natural-systems/
+* [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
+* [Project: Electronic Life](https://eloquentjavascript.net/2nd_edition/07_elife.html)
+* http://buildnewgames.com/simulating-natural-systems/
 -->
