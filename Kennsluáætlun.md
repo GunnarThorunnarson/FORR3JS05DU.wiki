@@ -29,15 +29,14 @@
 
 ---
 
-<!--
-
-#### Vika 4
+#### Vika 4 og 5 ( 25.01 - 07.02)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. [Vefleikur]()
+1. [Tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
 ---
 
-#### Vika 5 
+<!--
+#### Vika 6 
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
