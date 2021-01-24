@@ -13,7 +13,7 @@
 * [Verkefni 5: Leikur](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-Leikur.md)
 -->
 
-#### Efni
+#### Námsefni
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
