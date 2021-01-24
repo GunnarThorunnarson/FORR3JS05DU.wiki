@@ -27,10 +27,10 @@ Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mo
 var canvas = document.getElementById('tutorial');
 var ctx = canvas.getContext('2d');
 
-// rauður litur
+// rauður fylltur litur
 ctx.fillStyle = 'rgb(200, 0, 0)';
 
-// rétthyrningur með rauðum lit
+// rétthyrningur með rauðum fylltum lit
 ctx.fillRect(10, 10, 50, 50);
 
 ```
