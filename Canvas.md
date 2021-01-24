@@ -1,7 +1,7 @@
-### Canvas API
+#### Canvas API
 Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
 
-### Canvas uppsetning
+#### Canvas uppsetning
 Í index.html
 
 ```
