@@ -1,5 +1,5 @@
 ### Canvas API
-Fylgdu [MDN: Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
+Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
 
 ### Canvas uppsetning
 Í index.html
