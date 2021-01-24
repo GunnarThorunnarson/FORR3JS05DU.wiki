@@ -22,10 +22,16 @@ Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mo
 ```
 Í app.js
 
-```
+```JavaScript
 // canvas er breyta sem geymir vísun á <canvas> í html skrá.
 var canvas = document.getElementById('tutorial');
 var ctx = canvas.getContext('2d');
+
+// rauður litur
+ctx.fillStyle = 'rgb(200, 0, 0)';
+
+// rétthyrningur með rauðum lit
+ctx.fillRect(10, 10, 50, 50);
 
 ```
  
