@@ -13,7 +13,7 @@
 * [Verkefni 5: Leikur](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-Leikur.md)
 -->
 
-#### Málfræði
+#### Efni
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
@@ -22,10 +22,9 @@
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
 1. [Föll II & ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II-og-ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
+1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
-#### Efnisþættir
-
-- [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 <!--
 - [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 - [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
@@ -33,7 +32,6 @@
 - [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 - [Templates](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 - [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-- [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 -->
 
 
