@@ -2,6 +2,7 @@
 ### Leikjaþróun 
 [Web Game development](https://developer.mozilla.org/en-US/docs/Games)
 
+---
 
 #### Tutorials: Vanilla JavaScript Games
 
