@@ -1,5 +1,6 @@
 #### Canvas API
 Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
+_sleppa; Path2D, SVG paths_
 
 ---
 
