@@ -32,7 +32,7 @@
 <!--
 
 #### Vika 4
-1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Vefleikur]()
 
 ---
