@@ -14,11 +14,12 @@ Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mo
 <html>
 <head>
     <meta charset='utf-8'>
-    <title>Verkefni 2</title>
+    <title>Verkefni 3.1</title>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
 </head>
 <body>
+    <!-- breyttu breidd og hæð -->
     <canvas id="tutorial" width="150" height="150"></canvas>
     <script src='app.js'></script>
 </body>
