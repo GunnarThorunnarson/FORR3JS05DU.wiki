@@ -7,13 +7,16 @@
 #### Tutorials: Vanilla JavaScript Games
 
 - [2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
-- [Part 1: Object building practice](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)
-- [Part 2: Object building practice (Adding features to our bouncing balls demo)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 - [Learn Javascript through a Game](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 - [Code Asteroids in JavaScript (1979 Atari game) - tutorial](https://www.youtube.com/watch?v=H9CSWMxJx84)
 
 
 ---
+
+#### Leikir með Prototype
+
+- [Part 1: Object building practice](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)
+- [Part 2: Object building practice (Adding features to our bouncing balls demo)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 
 <!--
 https://medium.com/@danny.jamesbuckley/how-to-build-a-physics-javascript-game-bcbb3a59288a
