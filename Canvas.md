@@ -2,7 +2,7 @@
   1. Basic usage, 
      - sjá sýnidæmi hér að neðan
   1. Drawing shapes, 
-     - sleppa; Path2D, SVG paths
+     - sleppa `Path2D` og `SVG paths`
   1. Applying styles and colors
   1. Drawing text
   1. Using images
