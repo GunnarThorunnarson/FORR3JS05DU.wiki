@@ -29,13 +29,29 @@
 
 ---
 
-#### Vika 4 og 5 ( 25.01 - 07.02)
+#### Vika 4 ( 25.01 - 31.01)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
 ---
 
+#### Vika 5 (01.02 - 07.02)
+Tímarnir verða á **Microsoft Teams** þessa vikuna. 
+
+Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md) er fyrir sunnudag 7. febrúar (miðnætti).
+
+- Mánudagur: 
+   1. Farið er í grunnatriðin í [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) með Canvas APi og JavaScript.
+   1. Kennari fer yfir lausnir á verkefni 2.
+- Miðvikudagur: 
+   - Vinna í Verkefni 3.2 - Leikur
+- Fimmtudagur: 
+   - Vinna í Verkefni 3.2 - Leikur
+- Föstudagur: 
+   - Vinna í Verkefni 3.2 - Leikur 
+
 <!--
+
 #### Vika 6 
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
