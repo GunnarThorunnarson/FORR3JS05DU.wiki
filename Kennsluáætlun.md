@@ -50,6 +50,8 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 - Föstudagur: 
    - Vinna í Verkefni 3.2 - Leikur 
 
+---
+
 <!--
 
 #### Vika 6 
