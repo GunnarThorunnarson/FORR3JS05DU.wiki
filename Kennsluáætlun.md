@@ -49,6 +49,7 @@ Tímarnir verða á **Microsoft Teams** þessa vikuna (ekki í skóla).
    - Vinna í Verkefni 3.2 - Leikur 
 
 Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md) er fyrir sunnudag 7. febrúar (miðnætti).
+
 ---
 
 <!--
