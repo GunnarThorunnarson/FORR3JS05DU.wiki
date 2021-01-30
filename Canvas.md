@@ -1,7 +1,15 @@
 #### Canvas API
-Fylgdu tutorial og lærðu á grunnatriðin í [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
-
-- _sleppum; Path2D, SVG paths_
+- [Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
+  1. Basic usage, _sjá sýnidæmi hér að neðan_
+  2. Drawing shapes, _sleppa; Path2D, SVG paths_
+  3. Applying styles and colors
+  4. Drawing text
+  5. Using images
+  6. Transformations
+  7. Compositing and clipping
+  8. **Geyma fyrir leikjagerð**: Basic animations _(skoða sýnidæmi lauslega)_
+  9. **Geyma fyrir leikjagerð**: Advanced animations _(skoða sýnidæmi mjög vel)_
+- [HTML5 Canvas Tutorial for Beginners (myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
 
 ---
 
