@@ -1,11 +1,17 @@
 [Web Game development](https://developer.mozilla.org/en-US/docs/Games)
 
+#### Grunnaðgerðir í leikjagerð með JavaScript og Canvas
+
+[Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) með skýringum útfrá [Advanced animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations)
+   - [Scheduled updates (basic animation)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations#scheduled_updates) 
+   - [Desktop mouse and keyboard controls (sleppa Phaser)](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Desktop_with_mouse_and_keyboard)
+
 ---
 
 #### Tutorials: Vanilla JavaScript Games in Canvas API.
 
 - [2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
-- [Learn Javascript through a Game](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
+- [Learn Javascript through a Game (snake)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 - [Myndband: HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=15)
 - [Myndband: Code Asteroids in JavaScript (1979 Atari game) - tutorial](https://www.youtube.com/watch?v=H9CSWMxJx84)
 
