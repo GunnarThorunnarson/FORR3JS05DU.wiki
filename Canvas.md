@@ -1,5 +1,6 @@
-[HTML5 Canvas Tutorial for Beginners (myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
-[Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
+- [HTML5 Canvas Tutorial for Beginners (myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
+
+- [Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
   1. Basic usage, _sjá sýnidæmi hér að neðan_
   1. Drawing shapes, _sleppa; Path2D, SVG paths_
   1. Applying styles and colors
@@ -10,10 +11,9 @@
   1. **Geyma fyrir leikjagerð**: Basic animations _(skoða sýnidæmi lauslega)_
   1. **Geyma fyrir leikjagerð**: Advanced animations _(skoða sýnidæmi mjög vel)_
 
-
 ---
 
-#### Sýnidæmi
+#### Sýnidæmi (uppsetning)
 
 Í index.html
 
@@ -22,9 +22,8 @@
 <html>
 <head>
     <meta charset='utf-8'>
-    <title>Verkefni 3.1</title>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <title>Canvas sýnidæmi</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>  
 </head>
 <body>
     <!-- breyttu breidd og hæð -->
