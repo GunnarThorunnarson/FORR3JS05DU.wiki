@@ -36,9 +36,7 @@
 ---
 
 #### Vika 5 (01.02 - 07.02)
-Tímarnir verða á **Microsoft Teams** þessa vikuna. 
-
-Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md) er fyrir sunnudag 7. febrúar (miðnætti).
+Tímarnir verða á **Microsoft Teams** þessa vikuna (ekki í skóla). 
 
 - Mánudagur: 
    1. Farið er í grunnatriðin í [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) með Canvas APi og JavaScript.
@@ -50,6 +48,7 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 - Föstudagur: 
    - Vinna í Verkefni 3.2 - Leikur 
 
+Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md) er fyrir sunnudag 7. febrúar (miðnætti).
 ---
 
 <!--
