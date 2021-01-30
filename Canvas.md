@@ -1,6 +1,8 @@
 - [Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
-  1. Basic usage, _sjá sýnidæmi hér að neðan_
-  1. Drawing shapes, _sleppa; Path2D, SVG paths_
+  1. Basic usage, 
+     - sjá sýnidæmi hér að neðan
+  1. Drawing shapes, 
+     - sleppa; Path2D, SVG paths
   1. Applying styles and colors
   1. Drawing text
   1. Using images
