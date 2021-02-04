@@ -52,15 +52,15 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 
 ---
 
-<!--
 
-#### Vika 6 
+
+#### Vika 6 (08.02 - 14.02)
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
 ---
-
+<!--
 #### Vika 6 - (26.10 - 1.11)
 
 1. UI states og síun
