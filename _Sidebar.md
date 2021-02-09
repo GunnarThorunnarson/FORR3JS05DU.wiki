@@ -8,11 +8,7 @@
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md) 
   * [Verkefni 2 lausn](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2_lausn.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md)
-<!--
-* [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni4.md)
-* [Verkefni 5: App](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-SPA.md)
-* [Verkefni 5: Leikur](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/verkefni/Verkefni5-Leikur.md)
--->
+* [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 
 #### Námsefni
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
