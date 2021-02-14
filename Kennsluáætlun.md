@@ -60,27 +60,19 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
 ---
+
+#### Vika 6 - (15.01 - 21.02)
+
+1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
+1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
+
+---
+
 <!--
-#### Vika 6 - (26.10 - 1.11)
-
-1. UI states og síun
-
-
----
-
 #### Vika 7 
-
+ - vefapp.
 ---
-
 #### Vika 8
-
-  - Vefapp.
-
----
-
-#### Vika 9
-
-  - Vefapp.
-
+  - vefapp.
 ---
 -->
