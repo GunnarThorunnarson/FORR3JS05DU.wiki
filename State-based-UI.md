@@ -41,7 +41,7 @@ In general, converting strings to DOM is not a good idea. The better way is to u
 
 
 
-### State-based UI component.
+### Ítarefni: State-based UI component.
 - Vefgrein: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/)
 - Kóðadæmi: [State-based UI with template literal](https://codepen.io/cferdinandi/pen/ZEbvojj) 
 - Kóðadæmi (ítarefni): [reusable state-based UI component](https://codepen.io/cferdinandi/pen/bGVaKGa)
