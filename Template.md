@@ -2,14 +2,12 @@ State is data at a particular moment in time. It’s the present "state" of your
 
 ---
 
-#### JavaScript aðferðir til að búa til html.
+## JavaScript aðferðir til að búa til html.
 - [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
 <!--
 - [insertAdjacentHTML](https://www.javascripttutorial.net/javascript-dom/javascript-insertadjacenthtml/)
 - [Image smiður](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/Image) 
 -->
-
----
 
 ## String concatenation + innerHTML  
 
