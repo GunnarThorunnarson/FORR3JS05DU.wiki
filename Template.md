@@ -1,15 +1,18 @@
+
 State is data at a particular moment in time. It’s the present "state" of your data. You use JavaScript to build the DOM based on the current data state. Given our data, this is how the DOM should look. Then you render an updated layout.
 
 ---
 
-## JavaScript aðferðir til að búa til html.
+### JavaScript aðferðir til að búa til html.
 - [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
 <!--
 - [insertAdjacentHTML](https://www.javascripttutorial.net/javascript-dom/javascript-insertadjacenthtml/)
 - [Image smiður](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/Image) 
 -->
 
-## String concatenation + innerHTML  
+---
+
+### String concatenation + innerHTML  
 
 ```JavaScript
 const headingText = 'I am a heading!';
@@ -29,7 +32,7 @@ Ath. Nota sanitizer fall t.d. [DOMPurify](https://github.com/cure53/DOMPurify) t
 
 ---
 
-## [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) + innerHTML 
+### [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) + innerHTML 
 
 ```JavaScript
 const headingText = 'I am a heading!';
@@ -43,7 +46,7 @@ document.body.innerHTML = markup;
 ```
 ---
 
-## Nested Template literals + [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) + [join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join#:~:text=The%20join()%20method%20creates,returned%20without%20using%20the%20separator.) + innerHTML
+### Nested Template literals + [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) + [join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join#:~:text=The%20join()%20method%20creates,returned%20without%20using%20the%20separator.) + innerHTML
 
 ```JavaScript
 const dogs = [
@@ -69,7 +72,7 @@ Sjá nánari kóðaskýringar á [Templating html with template strings](https:/
 
 ---
 
-## Template literals + map + [Ternary](https://gomakethings.com/ternary-operators/) + innerHTML
+### Template literals + map + [Ternary](https://gomakethings.com/ternary-operators/) + innerHTML
 
 
 
@@ -91,7 +94,7 @@ document.body.innerHTML = markup;
 
 ---
 
-## Template literal + data object + function + innerHTML
+### Template literal + data object + function + innerHTML
 
 ```JavaScript
 
@@ -120,7 +123,7 @@ document.body.innerHTML = markup;
 
 ---
 
-## createElement + appendChild 
+### createElement + appendChild 
 
 ```JavaScript
 const headingText = 'I am a heading!';
@@ -135,7 +138,7 @@ document.body.appendChild(container);
 
 ---
 
-## createElement API + template literal + map 
+### createElement API + template literal + map 
 
 ```JavaScript
 
@@ -160,7 +163,7 @@ template(data.products);
 
 ---
 
-## DocumentFragment 
+### DocumentFragment 
 
 Hægt er að nota document fragments (sem eyðist eftir notkun) í stað þess að búa til div element sem ílát (e. containter).
 
@@ -181,6 +184,7 @@ Sjá nánar [DocumentFragment](https://www.javascripttutorial.net/javascript-dom
 
 ---
 
+<!--
 <br>
 
 # Ítarefni
@@ -256,3 +260,4 @@ A built-in &lt;template&gt; element serves as a storage for HTML markup template
 - [Handlebars (complex)](https://handlebarsjs.com/)
 
 ---
+-->
