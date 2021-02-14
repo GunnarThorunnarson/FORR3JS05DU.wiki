@@ -52,8 +52,6 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 
 ---
 
-
-
 #### Vika 6 (08.02 - 14.02)
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
@@ -61,7 +59,7 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 
 ---
 
-#### Vika 6 - (15.01 - 21.02)
+#### Vika 7 - (15.01 - 21.02)
 
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
@@ -69,10 +67,10 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 ---
 
 <!--
-#### Vika 7 
+#### Vika 8 
  - vefapp.
 ---
-#### Vika 8
+#### Vika 9
   - vefapp.
 ---
 -->
