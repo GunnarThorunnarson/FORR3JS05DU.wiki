@@ -1,9 +1,9 @@
-### Efnisyfirlit
+## Efnisyfirlit
 * [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kennslu%C3%A1%C3%A6tlun)
 * [Visual Studio Code](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 <!-- * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir) -->
 
-#### Verkefni
+### Verkefni
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md) 
   * [Verkefni 2 lausn](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2_lausn.md)
@@ -11,7 +11,7 @@
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 * [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
 
-#### Námsefni
+### Námsefni
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
