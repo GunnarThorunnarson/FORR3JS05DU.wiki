@@ -7,11 +7,14 @@
 
 ### Fetch API
 
-Fetch er notað til að sækja t.d. JSON skrá yfir netið. Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server.
-Þú getur notað [Gist](https://www.liquidweb.com/kb/little-known-ways-to-utilize-github-gists/) á Github til að hýsa JSON skránna. Veldu `raw` og afritaðu vefslóð (url) á JSON.
+Fetch er notað til að sækja t.d. JSON skrá yfir netið. 
 
 - [Fetching data from the server (vefgrein)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data).
 - [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)
+
+Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server einsog t.d. [NodeJS - a Simple HTTP Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server).
+
+Þú getur einnig notað t.d. [Gist](https://www.liquidweb.com/kb/little-known-ways-to-utilize-github-gists/) á Github til að hýsa JSON. Veldu `raw` og afritaðu vefslóð (url) á JSON.
 
 #### Kóðasýnidæmi
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
@@ -25,4 +28,3 @@ Fetch er notað til að sækja t.d. JSON skrá yfir netið. Fetch sækir ekki JS
 #### Web APIs  
 - [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction) vefgrein.
 - [LocalStorage tutorial](https://www.javascripttutorial.net/web-apis/javascript-localstorage/)
-- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
