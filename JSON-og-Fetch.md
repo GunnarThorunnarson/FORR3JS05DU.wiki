@@ -11,13 +11,12 @@ Fetch er notað til að sækja t.d. JSON skrá yfir netið. Fetch sækir ekki JS
 Þú getur notað [Gist](https://www.liquidweb.com/kb/little-known-ways-to-utilize-github-gists/) á Github til að hýsa JSON skránna. Veldu `raw` og afritaðu vefslóð (url) á JSON.
 
 - [Fetching data from the server (vefgrein)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data).
-- [Fetch API tutorial](https://www.javascripttutorial.net/javascript-fetch-api/)
-
+- [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)
 
 #### Kóðasýnidæmi
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
-1. Sýnidæmi: [Fetch og promise](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/synidaemi.fetch_promise_json.html)
-1. [Að sækja JSON hýst með Gist á Github með fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/fetchJson.html)
+1. [Fetch: Að sækja JSON hýst með Gist á Github](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/FetchJsonGist.html)
+1. [Fetch og promise](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/synidaemi.fetch_promise_json.html)
 1. Sýnidæmi: [Að birta JSON gögn með for lykkju](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/forlykkja.html)
 1. Sýnidæmi: [Að færa JSON gögn í fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/nyttfylki.html)
 
