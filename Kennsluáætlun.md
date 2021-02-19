@@ -66,11 +66,15 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 
 ---
 
-<!--
-#### Vika 8 
- - vefapp.
+#### Vika 8 (22.02 - 28.02)
+
+1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+1. [Verkefni 6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni6.md)
+
 ---
-#### Vika 9
-  - vefapp.
+
+#### Vika 9 (01.03 - 02.03)
+
+1. Klára verkefni 6
+
 ---
--->
