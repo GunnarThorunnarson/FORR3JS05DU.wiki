@@ -5,14 +5,12 @@
 
 ---
 
-### Fetch 
-- [Fetching data from the server](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data) (vefgrein).
+### Fetch API
+Fetch er notað til að sækja t.d. JSON skrá yfir netið. 
+Fetch sækir ekki JSON skrá í tölvunni nema þú notar local server.
+
+- [Fetching data from the server (vefgrein)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data).
 - [Fetch API tutorial](https://www.javascripttutorial.net/javascript-fetch-api/)
-
-<!-- 
-   -  freecode camp: fjórum æfingunum sem eru um Promise_
-
--->
 
 #### Kóðasýnidæmi
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/)
@@ -22,7 +20,7 @@
 
 ---
 
-#### Vefur  
+#### Web APIs  
 - [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction) vefgrein.
 - [LocalStorage tutorial](https://www.javascripttutorial.net/web-apis/javascript-localstorage/)
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
