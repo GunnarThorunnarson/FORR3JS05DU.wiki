@@ -1,7 +1,7 @@
 ### JSON
 - [JSON og Stringify og Parse aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/1_JSON_stingify_parse.js)
 - Sýndiæmi: [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/2_JSON_EXAMPLES.json)
-- [JSON Lint validator](https://jsonlint.com/)
+- [JSON Lint validator](https://jsonlint.com/) til að kanna villur.
 
 ---
 
