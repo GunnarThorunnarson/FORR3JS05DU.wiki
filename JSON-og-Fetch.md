@@ -25,5 +25,5 @@ Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server ei
 ---
 
 #### Web APIs  
-- [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction) vefgrein.
+- [Introduction to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
 - [LocalStorage tutorial](https://www.javascripttutorial.net/web-apis/javascript-localstorage/)
