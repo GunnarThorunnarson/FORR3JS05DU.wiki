@@ -13,7 +13,6 @@ Fetch er notað til að sækja t.d. JSON skrá yfir netið.
 - [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)
 
 Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server einsog t.d. [NodeJS - a Simple HTTP Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server).
-
 Þú getur einnig notað t.d. [Gist](https://www.liquidweb.com/kb/little-known-ways-to-utilize-github-gists/) á Github til að hýsa JSON. Veldu `raw` og afritaðu vefslóð (url) á JSON.
 
 #### Kóðasýnidæmi
