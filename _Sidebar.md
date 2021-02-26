@@ -10,6 +10,7 @@
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 * [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
+  * [Verkefni 5 lausn](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V5_lausn.html)
 * [Verkefni 6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni6.md)
 
 ### Námsefni
