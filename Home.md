@@ -6,5 +6,3 @@ Model) í veflausnum. Söfn eru skoðuð og notuð til að einfalda verk og við
 viðmótsforrita með notkun JavaScript.
 
 
-**Efni bætist við jafnt og þétt er líður á önnina.**
-
