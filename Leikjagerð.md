@@ -19,6 +19,9 @@
 ---
 
 <!--
+#### Leikir sem eru ekki í Canvas
+- [Myndband: Space Invaders](https://www.youtube.com/watch?v=3Nz4Yp7Y_uA)
+
 #### Leikir með Prototype
 
 - [Part 1: Object building practice](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)
