@@ -7,7 +7,7 @@
 #### Vika 1 (04.01. - 10.01)
 
 1. Kynning á JavaScript og umhverfi.
-1. Gagnvirkar æfingar með [freeCodeCamp - Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) og gagnvirk myndbandssýnidæmi með [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) 
+1. Gagnvirkar æfingar með [freeCodeCamp - Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) og gagnvirk myndbandssýnidæmi með [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) (einnig á [youtube](https://youtu.be/PkZNo7MFNFg))
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) 
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
 
