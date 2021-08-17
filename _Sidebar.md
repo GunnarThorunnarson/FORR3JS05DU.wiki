@@ -4,8 +4,9 @@
 <!-- * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir) -->
 
 ### Verkefni
-<!--
+
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
+<!--
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md) 
   * [Verkefni 2 lausn](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2_lausn.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md)
@@ -18,11 +19,11 @@
 ### Námsefni
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
-<!--
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
 1. [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
+<!--
 1. [Föll II & ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II-og-ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
