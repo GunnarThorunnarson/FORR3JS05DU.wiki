@@ -4,8 +4,9 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (32 mín). <br>
-Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
+Fylgdu Beau Carnes í **Learn Basic JavaScript** myndböndunum (32 mín). <br>
+Stofnaðu reikning í **freeCodeCamp** <br>
+Gerðu eftirfarandi æfingar í Introduction to JavaScript í freeCodeCamp og haltu utan um framvindu:
 
 
 1. Comment Your JavaScript Code
