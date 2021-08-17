@@ -1,7 +1,10 @@
-#### [JavaScript in Visual Studio Code](https://code.visualstudio.com/docs/languages/javascript)
-- IntelliSense, Snippets, JSDoc support, Hover Information, Signature Help
+#### JavaScript stuðningur í VSCode
 
---- 
+- [Using console.log() debugging in Visual Studio Code](https://christianheilmann.com/2021/07/30/using-console-log-debugging-in-visual-studio-code/)
+- [JavaScript in Visual Studio Code](https://code.visualstudio.com/docs/languages/javascript)
+
+
+---
 
 #### Að keyra JavaScript í VS Code
 Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum fylgir [npm](https://www.npmjs.com/) (ein sog pip er fyrir python) sem er package manager.
@@ -32,6 +35,7 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 </body>
 </html>
 ```
+
 ---
 
 #### Að skoða HTML + JavaScript með VS Code
