@@ -7,8 +7,7 @@
 #### Vika 1 og 2
 
 1. Kynning á JavaScript og umhverfi.
-1. Myndbandssýnidæmi með [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) (einnig á [youtube](https://youtu.be/PkZNo7MFNFg))
-1. Gagnvirkar æfingar með [freeCodeCamp - Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) 
+1. Uppsetning og ritill
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) 
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
 
