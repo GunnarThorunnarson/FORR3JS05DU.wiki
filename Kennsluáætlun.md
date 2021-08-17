@@ -7,7 +7,7 @@
 #### Vika 1 og 2
 
 1. Kynning á JavaScript.
-1. [VSCode ritill og JavaScript](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
+1. [VSCode og JavaScript](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) 
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
 
