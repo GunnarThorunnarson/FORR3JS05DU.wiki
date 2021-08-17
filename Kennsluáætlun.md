@@ -4,7 +4,7 @@
 
 ---
 
-#### Vika 1 (04.01. - 10.01)
+#### Vika 1 og 2
 
 1. Kynning á JavaScript og umhverfi.
 1. Myndbandssýnidæmi með [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) (einnig á [youtube](https://youtu.be/PkZNo7MFNFg))
@@ -14,7 +14,9 @@
 
 ---
 
-#### Vika 2 (11.01 - 17.01)
+<!--
+
+#### Vika 3
 
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
 1. [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
@@ -23,33 +25,24 @@
 
 ---
 
-#### Vika 3 (18.01 - 24.01)
+#### Vika 4
 
 1. [Föll II og ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II-og-ES6)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
 ---
 
-#### Vika 4 ( 25.01 - 31.01)
+#### Vika 5
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
 ---
 
-#### Vika 5 (01.02 - 07.02)
-Tímarnir verða á **Microsoft Teams** þessa vikuna (ekki í skóla). 
+#### Vika 6
 
-- Mánudagur: 
-   1. Farið er í grunnatriðin í [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) með Canvas APi og JavaScript.
-   1. Kennari fer yfir lausnir á verkefni 2.
-- Miðvikudagur: 
-   - Vinna í Verkefni 3.2 - Leikur
-- Fimmtudagur: 
-   - Vinna í Verkefni 3.2 - Leikur
-- Föstudagur: 
-   - Vinna í Verkefni 3.2 - Leikur 
+1. Farið er í grunnatriðin í [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) með Canvas APi og JavaScript.
 
-Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md) er fyrir sunnudag 7. febrúar (kl 22:00).
+1. [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md).
 
 ---
 
@@ -79,3 +72,5 @@ Skil á [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/mast
 1. Klára verkefni 6
 
 ---
+
+-->
