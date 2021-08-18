@@ -1,4 +1,4 @@
-[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_V21.pdf) 
+[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_H21-1.pdf) 
 
 ## Vikuskipulag 
 
