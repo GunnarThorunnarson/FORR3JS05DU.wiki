@@ -4,15 +4,15 @@
 <!-- * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir) -->
 
 ### Verkefni
-<!--
+
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
+<!--
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md) 
-  * [Verkefni 2 lausn](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2_lausn.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 * [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
-  * [Verkefni 5 lausn](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V5_lausn.html)
 * [Verkefni 6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni6.md)
+* [Verkefni 7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni7.md)
 -->
 
 ### Námsefni
