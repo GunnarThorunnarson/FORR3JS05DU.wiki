@@ -4,9 +4,8 @@
 <!-- * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir) -->
 
 ### Verkefni
-
-* [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
 <!--
+* [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md) 
   * [Verkefni 2 lausn](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2_lausn.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md)
