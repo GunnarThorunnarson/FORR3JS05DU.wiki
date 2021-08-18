@@ -10,7 +10,7 @@
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 
 ---
-<!--
+
 #### Vika 34 (23.08 - 29.08)
 
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) 
@@ -22,11 +22,16 @@
 
 ---
 
-
+<!--
 
 #### Vika 3
 
 1. [Föll II og ES6](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II-og-ES6)
+
+---
+
+#### Vika 4
+
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 
 ---
@@ -34,14 +39,7 @@
 #### Vika 5
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
-
----
-
-#### Vika 6
-
 1. Farið er í grunnatriðin í [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) með Canvas APi og JavaScript.
-
-1. [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md).
 
 ---
 
