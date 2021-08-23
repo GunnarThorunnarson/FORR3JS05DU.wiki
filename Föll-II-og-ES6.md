@@ -38,9 +38,9 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 - _Use Destructuring Assignment to Pass an Object as a Function's Parameters_
 
 ---
-
+<!--
 #### Includes og Sets 
 - [includes](https://scrimba.com/c/c7vd2fV)
 - [Sets](https://scrimba.com/c/cKLZQsD)
 
-
+-->
