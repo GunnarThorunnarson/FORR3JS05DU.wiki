@@ -8,7 +8,7 @@
 1. [Classes(vefgrein)](https://javascript.info/classes)
 
 ---
-
+<!--
 Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
 :
@@ -23,4 +23,5 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 
 _Slepptu síðustu 4 æfingunum um Promise_
 
+-->
 ---
