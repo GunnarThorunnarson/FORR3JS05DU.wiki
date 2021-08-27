@@ -24,4 +24,4 @@ Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/
 _Slepptu síðustu 4 æfingunum um Promise_
 
 -->
----
+
