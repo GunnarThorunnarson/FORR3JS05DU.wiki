@@ -3,11 +3,15 @@
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
 
 #### Class
-1. [Class (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 1. [Classes(myndband)](https://scrimba.com/c/cQnMDHD)
-1. [Classes(vefgrein)](https://javascript.info/classes)
+1. [Class basic syntax](https://javascript.info/class)
+1. [Class inheritance](https://javascript.info/class-inheritance)
+<!-- 
+1. [Class (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+-->
 
 ---
+
 <!--
 Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
