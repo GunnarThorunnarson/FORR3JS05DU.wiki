@@ -1,9 +1,9 @@
 #### Prototype 
-1. [Myndband og vefgrein: A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
+1. [A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
 
 #### Class
-1. [Classes(myndband)](https://scrimba.com/c/cQnMDHD)
+1. [Classes (myndband)](https://scrimba.com/c/cQnMDHD)
 1. [Class basic syntax](https://javascript.info/class)
 1. [Class inheritance](https://javascript.info/class-inheritance)
 <!-- 
