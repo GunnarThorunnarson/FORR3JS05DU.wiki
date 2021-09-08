@@ -24,8 +24,8 @@
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
-<!--
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+<!--
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
