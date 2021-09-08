@@ -48,10 +48,3 @@ ctx.fillStyle = 'rgb(200, 0, 0)';
 ctx.fillRect(10, 10, 50, 50);
 
 ```
-<!--
-
----
-- Fun with HTML5 Canvas (JS30)
-- Whack A Mole Game
-
--->
