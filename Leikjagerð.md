@@ -9,7 +9,7 @@
 
 ---
 
-#### Tutorials: Vanilla JavaScript Games in Canvas API.
+#### Tutorials til skoðunar, vanilla JavaScript Games in Canvas API.
 
 - [2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 - [Learn Javascript through a Game (snake)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
