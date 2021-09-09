@@ -2,14 +2,14 @@
 
 ---
 
-#### Grunnaðgerðir í leikjagerð með JavaScript og Canvas
+#### Grunnaðgerðir í leikjagerð með JavaScript og Canvas API.
 1. [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) með skýringum útfrá [Advanced animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations)
 1. [Scheduled updates (basic animation)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations#scheduled_updates) 
 1. [Desktop mouse and keyboard controls (sleppa Phaser)](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Desktop_with_mouse_and_keyboard)
 
 ---
 
-#### Tutorials til skoðunar, vanilla JavaScript Games in Canvas API.
+#### Tutorials til skoðunar, JavaScript leikir gerðir í Canvas API.
 
 - [Vefgrein: 2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 - [Vefgrein: Learn Javascript through a Game (snake)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
