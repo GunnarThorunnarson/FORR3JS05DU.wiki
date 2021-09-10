@@ -11,12 +11,12 @@
 
 
 #### Tutorials til skoðunar, JavaScript leikir gerðir í Canvas API.
-
-- [Vefgrein: 2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
-- [Vefgrein: Learn Javascript through a Game (snake)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 - [Myndband: HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=15)
 - [Myndband: Code Asteroids in JavaScript (1979 Atari game) - tutorial](https://www.youtube.com/watch?v=H9CSWMxJx84)
-
+- [Vefgrein: 2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
+<!--
+- [Vefgrein: Learn Javascript through a Game (snake)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
+-->
 
 ---
 
@@ -25,7 +25,7 @@
 - Game objects: leikjahlutir (hlutir í leik)
 - Player controller (pc): Aðalpersóna sem hægt er að stýra með inntaki frá notanda (stjórntæki).
 - Non player character (npc): Aukapersónur stýrt af reikniritum.
-- obstacles: Hindranir í leik, t.d. veggur.
+- Obstacles: Hindranir í leik, t.d. veggur.
 
 ---
 
