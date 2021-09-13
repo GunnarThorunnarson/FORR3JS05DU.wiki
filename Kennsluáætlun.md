@@ -37,14 +37,14 @@
 
 ---
 
-<!--
+
 
 #### Vika 37 (13.09 - 19.09)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. Farið er í grunnatriðin í [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) með Canvas og JavaScript.
-
+1. [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) 
+1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 ---
-
+<!--
 #### Vika 6 (08.02 - 14.02)
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
