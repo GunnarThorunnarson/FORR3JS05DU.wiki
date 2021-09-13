@@ -41,7 +41,7 @@
 
 #### Vika 37 (13.09 - 19.09)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. [tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) 
+1. [Tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) 
 1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 ---
 <!--
