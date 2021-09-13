@@ -1,4 +1,4 @@
-- [HTML5 Canvas Tutorial for Beginners (myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
+- [HTML5 Canvas Tutorial for Beginners (4 x myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
 - [Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
   1. Basic usage, 
      - sjá sýnidæmi hér að neðan
