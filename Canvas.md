@@ -9,8 +9,6 @@
   1. Using images
   1. Transformations
   1. Compositing and clipping
-  1. Basic animations _(sleppa sýnidæmum)_
-  1. Advanced animations _(skoða sýnidæmi vel)_
 
 ---
 
