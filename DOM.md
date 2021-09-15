@@ -22,4 +22,3 @@
 1. Node söfn:
     - [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList)
     - [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
-1. Interaces [listi yfir öll möguleg interfaces (types of objects)](https://developer.mozilla.org/en-US/docs/Web/API#Interfaces)
