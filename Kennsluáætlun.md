@@ -44,14 +44,14 @@
 1. [Tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) 
 1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 ---
-<!--
-#### Vika 6 (08.02 - 14.02)
+
+#### Vika 38 (20.09 - 26.09)
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
 ---
-
+<!--
 #### Vika 7 - (15.01 - 21.02)
 
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
