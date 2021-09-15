@@ -20,6 +20,6 @@
 #### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/anon/pen/BWLwbN)
 1. [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
-1. [Margir Event Handlers (StopPropagation)](http://codepen.io/anon/pen/OpRjzE)
-1. [Event Delegation  (Event listener á parent element)](http://codepen.io/gunnith/pen/MyjQbm?editors=1010)
+1. [Margir Event Handlers (StopPropagation)](https://codepen.io/gunnith/pen/dyRZpYv)
+1. [Event Delegation  (Event listener á parent element)](https://codepen.io/gunnith/pen/MyjQbm?editors=1010)
 
