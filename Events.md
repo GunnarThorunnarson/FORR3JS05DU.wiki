@@ -1,5 +1,7 @@
 [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 
+---
+
 #### Vefgreinar 
 - [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 - [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
