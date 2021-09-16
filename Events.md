@@ -3,9 +3,9 @@
 - [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 - [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 - [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
-- Beau og Events (youtube):
-  1. [DOM Events](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3)
-  1. [AddEventListener()](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
+- [DOM Events (myndband)](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3)
+- [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
+
 
 ---
 
@@ -24,6 +24,6 @@
 #### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/anon/pen/BWLwbN)
 1. [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
-1. [Margir Event Handlers (StopPropagation)](https://codepen.io/gunnith/pen/dyRZpYv)
+1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
 1. [Event Delegation  (Event listener á parent element)](https://codepen.io/gunnith/pen/MyjQbm?editors=1010)
 
