@@ -1,11 +1,13 @@
-#### Events 
+#### Vefgreinar 
 - [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 - [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 - [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 - [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
+
+#### Myndbönd
 - [DOM Events (myndband)](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3)
 - [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
-
+- [JavaScript DOM Crash Course - Part 3](https://www.youtube.com/watch?v=wK2cBMcDTss&list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s&index=3)
 
 ---
 
