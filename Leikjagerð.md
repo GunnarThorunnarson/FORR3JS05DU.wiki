@@ -3,7 +3,7 @@
 ---
 
 #### Grunnaðgerðir í leikjagerð.
-1. [Basic animation _(sleppa sýnidæmum)_](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations#scheduled_updates) 
+1. [Basic animation _(sleppa sýnidæmum)_](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) 
 1. [Advanced animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
 1. [Keyboard Events](https://www.section.io/engineering-education/keyboard-events-in-javascript/) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/keyboard.html)
 
