@@ -49,26 +49,30 @@
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+1. [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
 
 ---
+
 <!--
-#### Vika 7 - (15.01 - 21.02)
+
+#### Vika 39 - (27.09 - 03.10)
 
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
-
----
-
-#### Vika 8 (22.02 - 28.02)
-
-1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 1. [Verkefni 6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni6.md)
 
 ---
 
-#### Vika 9 (01.03 - 02.03)
+#### Vika 40 (22.02 - 28.02)
 
-1. Klára verkefni 6
+1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+1. [Verkefni 7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni7.md)
+
+---
+
+#### Vika 41 (01.03 - 02.03)
+
+1. Klára verkefni 7
 
 ---
 
