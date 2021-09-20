@@ -5,6 +5,8 @@
 - [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 - [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
 
+---
+
 #### Myndbönd
 1. [DOM Events (myndband)](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3)
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
