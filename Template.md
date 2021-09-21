@@ -1,7 +1,7 @@
 
 1. Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. 
 1. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta svona út. 
-1. Uppfærir (render) svo uppsetningu (layout) og útlit í html.
+1. Þú svo uppfærir (render) uppsetningu (layout) og útlit í html.
 
 ---
 
