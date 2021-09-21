@@ -1,7 +1,7 @@
 
-- State is data at a particular moment in time. It’s the present "state" of your data. 
-- You use JavaScript to build the DOM based on the current data state. Given our data, this is how the DOM should look. 
-- Then you render an updated layout.
+1. Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. 
+1. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta svona út. 
+1. Uppfærir (render) svo uppsetningu (layout) og útlit í html.
 
 ---
 
