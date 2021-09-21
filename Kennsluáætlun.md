@@ -53,7 +53,6 @@
 
 ---
 
-<!--
 
 #### Vika 39 - (27.09 - 03.10)
 
@@ -63,6 +62,7 @@
 
 ---
 
+<!--
 #### Vika 40 (22.02 - 28.02)
 
 1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
