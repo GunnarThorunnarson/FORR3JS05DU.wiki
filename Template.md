@@ -1,5 +1,7 @@
 
-State is data at a particular moment in time. It’s the present "state" of your data. You use JavaScript to build the DOM based on the current data state. Given our data, this is how the DOM should look. Then you render an updated layout.
+- State is data at a particular moment in time. It’s the present "state" of your data. 
+- You use JavaScript to build the DOM based on the current data state. Given our data, this is how the DOM should look. 
+- Then you render an updated layout.
 
 ---
 
