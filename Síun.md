@@ -1,4 +1,4 @@
-
+### Kóðasýnidæmi
 - [Static Filtering](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/staticFilter.js)
 - [Show og hide með CSS](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/show_hide.html)
 
