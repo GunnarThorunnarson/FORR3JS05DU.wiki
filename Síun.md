@@ -1,6 +1,8 @@
 ### Kóðasýnidæmi
-- [Static Filtering](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/staticFilter.js)
-- [Show og hide með CSS](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/show_hide.html)
+
+- [Að nota filter() með fylki af objectum](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/staticFilter.js)
+- [CSS display og JavaScript](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/show_hide.html) 
+<!-- - [How to show and hide elements with vanilla JavaScript](https://gomakethings.com/how-to-show-and-hide-elements-with-vanilla-javascript/) -->
 
 ---
 
