@@ -4,7 +4,7 @@
 1. [7 Javascript Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
 1. [How whitespace is handled by HTML, CSS, and in the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Whitespace#The_issue)
 
-<--
+<!--
 #### Ýmsar DOM vísanir og aðgerðir
 1. [CSS Selectors](https://www.w3schools.com/cssref/css_selectors.asp)
 1. [Static / live NodeList vs HTMLCollection](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/DOMinterfaces.html)
