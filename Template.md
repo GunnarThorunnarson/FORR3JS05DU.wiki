@@ -123,6 +123,7 @@ heading.appendChild(content);
 container.appendChild(heading);
 document.body.appendChild(container);
 ```
+Sjá einnig [append vs appendChild](https://dev.to/ibn_abubakre/append-vs-appendchild-a4m)
 
 ---
 
