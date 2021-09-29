@@ -191,7 +191,7 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 		]};
 	```
 1. Template þ.e. hvernig viðmót(UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) aog [Ternary Operators](https://gomakethings.com/ternary-operators/)
-1. Fall til að rendera template í DOM (html síðu), forðastu að nota InnerHTML
+1. Fall til að rendera template í DOM (html síðu), fara skal með gát með notkun á `InnerHTML` aðferðinni.
 
 #### Sanitize and cross-siting scripting
 Whenever strings are converted to DOM (through whatever method) it has to be checked thoroughly to make sure they are safe. 
