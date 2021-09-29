@@ -1,26 +1,3 @@
-## State-Based UI 
-
-1. [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY)
-1. [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) og [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP) 
-
-Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er Uppfært (render) uppsetning (layout) í html.
-
-#### Með state-based UI nálgun þurfum við þrjá hluti:
-
-1. Data object, þar sem við geymum gögnin okkar.	
-	```JavaScript
-	let data = {
-		listItems: [
-			'Veterinarian',
-			'Beach Bum',
-			'Web Developer'
-		]};
-	```
-1. Template þ.e. hvernig viðmót(UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) aog [Ternary Operators](https://gomakethings.com/ternary-operators/)
-1. Fall til að rendera template í DOM (html síðu), forðastu að nota InnerHTML
-
----
-
 ## Templates
 
 ### 1. String concatenation + innerHTML  
@@ -192,6 +169,29 @@ document.body.prepend(fragment);
 
 ```
 Sjá nánar [DocumentFragment](https://www.javascripttutorial.net/javascript-dom/javascript-documentfragment/)
+
+---
+
+## State-Based UI 
+
+1. [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY)
+1. [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) og [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP) 
+
+Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er Uppfært (render) uppsetning (layout) í html.
+
+#### Með state-based UI nálgun þurfum við þrjá hluti:
+
+1. Data object, þar sem við geymum gögnin okkar.	
+	```JavaScript
+	let data = {
+		listItems: [
+			'Veterinarian',
+			'Beach Bum',
+			'Web Developer'
+		]};
+	```
+1. Template þ.e. hvernig viðmót(UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) aog [Ternary Operators](https://gomakethings.com/ternary-operators/)
+1. Fall til að rendera template í DOM (html síðu), forðastu að nota InnerHTML
 
 ---
 
