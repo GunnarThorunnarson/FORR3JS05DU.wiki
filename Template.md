@@ -154,7 +154,7 @@ template(data.products);
 
 ### 8. DocumentFragment 
 
-Hægt er að nota document fragments (sem eyðist eftir notkun) í stað þess að búa til div element sem ílát (e. containter).
+Hægt er að nota document fragments (sem eyðist eftir notkun) í stað þess að búa til div element sem ílát (e. container).
 
 ```JavaScript
 let fruits = ['Apple', 'Orange', 'Banana', 'Melon']
