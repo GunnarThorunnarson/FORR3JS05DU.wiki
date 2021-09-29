@@ -144,7 +144,7 @@ function template(data){
     	li.textContent = `${obj.item}: ${obj.price} kr.`;
     	return li;
     });
-    ulNode.append(...nodes) // Bætum li við ul
+    ulNode.append(...nodes) // Bætum li við ul, notum rest parameter
     document.body.appendChild(ulNode); // Birtum lista í html.
 }
 template(data.products);
