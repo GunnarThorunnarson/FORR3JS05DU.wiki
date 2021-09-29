@@ -3,6 +3,7 @@
 1. [JavaScript DOM (vefgrein)](https://www.javascripttutorial.net/javascript-dom/)
 1. [7 Javascript Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
 1. [How whitespace is handled by HTML, CSS, and in the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Whitespace#The_issue)
+1. [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
 
 <!--
 #### Ýmsar DOM vísanir og aðgerðir
