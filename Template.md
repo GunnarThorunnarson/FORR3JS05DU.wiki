@@ -1,4 +1,4 @@
-## Templates kóðasýnidæmi
+### Templates kóðasýnidæmi
 
 ### 1. String concatenation + innerHTML  
 
