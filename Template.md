@@ -193,6 +193,15 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 1. Template þ.e. hvernig viðmót(UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) aog [Ternary Operators](https://gomakethings.com/ternary-operators/)
 1. Fall til að rendera template í DOM (html síðu), forðastu að nota InnerHTML
 
+**Note! Sanitize and cross-siting scripting** <br>
+Whenever strings are converted to DOM (through whatever method) it has to be checked thoroughly to make sure they are safe. <br>
+In general, converting strings to DOM is not a good idea. The better way is to us use `textContent` and `append` methods.
+
+### Ítarefni: State-based UI component.
+- Vefgrein: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/)
+   - Kóðadæmi: [State-based UI with template literal](https://codepen.io/cferdinandi/pen/ZEbvojj) 
+   - Kóðadæmi (ítarefni): [reusable state-based UI component](https://codepen.io/cferdinandi/pen/bGVaKGa)
+
 ---
 
 <!--
