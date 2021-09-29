@@ -1,4 +1,3 @@
-### Templates 
 
 1. Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. 
 1. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. 
@@ -6,16 +5,7 @@
 
 ---
 
-### JavaScript aðferðir til að búa til html.
-- [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
-<!--
-- [insertAdjacentHTML](https://www.javascripttutorial.net/javascript-dom/javascript-insertadjacenthtml/)
-- [Image smiður](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/Image) 
--->
-
----
-
-### String concatenation + innerHTML  
+### 1. String concatenation + innerHTML  
 
 ```JavaScript
 const headingText = 'I am a heading!';
@@ -35,7 +25,7 @@ Ath. Nota sanitizer fall t.d. [DOMPurify](https://github.com/cure53/DOMPurify) t
 
 ---
 
-### [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) + innerHTML 
+### 2. [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) + innerHTML 
 
 ```JavaScript
 const headingText = 'I am a heading!';
@@ -49,7 +39,7 @@ document.body.innerHTML = markup;
 ```
 ---
 
-### Nested Template literals + [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) + [join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join#:~:text=The%20join()%20method%20creates,returned%20without%20using%20the%20separator.) + innerHTML
+### 3. Nested Template literals + [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) + [join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join#:~:text=The%20join()%20method%20creates,returned%20without%20using%20the%20separator.) + innerHTML
 
 ```JavaScript
 const dogs = [
@@ -75,7 +65,7 @@ Sjá nánari kóðaskýringar á [Templating html with template strings](https:/
 
 ---
 
-### Template literals + map + [Ternary](https://gomakethings.com/ternary-operators/) + innerHTML
+### 4. Template literals + map + [Ternary](https://gomakethings.com/ternary-operators/) + innerHTML
 
 
 
@@ -97,7 +87,7 @@ document.body.innerHTML = markup;
 
 ---
 
-### Template literal + data object + function + innerHTML
+### 5. Template literal + data object + function + innerHTML
 
 ```JavaScript
 
@@ -126,7 +116,7 @@ document.body.innerHTML = markup;
 
 ---
 
-### createElement + appendChild 
+### 6. createElement + appendChild 
 
 ```JavaScript
 const headingText = 'I am a heading!';
@@ -141,7 +131,7 @@ document.body.appendChild(container);
 
 ---
 
-### createElement API + template literal + map 
+### 7. createElement API + template literal + map 
 
 ```JavaScript
 
@@ -166,7 +156,7 @@ template(data.products);
 
 ---
 
-### DocumentFragment 
+### 8. DocumentFragment 
 
 Hægt er að nota document fragments (sem eyðist eftir notkun) í stað þess að búa til div element sem ílát (e. containter).
 
