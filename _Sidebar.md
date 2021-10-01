@@ -11,9 +11,8 @@
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
 * [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
 * [Verkefni 6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni6.md)
-<!--
 * [Verkefni 7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni7.md)
--->
+
 
 ### Námsefni
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
@@ -31,7 +30,6 @@
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
-
 <!--
 1. [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 -->
