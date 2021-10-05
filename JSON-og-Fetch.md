@@ -1,10 +1,10 @@
-
+## JSON
 1. [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 1. [JSON sýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/2_JSON_EXAMPLES.json)
 1. [JSON Lint validator](https://jsonlint.com/) til að kanna villur.
 
 
-### JSON uppbygging
+#### JSON uppbygging
 * key/value parasamband
 * key verður að vera með tvöföldum gæsalöppum og vera strengur
 * value geta verið; String,numbers (Double, Float), Boolean (true/false), Array, object, null
@@ -12,15 +12,12 @@
 * {}, Slaufusvigi eru utan um JSON object og innri objecta 
 * [], hornklofi er utan um fylki
 * JSON hefur ekki föll
-
-
-### JSON skrá
 * JSON skráarsnið er með .json endingu, MIME type fyrir JSON text er "application/json"
 * Ekki hægt að commenta í JSON skrá
 * JSON í JS skrá er í formi strengs.
 
 
-### Kóðasýnidæmi
+#### Kóðasýnidæmi
 
 1. [JSON Stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify) (Serialize) Object to string
 
@@ -59,7 +56,7 @@
 
 ---
 
-### Fetch API
+## Fetch API
 
 Fetch er notað til að sækja t.d. JSON skrá yfir netið. 
 
