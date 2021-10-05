@@ -28,7 +28,7 @@
 
 	// breytum JS object í JSON streng. 
 	// We cannot access the properties with dot notation (like christmasListStr.mike)
-	let christmasListStr = JSON.stringify(christmasList);		// "{"mike":"Book","jason":"sweater","chels":"iPad"}"
+	let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
 
 	// Skoðum object í console
 	console.log(christmasList);
