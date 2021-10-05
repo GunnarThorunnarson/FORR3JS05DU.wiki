@@ -10,6 +10,7 @@
 1. [CSS Selectors](https://www.w3schools.com/cssref/css_selectors.asp)
 1. [Static / live NodeList vs HTMLCollection](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/DOMinterfaces.html)
 1. [append vs appendChild](https://dev.to/ibn_abubakre/append-vs-appendchild-a4m)
+1. [Comparing Methods for Appending and Inserting With JavaScript](https://css-tricks.com/comparing-methods-for-appending-and-inserting-with-javascript/)
 
 * [15 JavaScript Methods For DOM Manipulation for Web Developers](https://www.hongkiat.com/blog/dom-manipulation-javascript-methods/)
 -->
