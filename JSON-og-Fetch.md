@@ -4,7 +4,7 @@
 1. [JSON Lint validator](https://jsonlint.com/) til að kanna villur.
 
 
-#### JSON uppbygging
+#### Uppbygging
 * key/value parasamband
 * key verður að vera með tvöföldum gæsalöppum og vera strengur
 * value geta verið; String,numbers (Double, Float), Boolean (true/false), Array, object, null
