@@ -62,18 +62,12 @@
 
 ---
 
-<!--
-#### Vika 40 (22.02 - 28.02)
-
-1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+#### Vika 40 og 41 (04.10 - 12.10)
+1. [Vaframinni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 1. [Verkefni 7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni7.md)
 
----
-
-#### Vika 41 (01.03 - 02.03)
-
-1. Klára verkefni 7
-
----
-
+<!--
+1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 -->
+
+---
