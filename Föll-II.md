@@ -1,4 +1,4 @@
-#### Nánar um föll í JavaScript
+### Nánar um föll í JavaScript
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
    1. [Function Expressions (myndband)](https://scrimba.com/c/cGmJDkt7)
