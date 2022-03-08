@@ -5,7 +5,6 @@
 
 #### Vika 10 og 11 (09.03 - 20.03) 
 
-1. Kynning á JavaScript og áfanga.
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) 
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki).
