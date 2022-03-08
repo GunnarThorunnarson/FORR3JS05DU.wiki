@@ -4,7 +4,7 @@
 
 ---
 
-#### Vika 10 og 11 (07.03 - 30.03) 
+#### Vika 10 og 11 (07.03 - 20.03) 
 
 1. Kynning á JavaScript og áfanga.
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
