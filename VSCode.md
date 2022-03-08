@@ -1,4 +1,4 @@
-#### Að keyra JavaScript í VS Code
+### Að keyra JavaScript í VS Code
 Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum fylgir [npm](https://www.npmjs.com/) (ein sog pip er fyrir python) sem er package manager. Náðu í `code runner` extension og smelltu á play takkann í hægra efra horni í VS Code.
 
 <!--
@@ -11,7 +11,7 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 
 ---
 
-#### Að keyra JavaScript skrá í vafra þá þarf að hafa einnig html skrá.
+### Að keyra JavaScript skrá í vafra þá þarf að hafa einnig html skrá.
 1. Búðu til JavaScript skrá og gefðu henni heiti t.d. `app.js`
 1. Búðu til html skrá t.d. `index.html` og vísaðu á JavaScript skránna `app.js` með html að nota tagið `<script>`
 1. Opnaðu html skránna í vafra.
@@ -30,7 +30,6 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 </html>
 ```
 
----
 
 <!--
 
