@@ -11,9 +11,10 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 
 ---
 
-#### Að keyra JavaScript skrá í vafra þá þarf að hafa html skrá.
+#### Að keyra JavaScript skrá í vafra þá þarf að hafa einnig html skrá.
 1. Búðu til JavaScript skrá og gefðu henni heiti t.d. `app.js`
-1. Búðu til html skrá t.d. `index.html` og vísaðu á JavaScript skrá með html taginu `<script>`
+1. Búðu til html skrá t.d. `index.html` og vísaðu á JavaScript skránna `app.js` með html að nota tagið `<script>`
+1. Opnaðu html skránna í vafra.
 
 ```html
 <!DOCTYPE html>
@@ -30,7 +31,7 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 ```
 
 ---
-
+<!--
 #### Að skoða HTML + JavaScript með VS Code
 - [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) extension er innbyggt.
 <!--
@@ -45,3 +46,4 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 - [Using console.log() debugging in Visual Studio Code](https://christianheilmann.com/2021/07/30/using-console-log-debugging-in-visual-studio-code/)
 - [JavaScript in Visual Studio Code](https://code.visualstudio.com/docs/languages/javascript)
 
+-->
