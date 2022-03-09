@@ -1,7 +1,22 @@
 
-[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_V22-2.pdf) 
+| Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Fimmtudagur | 
+| --- | --- | --- | --- | --- | 
+| 10 |  frí | frí | Kynning | Gagnategundir |  
+| 11 |  Föll  | Objects | Föll II | Tímaverkefni 1 | 
+| 12 |  Prototype | Class  | Canvas / P5.js | Tímaverkefni 2  | 
+| 13 |  DOM | EVENTS  | frí | Tímaverkefni 3  | 
+| 14 |  JS30 | JS30  | Verkefni 4 | Verkefni 4  | 
+| 15 |  frí | frí  | frí | frí  | 
+| 16 |  frí  |  frí  | Viðmót  |  frí | 
+| 17 |  Síun | Template  | Vaframinni  | Verkefni 5 | 
+| 18 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
+| 19 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
+
+<br> [Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_V22-2.pdf) 
 
 ---
+
+### Vikuáætlun
 
 #### Vika 10 og 11 (09.03 - 20.03) 
 
