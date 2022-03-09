@@ -15,6 +15,8 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 1. Iterate with JavaScript Do...While Loops
 1. Profile Lookup
 
+**Sleppa**
+- Replace Loops using Recursion
 
 ---
 #### Skoðið eftirfarandi
