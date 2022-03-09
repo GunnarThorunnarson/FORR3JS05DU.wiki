@@ -16,7 +16,7 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 1. Iterate with JavaScript Do...While Loops
 1. _**Sleppa:** Replace Loops using Recursion_
 1. Profile Lookup
-1. _**Sleppa öllu frá og með:** Generate Random Fractions with JavaScript til og með Use Recursion to Create a Range of Numbers_
+1. _**Sleppa rest frá:** Generate Random Fractions with JavaScript_
  
 ---
 
