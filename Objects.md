@@ -9,25 +9,23 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (14 mín). <br>
-Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
+Fylgdu Beau Carnes í [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) gagnvirku myndböndunum (14 mín). <br>
+Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
 
-* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
-* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
-1. Build JavaScript Objects
-1. Accessing Object Properties with Dot Notation
-1. Accessing Object Properties with Bracket Notation
-1. Accessing Object Properties with Variables
-1. Updating Object Properties
-1. Add New Properties to a JavaScript Object
-1. Delete Properties from a JavaScript Object
-1. Using Objects for Lookups
-1. Testing Objects for Properties
-1. Manipulating Complex Objects
-1. Accessing Nested Objects
-1. Accessing Nested Arrays
-1. Record Collection
+- Build JavaScript Objects
+- Accessing Object Properties with Dot Notation
+- Accessing Object Properties with Bracket Notation
+- Accessing Object Properties with Variables
+- Updating Object Properties
+- Add New Properties to a JavaScript Object
+- Delete Properties from a JavaScript Object
+- Using Objects for Lookups
+- Testing Objects for Properties
+- Manipulating Complex Objects
+- Accessing Nested Objects
+- Accessing Nested Arrays
+- Record Collection
 
 ---
 
