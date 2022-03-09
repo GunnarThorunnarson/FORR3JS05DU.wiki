@@ -10,15 +10,15 @@ Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCode
 * [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
 * [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
 
-1.  Write Reusable JavaScript with Functions
-1.  Passing Values to Functions with Arguments
-1.  Global Scope and Functions
-1.  Local Scope and Functions
-1.  Global vs. Local Scope in Functions
-1.  Return a Value from a Function with Return
-1.  Understanding Undefined Value returned from a Function
-1.  Assignment with a Returned Value
-1.  Stand in Line
+- Write Reusable JavaScript with Functions
+- Passing Values to Functions with Arguments
+- Global Scope and Functions
+- Local Scope and Functions
+- Global vs. Local Scope in Functions
+- Return a Value from a Function with Return
+- Understanding Undefined Value returned from a Function
+- Assignment with a Returned Value
+- Stand in Line
 
 ---
 
