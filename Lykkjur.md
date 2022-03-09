@@ -1,5 +1,6 @@
 * [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
 * [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
+* Skoða [For of loop](https://scrimba.com/c/cdK4Muk)
 
 ---
 
@@ -13,11 +14,8 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 1. Iterate Through an Array with a For Loop
 1. Nesting For Loops
 1. Iterate with JavaScript Do...While Loops
+1. **Sleppa** _Replace Loops using Recursion_
 1. Profile Lookup
 
-**Sleppa**
-- _Replace Loops using Recursion_
-
 ---
-#### Skoðið eftirfarandi
-1. [For of loop](https://scrimba.com/c/cdK4Muk)
+
