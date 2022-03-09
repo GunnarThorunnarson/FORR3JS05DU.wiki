@@ -2,6 +2,8 @@
 1. [Basic Functions](https://javascript.info/function-basics) 
 1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
 
+---
+
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (15 mín). <br>
 Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
