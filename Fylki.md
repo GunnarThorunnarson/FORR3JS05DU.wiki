@@ -7,16 +7,16 @@
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (10 mín). <br>
 Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
-1.  Store Multiple Values in one Variable using JavaScript Arrays
-1.  Nest one Array within Another Array
-1.  Access Array Data with Indexes
-1.  Modify Array Data With Indexes
-1.  Access Multi-Dimensional Arrays With Indexes
-1.  Manipulate Arrays With push()
-1.  Manipulate Arrays With pop()
-1.  Manipulate Arrays With shift()
-1.  Manipulate Arrays With unshift()
-1.  Shopping List
+- Store Multiple Values in one Variable using JavaScript Arrays
+- Nest one Array within Another Array
+- Access Array Data with Indexes
+- Modify Array Data With Indexes
+- Access Multi-Dimensional Arrays With Indexes
+- Manipulate Arrays With push()
+- Manipulate Arrays With pop()
+- Manipulate Arrays With shift()
+- Manipulate Arrays With unshift()
+- Shopping List
 
 ---
 
