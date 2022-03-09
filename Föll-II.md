@@ -9,7 +9,7 @@
 
 ---
 
-Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
+Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) (eða á [youtube](https://youtu.be/PkZNo7MFNFg)) 
 Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/):
 
 - Explore Differences Between the var and let Keywords (**scrimba**)
