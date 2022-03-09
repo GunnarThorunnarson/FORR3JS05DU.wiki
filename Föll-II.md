@@ -1,4 +1,3 @@
-### Nánar um föll í JavaScript
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
    1. [Function Expressions (myndband)](https://scrimba.com/c/cGmJDkt7)
@@ -11,29 +10,28 @@
 ---
 
 Fylgdu Beau Carnes í Scrimba myndböndunum [Learn modern JavaScript](https://scrimba.com/course/ges6) einnig á [youtube](https://youtu.be/PkZNo7MFNFg) <br>
-Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
-:
+Gerðu samhliða æfingarnar í freeCodeCamp [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/):
 
-1. Explore Differences Between the var and let Keywords (**scrimba**)
-1. Compare Scopes of the var and let Keywords
-1. Declare a Read-Only Variable with the const Keyword (**scrimba**)
-1. Mutate an Array Declared with const
-1. Prevent Object Mutation
-1. Use Arrow Functions to Write Concise Anonymous Functions _(Sjá **Function Expression** áður)_
-1. Write Arrow Functions with Parameters
-1. Set Default Parameters for Your Functions  _(Sjá **IIFE** áður)_
-1. Use the Rest Parameter with Function Parameters
-1. Use the Spread Operator to Evaluate Arrays In-Place
-1. **Sleppa:** _Use Destructuring Assignment to Extract Values from Objects_
-1. **Sleppa:** _Use Destructuring Assignment to Assign Variables from Objects_
-1. **Sleppa:** _Use Destructuring Assignment to Assign Variables from Nested Objects_
-1. **Sleppa:** _Use Destructuring Assignment to Assign Variables from Arrays_
-1. **Sleppa:** _Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements_
-1. **Sleppa:** _Use Destructuring Assignment to Pass an Object as a Function's Parameters_
-1. Create Strings using Template Literals
-1. Write Concise Object Literal Declarations Using Object Property Shorthand
-1. Write Concise Declarative Functions with ES6
-1. **Sleppa:** frá og með _Use class Syntax to Define a Constructor Function_
+- Explore Differences Between the var and let Keywords (**scrimba**)
+- Compare Scopes of the var and let Keywords
+- Declare a Read-Only Variable with the const Keyword (**scrimba**)
+- Mutate an Array Declared with const
+- Prevent Object Mutation
+- Use Arrow Functions to Write Concise Anonymous Functions _(Sjá **Function Expression** áður)_
+- Write Arrow Functions with Parameters
+- Set Default Parameters for Your Functions  _(Sjá **IIFE** áður)_
+- Use the Rest Parameter with Function Parameters
+- Use the Spread Operator to Evaluate Arrays In-Place
+- **Sleppa:** _Use Destructuring Assignment to Extract Values from Objects_
+- **Sleppa:** _Use Destructuring Assignment to Assign Variables from Objects_
+- **Sleppa:** _Use Destructuring Assignment to Assign Variables from Nested Objects_
+- **Sleppa:** _Use Destructuring Assignment to Assign Variables from Arrays_
+- **Sleppa:** _Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements_
+- **Sleppa:** _Use Destructuring Assignment to Pass an Object as a Function's Parameters_
+- Create Strings using Template Literals
+- Write Concise Object Literal Declarations Using Object Property Shorthand
+- Write Concise Declarative Functions with ES6
+- **Sleppa:** frá og með _Use class Syntax to Define a Constructor Function_
 
 
 ---
