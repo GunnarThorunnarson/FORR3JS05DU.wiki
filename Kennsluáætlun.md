@@ -1,3 +1,5 @@
+[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_V22-2.pdf) 
+<br> 
 
 | Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Fimmtudagur | 
 | --- | --- | --- | --- | --- | 
@@ -11,8 +13,6 @@
 | 17 |  Síun | Template  | Vaframinni  | Verkefni 5 | 
 | 18 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
 | 19 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
-
-<br> [Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_V22-2.pdf) 
 
 ---
 
