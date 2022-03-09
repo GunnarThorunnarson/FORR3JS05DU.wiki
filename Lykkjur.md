@@ -14,9 +14,9 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 1. Iterate Through an Array with a For Loop
 1. Nesting For Loops
 1. Iterate with JavaScript Do...While Loops
-* _**Sleppa:** Replace Loops using Recursion_
+- _**Sleppa:** Replace Loops using Recursion_
 1. Profile Lookup
-* _**Sleppa** rest frá og með: Generate Random Fractions with JavaScript_
+- _**Sleppa** rest frá og með: Generate Random Fractions with JavaScript_
  
 ---
 
