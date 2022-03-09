@@ -16,7 +16,7 @@ Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 1. Profile Lookup
 
 **Sleppa**
-- Replace Loops using Recursion
+- _Replace Loops using Recursion_
 
 ---
 #### Skoðið eftirfarandi
