@@ -1,12 +1,6 @@
-
-* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
-* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
-
----
-
-Fylgdu Beau Carnes í **Learn Basic JavaScript** myndböndunum (32 mín). <br>
+Fylgdu Beau Carnes í [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) gagnvirku myndböndunum (32 mín). <br>
 Stofnaðu reikning í **freeCodeCamp** <br>
-Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í freeCodeCamp og haltu utan um framvindu:
+Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) og haltu utan um framvindu:
 
 
 - Comment Your JavaScript Code
