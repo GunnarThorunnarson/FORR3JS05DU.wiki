@@ -7,16 +7,16 @@
 Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (6 mín) <br>
 Gerðu gagnvirkar æfingarnar í Introduction to JavaScript í freeCodeCamp:
 
-1. Iterate with JavaScript While Loops
-1. Iterate with JavaScript For Loops
-1. Iterate Odd Numbers With a For Loop
-1. Count Backwards With a For Loop
-1. Iterate Through an Array with a For Loop
-1. Nesting For Loops
-1. Iterate with JavaScript Do...While Loops
-- _**Sleppa:** Replace Loops using Recursion_
-1. Profile Lookup
-- _**Sleppa** rest frá og með: Generate Random Fractions with JavaScript_
+- Iterate with JavaScript While Loops
+-  Iterate with JavaScript For Loops
+-  Iterate Odd Numbers With a For Loop
+-  Count Backwards With a For Loop
+-  Iterate Through an Array with a For Loop
+-  Nesting For Loops
+-  Iterate with JavaScript Do...While Loops
+-  _**Sleppa:** Replace Loops using Recursion_
+-  Profile Lookup
+-  _**Sleppa** rest frá og með: Generate Random Fractions with JavaScript_
  
 ---
 
