@@ -4,13 +4,8 @@
 
 ---
 
-Fylgdu Beau Carnes í Learn Basic JavaScript myndböndunum (15 mín). <br>
-Gerðu samhliða gagnvirku æfingarnar í Introduction to JavaScript í freeCodeCamp:
-
-* [Learn basic JavaScript (Scrimba: gagnvirk myndbönd)](https://scrimba.com/course/gbasicjavascript)
-* [freeCodeCamp - Introduction to JavaScript (gagnvirkar æfingar)](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
-
----
+Fylgdu Beau Carnes í [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) gagnvirku myndböndunum (15 mín). <br>
+Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
 
 - Write Reusable JavaScript with Functions
 - Passing Values to Functions with Arguments
