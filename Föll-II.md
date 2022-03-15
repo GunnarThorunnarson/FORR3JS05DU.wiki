@@ -3,8 +3,8 @@
    1. [Function Expressions](https://javascript.info/function-expressions)
    1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
-1. [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 1. [Understanding Higher-Order Functions](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad)
+1. [Hoisting: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)
 
 ---
 
