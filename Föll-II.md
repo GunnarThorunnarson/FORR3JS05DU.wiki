@@ -1,6 +1,5 @@
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-   1. [Function Expressions (myndband)](https://scrimba.com/c/cGmJDkt7)
    1. [Function Expressions (vefgrein)](https://javascript.info/function-expressions)
    1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
