@@ -16,15 +16,14 @@
 
 #### 1. Prentaðu út með console.log() nafnið Nonni
 ```javascript
-	var family = {
-			"parents": 
-				{
-				"fathers": [{"name":"Jakob"},{"name":"Nonni"}],
-				"mothers":[{"name":"Rakel"},{"name":"Sara"}]
-				}
-		};
-	console.log(family.parents.fathers[1].name);
-	// console.log(family["parents"]["fathers"][1]["name"]);
+let family = {
+	"parents": 
+	{
+	    "fathers": [{"name":"Jakob"},{"name":"Nonni"}],
+	    "mothers":[{"name":"Rakel"},{"name":"Sara"}]
+	}
+};
+
 ```
 
 #### 2. Object með aðferð.
