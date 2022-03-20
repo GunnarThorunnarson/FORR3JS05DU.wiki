@@ -20,7 +20,7 @@ let family = {
 	"parents": 
 	{
 	    "fathers": [{"name":"Jakob"},{"name":"Nonni"}],
-	    "mothers":[{"name":"Rakel"},{"name":"Sara"}]
+	    "mothers": [{"name":"Rakel"},{"name":"Sara"}]
 	}
 };
 
