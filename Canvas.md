@@ -15,7 +15,7 @@
 
 ---
 
-#### Sýnidæmi (uppsetning)
+### Sýnidæmi (uppsetning)
 
 Í index.html
 
