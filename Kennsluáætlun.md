@@ -28,23 +28,17 @@
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur) 
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
-
-<!--
-1. [Verkefni 1.1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
-1. [Verkefni 1.2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md)
--->
+1. Tímaverkefni 1.
 
 ---
-
-<!--
 
 #### Vika 12 (21.03 - 27.03)
 
 1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. [Tölvuleikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0) 
-1. [Verkefni 2.1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni3.md)
-1. [Verkefni 2.2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md)
+1. Tímaverkefni 2.
+
+<!--
 
 ---
 
