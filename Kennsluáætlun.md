@@ -5,7 +5,7 @@
 | --- | --- | --- | --- | --- | 
 | 10 |  frí | frí | Kynning | Gagnategundir |  
 | 11 |  Föll  | Objects | Föll II | Tímaverkefni 1 | 
-| 12 |  Prototype | Class  | Canvas / P5.js | Tímaverkefni 2  | 
+| 12 |  this, Prototype | Class  | Canvas | Tímaverkefni 2  | 
 | 13 |  DOM | EVENTS  | frí | Tímaverkefni 3  | 
 | 14 |  JS30 | JS30  | Verkefni 4 | Verkefni 4  | 
 | 15 |  frí | frí  | frí | frí  | 
@@ -34,7 +34,7 @@
 
 #### Vika 12 (21.03 - 27.03)
 
-1. [Class og Prototype](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class-og-prototype)
+1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. Tímaverkefni 2.
 
