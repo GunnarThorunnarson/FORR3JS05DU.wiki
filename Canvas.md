@@ -1,4 +1,5 @@
-1. [HTML5 Canvas Tutorial for Beginners (4 x myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
+1. [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
+1. [HTML5 Canvas Tutorial for Beginners (4 myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
 1. [Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
  
 <!-- 
