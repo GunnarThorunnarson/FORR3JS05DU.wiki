@@ -3,10 +3,11 @@
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
 
 ### Class
-1. [Classes (myndband)](https://scrimba.com/c/cQnMDHD)
 1. [Class basic syntax](https://javascript.info/class)
 1. [Class inheritance](https://javascript.info/class-inheritance)
+
 <!-- 
+1. [Classes (myndband)](https://scrimba.com/c/cQnMDHD) 
 1. [Class (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 -->
 
