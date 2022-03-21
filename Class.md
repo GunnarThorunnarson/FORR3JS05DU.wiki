@@ -27,7 +27,7 @@ let family = {
 1. Búðu til object sem geymir upplýsingar um þig; nafn, fæðingarár og tvö netföng. Notaðu gagnatag við hæfi.
 1. Object á að innihalda aðferð sem skilar streng sem inniheldur nafn og aldur. Notaðu `Template literal`. 
 
-**Fleiri æfingar væntanlegt!**
+**Fleiri æfingar væntanlegar!**
 
 ---
 
