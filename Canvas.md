@@ -1,5 +1,5 @@
 1. [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
-1. [Canvas: Drawing shapes](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) (sleppa `Path2D` og `SVG paths`)
+1. [Canvas: Drawing shapes](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) _(sleppa `Path2D` og `SVG paths`)_
 1. [Canvas: Applying styles and colors](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors)
 1. [Canvas: Transformations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Transformations)
 1. [Canvas: Basic animation](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) _(sleppa kóðasýnidæmum)_
