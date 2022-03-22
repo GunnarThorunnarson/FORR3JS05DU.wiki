@@ -1,6 +1,7 @@
 1. [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
 1. [HTML5 Canvas Tutorial for Beginners (4 myndbönd)](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
 1. [Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial) 
+1. [HTML5 Canvas and JavaScript Game Tutorial (myndband)](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=16)
  
 <!-- 
   1. Basic usage, 
