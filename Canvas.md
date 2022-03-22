@@ -5,7 +5,7 @@
 1. [Canvas: Transformations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Transformations)
 1. [Canvas: Basic animation](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) _(sleppa kóðasýnidæmum)_
 1. [Canvas: Advanced animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
-1. [HTML5 Canvas Tutorial for Beginners](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) (4 myndbönd)
+1. [HTML5 Canvas Tutorial for Beginners](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) _(4 myndbönd)_
 1. [Object building practice: Let's bounce some balls](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)
 1. Ítarefni: [HTML5 Canvas and JavaScript Game Tutorial (myndband)](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=16)
  
