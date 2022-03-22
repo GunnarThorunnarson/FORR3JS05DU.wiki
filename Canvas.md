@@ -1,4 +1,3 @@
-1. [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
 1. Canvas Tutorial (MDN)
    1. [Drawing shapes](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) _(sleppa `Path2D` og `SVG paths`)_
    1. [Applying styles and colors](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors)
@@ -15,6 +14,7 @@
 ---
 
 ### Sýnidæmi (uppsetning)
+- [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
 
 Í index.html
 
