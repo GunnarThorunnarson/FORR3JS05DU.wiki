@@ -14,10 +14,10 @@
 #### 1. Prentaðu út með console.log() nafnið Nonni
 ```javascript
 let family = {
-	"parents": 
+	parents: 
 	{
-	    "fathers": [{"name":"Jakob"},{"name":"Nonni"}],
-	    "mothers": [{"name":"Rakel"},{"name":"Sara"}]
+	    fathers: [{name:"Jakob"}, {name:"Nonni"}],
+	    mothers: [{name:"Rakel"}, {name:"Sara"}]
 	}
 };
 
