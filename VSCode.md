@@ -26,13 +26,12 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 
 ---
 
+<!--
 #### Að skoða HTML + JavaScript með VS Code
-- [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) extension er innbyggt.
-
-- Að opna html skrá í vafra frá VS Code þá þarf extension t.d; `view in Browser`, `open-in-browser` eða `Live Server`. 
+- [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) .
+- Að opna html skrá í vafra frá VS Code þá þarf extension t.d; `Live Preview`, `view in Browser`, `open-in-browser` eða `Live Server`. 
 - Að sjá html í VS Code þá er hægt að nota `html preview` extension í VS code.
 
-<!--
 ---
 
 #### JavaScript stuðningur í VSCode
