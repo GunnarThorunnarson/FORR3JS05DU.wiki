@@ -4,7 +4,7 @@ We can also add **events** to these elements to make our page more dynamic.
 
 ---
 
-#### Vefgreinar og myndbönd
+### Vefgreinar og myndbönd
 
 1. [Intro to DOM](https://www.freecodecamp.org/news/what-is-the-dom-document-object-model-meaning-in-javascript/)
 1. Beau (myndbönd)
