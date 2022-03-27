@@ -1,7 +1,7 @@
 
 #### Vefgreinar 
 <!-- [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) -->
-- [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
+<!-- [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md) -->
 - [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 - [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
 
