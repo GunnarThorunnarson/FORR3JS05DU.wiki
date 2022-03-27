@@ -2,6 +2,14 @@
 **DOM** stands for Document Object Model and is a programming interface that allows us to create, change or remove elements from the document. 
 We can also add **events** to these elements to make our page more dynamic.
 
+
+Yfirlit yfir [DOM nodes](https://javascript.info/basic-dom-node-properties):
+- [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)
+- [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element)
+- [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
+- Node söfn:  [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
+
+
 ---
 
 1. [Intro to DOM](https://www.freecodecamp.org/news/what-is-the-dom-document-object-model-meaning-in-javascript/)
@@ -16,11 +24,4 @@ We can also add **events** to these elements to make our page more dynamic.
 
 ---
 
-Yfirlit yfir [DOM nodes](https://javascript.info/basic-dom-node-properties):
-- [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)
-- [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element)
-- [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
-- Node söfn:  [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
-
----
 
