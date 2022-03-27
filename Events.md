@@ -1,16 +1,13 @@
 
-#### Vefgreinar 
+#### Vefgreinar og myndbönd
 <!-- [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) -->
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 1. [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
-
----
-
-#### Myndbönd
-<!-- 1. [DOM Events (myndband)](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3) -->
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
-1. Ítarefni [JavaScript DOM Crash Course - Events, Part 3](https://www.youtube.com/watch?v=wK2cBMcDTss&list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s&index=3)
+
+<!-- 1. [DOM Events (myndband)](https://www.youtube.com/watch?v=0fy9TCcX8Uc&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=3) -->
+<!-- 1. Ítarefni [JavaScript DOM Crash Course - Events, Part 3](https://www.youtube.com/watch?v=wK2cBMcDTss&list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s&index=3) -->
 
 ---
 
@@ -26,7 +23,7 @@
 
 ---
 
-#### Kóðasýnidæmi
+#### Events kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/anon/pen/BWLwbN)
 1. [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
