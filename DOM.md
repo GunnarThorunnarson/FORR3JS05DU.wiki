@@ -28,7 +28,7 @@
 
 ---
 
-#### Document Object Model (DOM) 
+#### Yfirlit: Document Object Model (DOM) 
 
 1. [BOM](https://javascript.info/browser-environment)
 1. [DOM tré (og CSSOM)](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/constructing-the-object-model?hl=engin)
