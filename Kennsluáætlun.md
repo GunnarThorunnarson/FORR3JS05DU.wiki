@@ -8,7 +8,7 @@
 | 11 |  Föll  | Objects | Föll II | Tímaverkefni 1 | 
 | 12 |  this / Prototype | Class  | Canvas | Tímaverkefni 2  | 
 | 13 |  DOM | Events | frí | DOM / Events | 
-| 14 |  DOM / Events | DOM / Events | DOM / Events | Tímaverkefni 3  | 
+| 14 |  JS30 | JS30 | Verkefni 4 | Tímaverkefni 3  | 
 | 15 |  frí | frí  | frí | frí  | 
 | 16 |  frí  |  frí  | Verkefni 4 |  frí | 
 | 17 |  Viðmót | Síun  | Template  | Vaframinni | 
@@ -39,14 +39,14 @@
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. Tímaverkefni 2.
 
-<!--
-
 ---
 
 #### Vika 13 (28.03 - 03.04)
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+
+<!--
 
 ---
 
