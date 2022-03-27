@@ -1,3 +1,7 @@
+# Í vinnslu. Vor 2022
+
+1. [DOM](https://javascript.info/document)
+
 #### Vefgreinar
 
 1. [JavaScript DOM (vefgrein)](https://www.javascripttutorial.net/javascript-dom/)
