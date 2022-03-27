@@ -1,16 +1,17 @@
 [Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_V22-2.pdf) 
 <br> 
 
+
 | Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Fimmtudagur | 
 | --- | --- | --- | --- | --- | 
 | 10 |  frí | frí | Kynning | Gagnategundir |  
 | 11 |  Föll  | Objects | Föll II | Tímaverkefni 1 | 
-| 12 |  this, Prototype | Class  | Canvas | Tímaverkefni 2  | 
-| 13 |  DOM | EVENTS  | frí | Tímaverkefni 3  | 
-| 14 |  JS30 | JS30  | Verkefni 4 | Verkefni 4  | 
+| 12 |  this / Prototype | Class  | Canvas | Tímaverkefni 2  | 
+| 13 |  DOM | EVENTS  | frí | DOM/Events | 
+| 14 |  JS30 | JS30  | JS30 | Tímaverkefni 3  | 
 | 15 |  frí | frí  | frí | frí  | 
-| 16 |  frí  |  frí  | Viðmót  |  frí | 
-| 17 |  Síun | Template  | Vaframinni  | Verkefni 5 | 
+| 16 |  frí  |  frí  | Verkefni 4 |  frí | 
+| 17 |  Viðmót | Síun  | Template  | Vaframinni | 
 | 18 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
 | 19 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
 
@@ -46,26 +47,23 @@
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-1. [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
 
 ---
 
 #### Vika 14 (04.04 - 10.04)
 
-1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
-1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
+- JS30
+- Tímaverkefni 3
+- Verkefni 4 lagt fyrir
 
 ---
 
 #### Vika 16 - 19 (20.04 - 15.05)
 
+1. UI:  Slider etc...
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
-1. [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni6.md)
 1. [Vaframinni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
-1. [Verkefni 7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni7.md)
 1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
-
 
 -->
