@@ -18,8 +18,8 @@
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-<!--
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
+<!--
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
