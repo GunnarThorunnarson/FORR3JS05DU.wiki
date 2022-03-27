@@ -31,7 +31,7 @@
 #### Yfirlit: Document Object Model (DOM) 
 
 1. [BOM](https://javascript.info/browser-environment)
-1. [DOM tré (og CSSOM)](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/constructing-the-object-model?hl=engin)
+1. [DOM tré](https://javascript.info/dom-nodes)
 1. [Nodes yfirlit](https://javascript.info/basic-dom-node-properties)
     - [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)
     - [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element)
