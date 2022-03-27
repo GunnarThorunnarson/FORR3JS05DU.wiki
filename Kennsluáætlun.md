@@ -7,7 +7,7 @@
 | 10 |  frí | frí | Kynning | Gagnategundir |  
 | 11 |  Föll  | Objects | Föll II | Tímaverkefni 1 | 
 | 12 |  this / Prototype | Class  | Canvas | Tímaverkefni 2  | 
-| 13 |  DOM | DOM | frí | Events | 
+| 13 |  DOM | Events | frí | DOM / Events | 
 | 14 |  JS30 | Verkefni 4 | Verkefni 4 | Tímaverkefni 3  | 
 | 15 |  frí | frí  | frí | frí  | 
 | 16 |  frí  |  frí  | Verkefni 4 |  frí | 
