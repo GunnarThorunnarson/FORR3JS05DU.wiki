@@ -12,6 +12,8 @@ Yfirlit yfir [DOM nodes](https://javascript.info/basic-dom-node-properties):
 
 ---
 
+### Vefgreinar og myndbönd
+
 1. [Intro to DOM](https://www.freecodecamp.org/news/what-is-the-dom-document-object-model-meaning-in-javascript/)
 1. [DOM](https://javascript.info/document)
 1. Beau (myndbönd)
