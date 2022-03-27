@@ -22,7 +22,7 @@
 
 #### Bind
 - [Using bind() in javascript](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e)
-- [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
+- myndband, [Binding "this" in JavaScript with addEventListener()](https://www.youtube.com/watch?v=sxRnmKldiBs)
 
 ---
 
