@@ -17,3 +17,4 @@
 - Day 26: Stripe Follow Along Dropdown 
 - Day 27: Click and Drag to scroll
 - Day 30: Whack a mole game (textContent, setTimeout, click)
+
