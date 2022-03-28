@@ -45,16 +45,16 @@
 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JS30)
 
 <!--
-
 ---
 
 #### Vika 14 (04.04 - 10.04)
 
 - JS30
 - Tímaverkefni 3
-- Verkefni 4 lagt fyrir
+- Verkefni 4 
 
 ---
 
