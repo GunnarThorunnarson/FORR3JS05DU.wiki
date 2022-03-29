@@ -10,6 +10,7 @@
 - [Myndband: Code Asteroids in JavaScript (1979 Atari game) - tutorial](https://www.youtube.com/watch?v=H9CSWMxJx84)
 
 ---
+
 <!-- 
 #### Leikjahugtök
 - Game Loop: Leikjalykkja 
@@ -17,11 +18,16 @@
 - Player controller (pc): Aðalpersóna sem hægt er að stýra með inntaki frá notanda (stjórntæki).
 - Non player character (npc): Aukapersónur stýrt af reikniritum.
 - Obstacles: Hindranir í leik, t.d. veggur.
-
----
 -->
 
 <!--
+### Leikjastýringar í síma
+
+- [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch)
+- orientation & hröðun
+- vibration
+
+---
 
 ### Símaleikir með notkun á skynjurum.
 
