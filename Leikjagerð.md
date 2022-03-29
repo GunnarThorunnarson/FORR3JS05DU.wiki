@@ -2,7 +2,7 @@
 
 ---
 
-#### Tutorials til skoðunar.
+#### Tutorials
 - [Vefgrein: 2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 - [Vefgrein: Adding features to our bouncing balls demo](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 - [Vefgrein: Learn Javascript through a Game (snake)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
