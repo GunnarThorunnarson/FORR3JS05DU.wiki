@@ -8,11 +8,11 @@
 | 11 |  Föll  | Objects | Föll II | Tímaverkefni 1 | 
 | 12 |  this / Prototype | Class  | Canvas | Tímaverkefni 2  | 
 | 13 |  DOM | Events | frí | JS30 | 
-| 14 |  JS30 | Verkefni 4 | Verkefni 4 | Tímaverkefni 3  | 
+| 14 |  Tímaverkefni 3  | Verkefni 4 | Verkefni 4 | Verkefni 4 | 
 | 15 |  frí | frí  | frí | frí  | 
 | 16 |  frí  |  frí  | Verkefni 4 |  frí | 
-| 17 |  Viðmót | Síun  | Template  | Vaframinni | 
-| 18 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
+| 17 |  Verkefni 4 | Verkefni 4 | Viðmót | Síun | 
+| 18 |  Template | Vaframinni  | Verkefni 5  | Verkefni 5 | 
 | 19 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
 
 ---
