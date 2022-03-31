@@ -33,4 +33,4 @@
 - Day 29: Countdown Clock (setInterval, Date, submit)
 - Day 30: Whack a mole game (textContent, setTimeout, click)
 
-Veldu þér svo nokkur áhugverð myndbönd til að fylgja betur eftir og læra af.
+### Veldu þér svo nokkur áhugverð myndbönd til að fylgja betur eftir og læra af.
