@@ -4,6 +4,7 @@
 
 - Day  1: Drum kit  (keyCode, data attribute)
 - Day  2: CSS + JS Clock (setInterval, style)
+- Day  8: Fun with HTML5 Canvas (mouse)
 - Day 10: Form (multiple checkboxes, click)
 - Day 11: Custom HTML5 Video Player (Listeners)
 - Day 12: Key sequence detection (keyboard)
