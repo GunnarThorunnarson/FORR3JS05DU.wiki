@@ -1,8 +1,8 @@
  
-### Skoðaðu eftirfarandi myndbönd í [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
+### Skoðaðu lauslega eftirfarandi myndbönd í [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
 
-- Day  1: Drum kit  (keyCode, data attribute)
+- Day  1: Drum kit  (keyCode, data attribute) 
 - Day  2: CSS + JS Clock (setInterval, CSS style)
 - Day  3: Playing with CSS variables and JS (CSS breytur)
 - Day  4: ~~Array Cardio Day 1 (filter, map, sort, reduce)~~
@@ -33,3 +33,4 @@
 - Day 29: Countdown Clock (setInterval, Date, submit)
 - Day 30: Whack a mole game (textContent, setTimeout, click)
 
+Veldu þér svo nokkur áhugverð myndbönd til að fylgja betur eftir og læra af.
