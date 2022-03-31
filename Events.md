@@ -1,11 +1,11 @@
 
 #### Vefgreinar og myndbönd
+1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 1. [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
 1. [Keyboard Events](https://www.section.io/engineering-education/keyboard-events-in-javascript/) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/keyboard.html)
-1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
 1. [JavaScript Visualized: Event Loop](https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif)
 1. [Using bind()](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e) og [myndband](https://www.youtube.com/watch?v=sxRnmKldiBs)
 <!--  - [Call Stack & Event Loop](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D) -->
