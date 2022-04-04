@@ -19,8 +19,7 @@
 ### Leikjastýringar í síma
 
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
-   - [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) 
-   - [Touch Events](https://eloquentjavascript.net/15_event.html#i_jF9QgltzXD)
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) og [Sensors for the web](https://web.dev/generic-sensor/)
-
+- [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/)
+ 
 -->
