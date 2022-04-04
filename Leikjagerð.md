@@ -2,7 +2,7 @@
 
 ---
 
-#### JS vanilla (engin söfn) tutorials 
+#### JS vanilla tutorials (engin söfn) 
 - [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
 - [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 - [Chris courses (youtube)](https://www.youtube.com/channel/UC9Yp2yz6-pwhQuPlIDV_mjA)
