@@ -4,8 +4,7 @@
 
 #### JS tutorials (engin söfn) 
 - [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
-- [Chris courses (youtube)](https://www.youtube.com/channel/UC9Yp2yz6-pwhQuPlIDV_mjA)
-   - [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) og [Canvas & JS Game tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La)
+- Chris courses (youtube), [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) og [Canvas & JS Game tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La)
 - [Asteroids - 1979 Atari game (youtube)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
 - [Franks laboratory (youtube)](https://www.youtube.com/playlist?list=PLYElE_rzEw_uryBrrzu2E626MY4zoXvx2)
    - [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory)
