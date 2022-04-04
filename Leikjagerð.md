@@ -8,9 +8,9 @@
    - [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) 
    - [Canvas & JS Game tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La)
 - [Asteroids - 1979 Atari game (youtube)](https://www.youtube.com/watch?v=H9CSWMxJx84)
+- [Franks laboratory (youtube)](https://www.youtube.com/playlist?list=PLYElE_rzEw_uryBrrzu2E626MY4zoXvx2)
 - [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 - [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
-- [Franks laboratory (youtube)](https://www.youtube.com/playlist?list=PLYElE_rzEw_uryBrrzu2E626MY4zoXvx2)
 
 ---
 
