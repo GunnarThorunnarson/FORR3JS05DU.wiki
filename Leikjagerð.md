@@ -13,13 +13,9 @@
 - [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 
 <!--  
+#### Pac-Man
 - [Coding Pac-Man in JavaScript Complete Tutorial Every Step Explained](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
 - [HTML5 Canvas and JavaScript Pacman Game Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)
--->
-
----
-
-<!--
 
 ### Game techniques
 - [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
