@@ -2,45 +2,16 @@
 
 ---
 
-#### Tutorials
-- [Vefgrein: 2D breakout game using pure JavaScript](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
-- [Vefgrein: Adding features to our bouncing balls demo](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
-- [Vefgrein: Learn Javascript through a Game (snake)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
-- [Myndband: HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=15)
-- [Myndband: Code Asteroids in JavaScript (1979 Atari game) - tutorial](https://www.youtube.com/watch?v=H9CSWMxJx84)
+#### JS vanilla (engin söfn) tutorials 
+- [Bouncing balls II (vefgrein)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
+- [Chris courses (youtube)](https://www.youtube.com/channel/UC9Yp2yz6-pwhQuPlIDV_mjA)
+   - [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) 
+   - [Canvas & JS Game tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La)
+- [Asteroids - 1979 Atari game (youtube)](https://www.youtube.com/watch?v=H9CSWMxJx84)
+- [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
+- [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
+- [Franks laboratory (youtube)](https://www.youtube.com/playlist?list=PLYElE_rzEw_uryBrrzu2E626MY4zoXvx2)
 
 ---
-
-<!-- 
-#### Leikjahugtök
-- Game Loop: Leikjalykkja 
-- Game objects: leikjahlutir (hlutir í leik)
-- Player controller (pc): Aðalpersóna sem hægt er að stýra með inntaki frá notanda (stjórntæki).
-- Non player character (npc): Aukapersónur stýrt af reikniritum.
-- Obstacles: Hindranir í leik, t.d. veggur.
--->
-
-<!--
-### Leikjastýringar í síma
-
-- [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch)
-- orientation & hröðun
-- vibration
-
----
-
-### Símaleikir með notkun á skynjurum.
-
-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
-- [Generic Sensor API playground](https://intel.github.io/generic-sensor-demos/)
-- [Sensors For The Web!](https://developers.google.com/web/updates/2017/09/sensors-for-the-web)
-- [Web of things hjá W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
-- [Simulate Device Orientation With Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/device-mode/orientation)
-
-#### Leikir með símaskynjurum
-- [5 Mobile Games You Control in Crazy Ways](https://www.makeuseof.com/tag/mobile-games-crazy-control/)
-- [Getting The Ball Rolling With DeviceMotion](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html)
-- [2D maze game with device orientation (Phaser library)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/HTML5_Gamedev_Phaser_Device_Orientation)
--->
 
 
