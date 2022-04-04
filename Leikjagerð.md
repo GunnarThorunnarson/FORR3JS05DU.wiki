@@ -23,12 +23,13 @@
 - [Rectangular Collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
 - [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
 
+-->
+
 ---
 
 ### Leikjastýringar 
 
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) og [Sensors for the web](https://web.dev/generic-sensor/)
-- [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/)
+<!-- - [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/) -->
  
--->
