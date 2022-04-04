@@ -10,7 +10,11 @@
 - [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 - [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 
-<!--  [Asteroids - 1979 Atari game (youtube)](https://www.youtube.com/watch?v=H9CSWMxJx84) -->
+<!--  
+- [Coding Pac-Man in JavaScript Complete Tutorial Every Step Explained](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
+- [HTML5 Canvas and JavaScript Pacman Game Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)
+- [Asteroids - 1979 Atari game (youtube)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
+-->
 
 ---
 
