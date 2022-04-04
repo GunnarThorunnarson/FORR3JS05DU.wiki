@@ -24,7 +24,7 @@
 
 ---
 
-### Leikjastýringar fyrir síma
+### Leikjastýringar 
 
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) og [Sensors for the web](https://web.dev/generic-sensor/)
