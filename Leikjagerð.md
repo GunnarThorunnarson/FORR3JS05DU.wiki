@@ -7,6 +7,7 @@
 - [Chris courses (youtube)](https://www.youtube.com/channel/UC9Yp2yz6-pwhQuPlIDV_mjA)
    - [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) og [Canvas & JS Game tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La)
 - [Franks laboratory (youtube)](https://www.youtube.com/playlist?list=PLYElE_rzEw_uryBrrzu2E626MY4zoXvx2)
+   - [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory)
 - [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 - [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 
