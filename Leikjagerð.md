@@ -6,8 +6,8 @@
 - [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 - [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) og [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
 - [Asteroids - 1979 Atari game (youtube)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
-- [Franks laboratory (youtube)](https://www.youtube.com/playlist?list=PLYElE_rzEw_uryBrrzu2E626MY4zoXvx2), sjá [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory)
 - [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
+- [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory), Fullscreen API, touch events og swipe.
 
 <!--  
 #### Pac-Man
