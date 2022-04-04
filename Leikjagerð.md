@@ -3,7 +3,7 @@
 ---
 
 #### JS vanilla (engin söfn) tutorials 
-- [Bouncing balls II (vefgrein)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
+- [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 - [Chris courses (youtube)](https://www.youtube.com/channel/UC9Yp2yz6-pwhQuPlIDV_mjA)
    - [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) 
    - [Canvas & JS Game tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La)
