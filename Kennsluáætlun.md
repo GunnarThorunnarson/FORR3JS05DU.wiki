@@ -47,16 +47,17 @@
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JS30)
 
-<!--
 ---
 
 #### Vika 14 (04.04 - 10.04)
 
-- JS30
 - Tímaverkefni 3
+- [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 - Verkefni 4 
 
 ---
+
+<!--
 
 #### Vika 16 - 19 (20.04 - 15.05)
 
