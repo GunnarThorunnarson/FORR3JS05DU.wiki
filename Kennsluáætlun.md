@@ -53,7 +53,7 @@
 
 - Tímaverkefni 3
 - [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
-- Verkefni 4 
+- [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
 
 ---
 
