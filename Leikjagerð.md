@@ -33,6 +33,6 @@
 
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
-- _Ítarefni skynjarar:_ [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
+- _Ítarefni: [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)_
 
  
