@@ -29,7 +29,7 @@
 
 ---
 
-### Leikjastýringar 
+### Leikjastýringar og skynjarar
 
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
