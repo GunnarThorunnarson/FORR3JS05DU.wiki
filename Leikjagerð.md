@@ -2,7 +2,7 @@
 
 ---
 
-### Tutorials (engin söfn) 
+#### Tutorials (engin söfn) 
 
 - [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
 - [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
@@ -27,7 +27,7 @@
 
 ---
 
-### Skynjarar
+#### Skynjarar
 
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
