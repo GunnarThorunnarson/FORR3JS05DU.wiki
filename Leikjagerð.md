@@ -11,28 +11,27 @@
 - [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory) _Fullscreen API, touch events og swipe_
 
 <!--  
-#### Pac-Man
-- [Coding Pac-Man in JavaScript Complete Tutorial Every Step Explained](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
-- [HTML5 Canvas and JavaScript Pacman Game Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)
+- [Javascript Side Scroller Game Tutorial](https://www.youtube.com/watch?v=7JtLHJbm0kA&t=0s)
+- [Pacman in Canvas -Every Step Explained](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
+- [Pacman Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)
 - [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 - [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
 
 
-### Game techniques
-- [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
+### Collision, Gravity ...
 - [2D collision detection (mdn: vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection)
 - Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
 - [Rectangular Collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
 - [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
-
 -->
 
 ---
 
-### Leikjastýringar og skynjarar
+### Skynjarar
 
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
-- _Ítarefni: [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)_
+- [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
+- _[Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)_
 
  
