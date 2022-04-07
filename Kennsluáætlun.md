@@ -51,20 +51,35 @@
 
 #### Vika 14 (04.04 - 10.04)
 
-- Tímaverkefni 3
-- [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
-- [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
+1. Tímaverkefni 3
+1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
+1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
+
+---
+
+#### Vika 16 (20.04 - 24.04)
+
+1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
 
 ---
 
 <!--
 
-#### Vika 16 - 19 (20.04 - 15.05)
+#### Vika 17 (25.04 - 01.05)
 
-1. UI:  Slider etc...
+1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
+1. Viðmót (UI)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
+1. Verkefni 5
+
+---
+
+#### Vika 18 - 19 (02.05 - 12.05)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Vaframinni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
-1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+1. Verkefni 5
 
+---
 -->
+<!-- 1. _Ítarefni: [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)_ -->
+
