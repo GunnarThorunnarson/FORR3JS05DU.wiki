@@ -11,7 +11,7 @@
 | 14 |  Tímaverkefni 3  | Leikjagerð | Verkefni 4 | Verkefni 4 | 
 | 15 |  frí | frí  | frí | frí  | 
 | 16 |  frí  |  frí  | Verkefni 4 |  frí | 
-| 17 |  Verkefni 4 | Verkefni 4 | Viðmót | Síun | 
+| 17 |  Verkefni 4 | Verkefni 4 | Verkefni 5 | Síun | 
 | 18 |  Template | JSON/Fetch | Verkefni 5  | Verkefni 5 | 
 | 19 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
 
@@ -63,23 +63,18 @@
 
 ---
 
-<!--
-
 #### Vika 17 (25.04 - 01.05)
 
-1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
-1. Viðmót (UI)
+1. Verkefni 5 (væntanlegt)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
-1. Verkefni 5
 
 ---
 
 #### Vika 18 - 19 (02.05 - 12.05)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
-1. [Vaframinni](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
-1. Verkefni 5
+1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 
----
--->
-<!-- 1. _Ítarefni: [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)_ -->
+
+
+
 
