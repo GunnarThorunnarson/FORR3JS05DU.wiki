@@ -65,7 +65,7 @@
 
 #### Vika 17 (25.04 - 01.05)
 
-1. Verkefni 5 (væntanlegt)
+1. [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 
 ---
