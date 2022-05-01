@@ -15,7 +15,7 @@ Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.co
 1. Fall til að rendera template í DOM (html síðu).
 
 
-Sjá nánari skýringar í greininni [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP).  
+Sjá nánari í greininni [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP).  
 
 _Ítarefni: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/)_
 
