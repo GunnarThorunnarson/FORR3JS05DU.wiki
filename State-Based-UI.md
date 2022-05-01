@@ -1,7 +1,3 @@
-
-1. [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY)
-1. [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) og [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP) 
-
 Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er Uppfært (render) uppsetning (layout) í html.
 
 #### Með state-based UI nálgun þurfum við þrjá hluti:
@@ -18,11 +14,18 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 1. Template þ.e. hvernig viðmót(UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) aog [Ternary Operators](https://gomakethings.com/ternary-operators/)
 1. Fall til að rendera template í DOM (html síðu), fara skal með gát með notkun á `InnerHTML` aðferðinni.
 
-#### Sanitize and cross-siting scripting
-Whenever strings are converted to DOM (through whatever method) it has to be checked thoroughly to make sure they are safe. 
-In general, converting strings to DOM is not a good idea. The better way is to us use `textContent` and `append` methods.
+
+### Greinar og kóðadæmi
+1. [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY)
+1. [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) og [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP) 
+
 
 _Ítarefni: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/)_
 
+<!--
+#### Sanitize and cross-siting scripting
+Whenever strings are converted to DOM (through whatever method) it has to be checked thoroughly to make sure they are safe. 
+In general, converting strings to DOM is not a good idea. The better way is to us use `textContent` and `append` methods.
+-->
 
----
+
