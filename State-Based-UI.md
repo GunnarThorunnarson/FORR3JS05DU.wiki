@@ -15,7 +15,7 @@ let data = {
      ]
 };
 ```
-1. Template þ.e. hvernig viðmót (UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) og [Ternary Operators](https://gomakethings.com/ternary-operators/).
+1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) og [Ternary Operators](https://gomakethings.com/ternary-operators/).
 1. Fall til að rendera template í DOM (html síðu).
 
 
