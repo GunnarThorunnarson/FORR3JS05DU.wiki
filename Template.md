@@ -143,11 +143,12 @@ function template(data){
     	li.textContent = `${obj.item}: ${obj.price} kr.`;
     	return li;
     });
-    ulNode.append(...nodes) // Bætum li við ul, notum rest parameter
+    ulNode.append(...nodes) // Bætum li við ul með append og spread syntax.
     document.body.append(ulNode); // Birtum lista í html.
 }
 template(data.products);
 ```
+Sjá nánar [Rest parameters and spread syntax](https://javascript.info/rest-parameters-spread#spread-syntax)
 
 ---
 
