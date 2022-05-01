@@ -11,9 +11,10 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 			'Web Developer'
 		]};
 	```
-1. Template þ.e. hvernig viðmót(UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) aog [Ternary Operators](https://gomakethings.com/ternary-operators/)
+1. Template þ.e. hvernig viðmót(UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) og [Ternary Operators](https://gomakethings.com/ternary-operators/)
 1. Fall til að rendera template í DOM (html síðu), fara skal með gát með notkun á `InnerHTML` aðferðinni.
 
+---
 
 ### Greinar og kóðadæmi
 1. [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY)
