@@ -15,3 +15,4 @@
 - [Use .map(), .reduce(), and .filter()](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
 - [Use .some() and .find()](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
 - [sort](https://www.javascripttutorial.net/javascript-array-sort/)
+- [join](https://www.javascripttutorial.net/javascript-array-join/)
