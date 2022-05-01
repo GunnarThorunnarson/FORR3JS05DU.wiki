@@ -6,9 +6,9 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 ```JavaScript
 let data = {
      listItems: [
-		 'Veterinarian',
-		 'Beach Bum',
-		 'Web Developer'
+         'Veterinarian',
+         'Beach Bum',
+	 'Web Developer'
      ]
 };
 ```
