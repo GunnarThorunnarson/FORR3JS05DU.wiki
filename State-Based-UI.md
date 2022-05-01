@@ -8,14 +8,10 @@ Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.co
 1. Data object, þar sem við geymum gögnin okkar.	
 ```JavaScript
 let data = {
-     listItems: [
-         'Veterinarian',
-         'Beach Bum',
-	 'Web Developer'
-     ]
+   listItems: [ 'Veterinarian', 'Beach Bum', 'Web Developer' ]
 };
 ```
-1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) og [Ternary Operators](https://gomakethings.com/ternary-operators/).
+1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. 
 1. Fall til að rendera template í DOM (html síðu).
 
 
