@@ -11,7 +11,7 @@ Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.co
       listItems: [ 'Veterinarian', 'Beach Bum', 'Web Developer' ]
    };
    ```
-1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. 
+1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Template er fall sem vinnur með gögn og skilar markup streng.
 1. Fall til að rendera template í DOM (html síðu).
 
 
