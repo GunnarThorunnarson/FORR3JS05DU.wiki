@@ -4,7 +4,6 @@ Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.co
 
 ### Með state-based UI nálgun þurfum við þrjá hluti:
 
-Sjá nánar [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) grein ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP).  
 
 1. Data object, þar sem við geymum gögnin okkar.	
 ```JavaScript
@@ -19,6 +18,8 @@ let data = {
 1. Template þ.e. hvernig viðmót (UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) og [Ternary Operators](https://gomakethings.com/ternary-operators/)
 1. Fall til að rendera template í DOM (html síðu) _(fara skal með gát með notkun á `InnerHTML`)_.
 
+
+Sjá nánari skýringar í greininni [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP).  
 
 _Ítarefni: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/)_
 
