@@ -15,7 +15,7 @@ const markup =
 
 document.body.innerHTML = markup;
 ```
-**Ath.** Þegar unnið er með InnerHTML og inntak frá notanda þá er þarf að koma í veg fyrir XSS árásir með nota sanitizer fall eins og [DOMPurify](https://github.com/cure53/DOMPurify). 
+**Ath.** Þegar unnið er með InnerHTML og inntak frá notanda þá þarf að koma í veg fyrir XSS árásir með nota sanitizer fall eins og [DOMPurify](https://github.com/cure53/DOMPurify). 
 <br>
 
 ---
