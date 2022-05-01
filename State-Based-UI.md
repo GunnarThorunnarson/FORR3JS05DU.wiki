@@ -3,15 +3,15 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 #### Með state-based UI nálgun þurfum við þrjá hluti:
 
 1. Data object, þar sem við geymum gögnin okkar.	
-	```JavaScript
-	let data = {
-		listItems: [
-			'Veterinarian',
-			'Beach Bum',
-			'Web Developer'
-		]
-        };
-	```
+```JavaScript
+let data = {
+     listItems: [
+		 'Veterinarian',
+		 'Beach Bum',
+		 'Web Developer'
+     ]
+};
+```
 1. Template þ.e. hvernig viðmót (UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) og [Ternary Operators](https://gomakethings.com/ternary-operators/)
 1. Fall til að rendera template í DOM (html síðu) _(fara skal með gát með notkun á `InnerHTML`)_.
 
