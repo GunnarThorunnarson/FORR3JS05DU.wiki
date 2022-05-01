@@ -5,7 +5,7 @@ Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.co
 ### Með state-based UI nálgun þurfum við þrjá hluti:
 
 
-1. Data object, þar sem við geymum gögnin okkar. Gera skal ráð fyrir að gögnin geta breyst (dynamískt).
+1. Data object, þar sem við geymum gögnin okkar. Ath. gera skal ráð fyrir að gögnin geta breyst (dynamískt).
    ```JavaScript
    let data = {
       listItems: [ 'Veterinarian', 'Beach Bum', 'Web Developer' ]
