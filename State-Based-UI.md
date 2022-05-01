@@ -1,4 +1,6 @@
 Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er uppsetning (layout) uppfærð (render) í html.
+Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY).
+
 
 #### Með state-based UI nálgun þurfum við þrjá hluti:
 
@@ -15,12 +17,9 @@ let data = {
 1. Template þ.e. hvernig viðmót (UI) er byggt á mismunandi stöðu gagna. Notaðu [template literals](https://gomakethings.com/template-literals-in-vanilla-js/) og [Ternary Operators](https://gomakethings.com/ternary-operators/)
 1. Fall til að rendera template í DOM (html síðu) _(fara skal með gát með notkun á `InnerHTML`)_.
 
----
-
-#### Greinar og kóðadæmi
-1. [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY)
-1. [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) og [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP) 
-
+Sjá greinina [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) og [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP). 
+ 
+<br>
 
 _Ítarefni: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/)_
 
