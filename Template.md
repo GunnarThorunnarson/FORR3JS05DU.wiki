@@ -110,7 +110,7 @@ document.body.innerHTML = markup;
 
 ---
 
-### 6. createElement + appendChild 
+### 6. createElement + append
 
 ```JavaScript
 const headingText = 'I am a heading!';
@@ -118,11 +118,11 @@ const container = document.createElement('div');
 const heading = document.createElement('h1');
 const content = document.createTextNode(headingText)
 
-heading.appendChild(content);
-container.appendChild(heading);
-document.body.appendChild(container);
+heading.append(content);
+container.append(heading);
+document.body.append(container);
 ```
-Sjá einnig [append vs appendChild](https://dev.to/ibn_abubakre/append-vs-appendchild-a4m)
+Sjá einnig [append vs appendChild](https://dev.to/prof3ssorst3v3/dom-methods-append-vs-appendchild-1lf3)
 
 ---
 
@@ -144,7 +144,7 @@ function template(data){
     	return li;
     });
     ulNode.append(...nodes) // Bætum li við ul, notum rest parameter
-    document.body.appendChild(ulNode); // Birtum lista í html.
+    document.body.append(ulNode); // Birtum lista í html.
 }
 template(data.products);
 ```
@@ -162,7 +162,7 @@ let fragment = new DocumentFragment() // document.createDocumentFragment();
 fruits.forEach(function (fruit) {
   let li = document.createElement('li')
   li.textContent = fruit
-  fragment.appendChild(li)
+  fragment.append(li)
 })
 
 document.body.prepend(fragment);
