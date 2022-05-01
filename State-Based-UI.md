@@ -16,7 +16,7 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 
 ---
 
-### Greinar og kóðadæmi
+#### Greinar og kóðadæmi
 1. [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/)  og [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY)
 1. [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) og [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP) 
 
