@@ -45,8 +45,7 @@ const dogs = [
 
 /*  
   map skilar fylki. 
-  join býr til streng úr stökum í fylki. 
-  join með tóman streng fjarlægir kommuna (e. seperator). 
+  join aðferð býr til streng úr stökum í fylki. 
 */
 const markup = `
     <ul class="dogs">
@@ -56,7 +55,7 @@ const markup = `
 
 document.body.innerHTML = markup;
 ```
-Sjá nánari kóðaskýringar á [Templating html with template strings](https://wesbos.com/template-strings-html/)
+Sjá nánari kóðaskýringar á  [.join()](https://www.javascripttutorial.net/javascript-array-join/) og [Templating html with template strings](https://wesbos.com/template-strings-html/)
 
 ---
 
