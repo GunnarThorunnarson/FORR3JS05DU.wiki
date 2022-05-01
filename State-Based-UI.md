@@ -2,7 +2,7 @@ Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á g�
 Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY).
 
 
-#### Með state-based UI nálgun þurfum við þrjá hluti:
+### Með state-based UI nálgun þurfum við þrjá hluti:
 
 Sjá nánar [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) grein ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP).  
 
