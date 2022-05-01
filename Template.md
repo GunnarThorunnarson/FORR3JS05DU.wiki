@@ -15,7 +15,7 @@ const markup =
 
 document.body.innerHTML = markup;
 ```
-Ath. Nota sanitizer fall t.d. [DOMPurify](https://github.com/cure53/DOMPurify) til að koma í veg fyrir XSS árásir þegar notað er innerHTML. 
+Ath. Þegar unnið er með InnerHTML og inntak frá notanda þá er þarf að koma í veg fyrir XSS árásir með nota sanitizer fall eins og [DOMPurify](https://github.com/cure53/DOMPurify). 
 <br>
 
 ---
