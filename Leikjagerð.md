@@ -19,7 +19,7 @@
 ---
 
 #### Leikir (tutorials)
-1. [Interacting with the Canvas](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) 
+1. [Interacting with the Canvas](https://www.youtube.com/watch?v=vxljFhP2krI&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=4) 
 1. [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
 1. [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
 
