@@ -14,7 +14,17 @@
 <body>
     <!-- breyttu breidd og hæð -->
     <canvas id="tutorial" width="150" height="150"></canvas>
-    <script src='app.js'></script>
+    <script>
+// canvas er breyta sem geymir vísun á <canvas> í html skrá.
+var canvas = document.getElementById('tutorial');
+var ctx = canvas.getContext('2d');
+
+// rauður fylltur litur
+ctx.fillStyle = 'rgb(200, 0, 0)';
+
+// rétthyrningur með rauðum fylltum lit
+ctx.fillRect(10, 10, 50, 50);
+    </script>
 </body>
 </html>
 
