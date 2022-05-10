@@ -2,11 +2,9 @@
 
 ---
 
-#### Tutorials (engin söfn) 
+#### Boltar  
 1. [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
 1. [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
-1. [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) og [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
-1. [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
 
 ---
 
@@ -14,6 +12,12 @@
 - [2D collision detection (mdn: vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection)
 - Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
 - [Rectangular Collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
+
+---
+
+#### Leikir (tutorials)
+1. [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) og [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
+1. [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
 
 ---
 
