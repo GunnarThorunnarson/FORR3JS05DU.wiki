@@ -6,9 +6,7 @@
 1. HTML5 Canvas Tutorial for Beginners (myndbönd)
    1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
    1. [Drawing Elements](https://youtu.be/83L6B13ixQ0?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
-   1. [Animation Elements](https://youtu.be/yq2au9EfeRQ?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
 
- 
 ---
 
 ### Sýnidæmi (uppsetning)
