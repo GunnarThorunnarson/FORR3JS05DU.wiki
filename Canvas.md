@@ -1,4 +1,4 @@
-## Canvas sýnidæmi (dæmi um uppsetningu)
+### Canvas sýnidæmi (dæmi um uppsetningu)
 - [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
 
 Í index.html
