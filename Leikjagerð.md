@@ -9,6 +9,7 @@
 1. [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 1. [Animation Elements (youtube)](https://youtu.be/yq2au9EfeRQ?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
 
+---
 
 #### Collision
 1. [2D collision detection (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection)
