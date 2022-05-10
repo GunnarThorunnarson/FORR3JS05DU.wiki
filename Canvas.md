@@ -1,15 +1,4 @@
-## Að teikna í Canvas 
-
-- vefgreinar
-   1. [Drawing shapes](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) _(sleppa `Path2D` og `SVG paths`)_
-   1. [Applying styles and colors](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors)
-   1. [Transformations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Transformations)
-- myndbönd
-   1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
-   1. [Drawing Elements](https://youtu.be/83L6B13ixQ0?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
-
-
-#### Sýnidæmi (uppsetning)
+## Canvas sýnidæmi (dæmi um uppsetningu)
 - [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
 
 Í index.html
@@ -44,6 +33,19 @@ ctx.fillStyle = 'rgb(200, 0, 0)';
 ctx.fillRect(10, 10, 50, 50);
 
 ```
+
+---
+
+### Að teikna í Canvas 
+
+- vefgreinar
+   1. [Drawing shapes](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) _(sleppa `Path2D` og `SVG paths`)_
+   1. [Applying styles and colors](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors)
+   1. [Transformations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Transformations)
+- myndbönd
+   1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
+   1. [Drawing Elements](https://youtu.be/83L6B13ixQ0?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
+
 
 ---
 
