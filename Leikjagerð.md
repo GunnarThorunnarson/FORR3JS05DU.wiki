@@ -1,4 +1,4 @@
-- [Web Game development](https://developer.mozilla.org/en-US/docs/Games)
+[Web Game development](https://developer.mozilla.org/en-US/docs/Games)
 
 ---
 
