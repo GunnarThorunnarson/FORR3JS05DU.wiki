@@ -8,7 +8,6 @@
    1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
    1. [Drawing Elements](https://youtu.be/83L6B13ixQ0?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
    1. [Animation Elements](https://youtu.be/yq2au9EfeRQ?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
-1. [Object building practice: Let's bounce some balls](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)
 
  
 ---
