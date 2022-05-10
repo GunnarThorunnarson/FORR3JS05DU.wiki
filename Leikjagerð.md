@@ -2,13 +2,6 @@
 
 ---
 
-#### Boltar  
-1. [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
-1. [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
-1. [Animation Elements (youtube)](https://youtu.be/yq2au9EfeRQ?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
-
----
-
 #### Collision
 1. [2D collision detection (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection)
 1. Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
