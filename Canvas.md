@@ -11,6 +11,7 @@
 <body>
     <!-- breyttu breidd og hæð -->
     <canvas id="tutorial" width="150" height="150"></canvas>
+    
     <script>
     // canvas er breyta sem geymir vísun á <canvas> í html skrá.
     let canvas = document.getElementById('tutorial');
