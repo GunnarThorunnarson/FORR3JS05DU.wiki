@@ -49,8 +49,11 @@ ctx.fillRect(10, 10, 50, 50);
 
 ---
 
-### Animation í Canvas
-   1. [Basic animation (vefgrein)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) _(sleppa kóðasýnidæmum)_
+### Animation 
 
+1. [Basic animation (vefgrein)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) _(sleppa kóðasýnidæmum)_
+1. [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
+1. [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
+1. [Animation Elements (youtube)](https://youtu.be/yq2au9EfeRQ?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL)
 
 
