@@ -1,7 +1,4 @@
 ### Canvas sýnidæmi 
-- [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
-
-Í index.html
 
 ```HTML
 <!DOCTYPE html>
@@ -15,34 +12,22 @@
     <!-- breyttu breidd og hæð -->
     <canvas id="tutorial" width="150" height="150"></canvas>
     <script>
-// canvas er breyta sem geymir vísun á <canvas> í html skrá.
-var canvas = document.getElementById('tutorial');
-var ctx = canvas.getContext('2d');
+    // canvas er breyta sem geymir vísun á <canvas> í html skrá.
+    let canvas = document.getElementById('tutorial');
+    let ctx = canvas.getContext('2d');
 
-// rauður fylltur litur
-ctx.fillStyle = 'rgb(200, 0, 0)';
+    // rauður fylltur litur
+    ctx.fillStyle = 'rgb(200, 0, 0)';
 
-// rétthyrningur með rauðum fylltum lit
-ctx.fillRect(10, 10, 50, 50);
+    // rétthyrningur með rauðum fylltum lit
+    ctx.fillRect(10, 10, 50, 50);
     </script>
 </body>
 </html>
 
 ```
-Í app.js
+Sjá nánar [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
 
-```JavaScript
-// canvas er breyta sem geymir vísun á <canvas> í html skrá.
-var canvas = document.getElementById('tutorial');
-var ctx = canvas.getContext('2d');
-
-// rauður fylltur litur
-ctx.fillStyle = 'rgb(200, 0, 0)';
-
-// rétthyrningur með rauðum fylltum lit
-ctx.fillRect(10, 10, 50, 50);
-
-```
 
 ---
 
