@@ -7,7 +7,6 @@
 1. [Bouncing Balls I](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features)
 1. [HTML5 Canvas tutorials](https://www.youtube.com/playlist?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) og [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
 1. [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
-1. [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory) _Fullscreen API, touch events, swipe, counter, restart_
 
 ---
 
@@ -24,9 +23,12 @@
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
 
+<!-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
+-->
+
 <!--
+1. [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory) _Fullscreen API, touch events, swipe, counter, restart_
 - [Asteroids (1979 Atari)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
-- _[Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)_
 - [Javascript Side Scroller Game Tutorial](https://www.youtube.com/watch?v=7JtLHJbm0kA&t=0s)
 - [Pacman Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)
 - [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
