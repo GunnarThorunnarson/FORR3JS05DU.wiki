@@ -1,25 +1,11 @@
-[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_V22-2.pdf) 
+[Kennsluáætlun (pdf)]() 
 <br> 
-
-
-| Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Fimmtudagur | 
-| --- | --- | --- | --- | --- | 
-| 10 |  frí | frí | Kynning | Gagnategundir |  
-| 11 |  Föll  | Objects | Föll II | Tímaverkefni 1 | 
-| 12 |  this/Prototype | Class  | Canvas | Tímaverkefni 2  | 
-| 13 |  DOM | Events | frí | JS30 | 
-| 14 |  Tímaverkefni 3  | Leikjagerð | Verkefni 4 | Verkefni 4 | 
-| 15 |  frí | frí  | frí | frí  | 
-| 16 |  frí  |  frí  | Verkefni 4 |  frí | 
-| 17 |  Verkefni 4 | Verkefni 4 | Viðmót/Verkefni 5 | Síun | 
-| 18 |  Template |  Verkefni 5 | Verkefni 5 | JSON/Fetch  | 
-| 19 |  Verkefni 5 | Verkefni 5  | Verkefni 5  | Verkefni 5 | 
 
 ---
 
 ### Vikuáætlun
 
-#### Vika 10 og 11 (09.03 - 20.03) 
+#### 17.10 - 30.10
 
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) 
@@ -32,6 +18,8 @@
 1. Tímaverkefni 1.
 
 ---
+
+<!--
 
 #### Vika 12 (21.03 - 27.03)
 
@@ -74,7 +62,7 @@
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 
-
+-->
 
 
 
