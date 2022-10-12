@@ -7,7 +7,7 @@
 * væntanlegt
 
 ### Námsefni
-1. [Visual Studio Code](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
+1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
