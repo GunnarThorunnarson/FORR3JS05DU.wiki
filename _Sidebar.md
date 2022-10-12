@@ -1,6 +1,5 @@
 ## Efnisyfirlit
 * [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kennslu%C3%A1%C3%A6tlun)
-* [Visual Studio Code](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 <!-- * [Bjargir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Bjargir) -->
 
 ### Verkefni
@@ -8,6 +7,7 @@
 * væntanlegt
 
 ### Námsefni
+1. [Visual Studio Code](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
