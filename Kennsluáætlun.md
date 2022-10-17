@@ -1,5 +1,3 @@
-[Kennsluáætlun (pdf)]() 
-<br> 
 
 ---
 
