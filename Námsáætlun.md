@@ -7,10 +7,10 @@
 | Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur | 
 | --- | --- | --- | --- | --- | 
 | 42 |  frí | frí | 111 æfingar (9%) | Gagnategundir |  
-| 43 |  Föll  | Objects | Föll II | Tímaverkefni: Karfa (6%) | 
+| 43 |  Föll  | Objects | Föll II | Verkefni: Fall (6%) | 
 | 44 |  Prototype og Class (3%) | Canvas (3%) | Bouncing Ball demo | Verkefni: Hermun (9%) | 
 | 45 |  Events: lyklaborð og mús (3%) | _námsmatsdagur_  |  Touch Events (3%) |  Verkefni: Símaleikur (9%) | 
-| 46 |  DOM Select (3%) | DOM create (3%) | JS30 (3%) | Tímaverkefni: Búðarlisti (6%)| 
+| 46 |  DOM Select (3%) | DOM create (3%) | JS30 (3%) | Verkefni: DOM&EVENTS (6%)| 
 | 47 |  SVG (3%) | CSS Kvikun (3%) |  Web animation API (3%) | Verkefni: Kvikun (6%) | 
 | 48 |  Verkefni: SPA (25%)  | Viðmót | Síun | Template | 
 | 48 |  JSON, Fetch | SPA | SPA | SPA | 
