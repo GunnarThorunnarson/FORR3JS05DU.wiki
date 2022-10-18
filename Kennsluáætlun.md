@@ -1,10 +1,23 @@
 [Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_H22.pdf)
 
----
 
 ### Vikuáætlun
 
-#### 17.10 - 30.10
+| Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur | 
+| --- | --- | --- | --- | --- | 
+| 42 |  frí | frí | Kynning | Gagnategundir |  
+| 43 |  Föll  | Objects | Föll II | 111 gagnvirkar æfingar (9%) <br> Tímaverkefni: Karfa (6%) | 
+| 44 |  Prototype og Class (3%) | Canvas (3%) | Bouncing Ball demo | Verkefni: Hermun (9%) | 
+| 45 |  Events: lyklaborð og mús (3%) | _námsmatsdagur_  |  Touch Events (3%) |  Verkefni: Símaleikur (9%) | 
+| 46 |  DOM Select (3%) | DOM create (3%) | JS30 (3%) | Tímaverkefni: Búðarlisti (6%)| 
+| 47 |  SVG (3%) | CSS Kvikun (3%) |  Web animation API (3%) | Verkefni: Kvikun (6%) | 
+| 48 |  Verkefni: SPA (25%)  | Viðmót | Síun | Template | 
+| 48 |  JSON, Fetch | SPA | SPA | SPA | 
+
+---
+
+
+#### Vika 42 og 43 (17.10 - 30.10)
 
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir) 
@@ -20,7 +33,7 @@
 
 <!--
 
-#### Vika 12 (21.03 - 27.03)
+#### Vika 4 (21.03 - 27.03)
 
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
