@@ -5,7 +5,7 @@
 
 | Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur | 
 | --- | --- | --- | --- | --- | 
-| 42 |  frí | frí | 111 gagnvirkar æfingar (9%) | Gagnategundir |  
+| 42 |  frí | frí | 111 æfingar (9%) | Gagnategundir |  
 | 43 |  Föll  | Objects | Föll II | Tímaverkefni: Karfa (6%) | 
 | 44 |  Prototype og Class (3%) | Canvas (3%) | Bouncing Ball demo | Verkefni: Hermun (9%) | 
 | 45 |  Events: lyklaborð og mús (3%) | _námsmatsdagur_  |  Touch Events (3%) |  Verkefni: Símaleikur (9%) | 
