@@ -11,7 +11,7 @@
 | 44 |  Prototype og Class (3%) | Canvas (3%) | Bouncing Ball demo | Verkefni: Hermun (9%) | 
 | 45 |  Events: lyklaborð og mús (3%) |  Touch Events (3%) |  _námsmatsdagur_  |  Verkefni: Símaleikur (9%) | 
 | 46 |  DOM Select (3%) | DOM create (3%) | JS30 (3%) | Verkefni: DOM&EVENTS (6%)| 
-| 47 |  SVG (3%) | CSS Kvikun (3%) |  Web animation API (3%) | Verkefni: Kvikun (6%) | 
+| 47 |  SVG (3%) | CSS Kvikun (3%) |  Web animation API (3%) <br> Verkefni: Kvikun (6%) | _námsmatsdagur_ | 
 | 48 |  Verkefni: SPA (25%)  | Viðmót | Síun | Template | 
 | 48 |  JSON, Fetch | SPA | SPA | SPA | 
 
