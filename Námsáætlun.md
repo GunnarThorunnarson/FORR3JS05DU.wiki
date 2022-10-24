@@ -6,8 +6,8 @@
 
 | Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur | 
 | --- | --- | --- | --- | --- | 
-| 42 |  frí | frí | Verkefni 1: 111 æfingar (9%) | 111 æfingar |  
-| 43 |  Föll  | Objects | Föll II | Verkefni 2: Fall (6%) | 
+| 42 |  frí | frí | [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md): 111 æfingar (9%) | 111 æfingar |  
+| 43 |  Föll  | Objects | Föll II | [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md): Fall (6%) | 
 | 44 |  Prototype og Class (3%) | Canvas (3%) | Bouncing Ball demo | Verkefni: Hermun (9%) | 
 | 45 |  Events: lyklaborð og mús (3%) |  Touch Events (3%) |  _námsmatsdagur_  |  Verkefni: Símaleikur (9%) | 
 | 46 |  DOM Select (3%) | DOM create (3%) | JS30 (3%) | Verkefni: DOM&EVENTS (6%)| 
