@@ -4,6 +4,7 @@
 ### Verkefni
 
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md)
+* [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md)
 
 ### Námsefni
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
