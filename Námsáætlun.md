@@ -8,12 +8,14 @@
 | --- | --- | --- | --- | --- | 
 | 42 |  frí | frí | [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md) (9%) | 111 æfingar |  
 | 43 |  Föll  | Objects | Föll II | [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md) (6%) | 
-| 44 |  Prototype og Class (3%) | Canvas (3%) | Bouncing Ball demo | Verkefni 4: Hermun (9%) | 
-| 45 |  Events: lyklaborð og mús (3%) |  Touch Events (3%) |  _námsmatsdagur_  |  Verkefni: Símaleikur (9%) | 
-| 46 |  DOM Select (3%) | DOM create (3%) | JS30 (3%) | Verkefni: DOM&EVENTS (6%)| 
-| 47 |  SVG (3%) | CSS Kvikun (3%) |  Web animation API (3%) <br> Verkefni: Kvikun (6%) | _námsmatsdagur_ | 
-| 48 |  Verkefni: SPA (25%)  | Viðmót | Síun | Template | 
+| 44 |  Prototype og Class T3(3%) | Canvas T3(3%) | Bouncing Ball demo | Verkefni 4: Hermun (9%) | 
+| 45 |  Events: lyklaborð og mús T5(3%) |  Touch Events T5(3%) |  _námsmatsdagur_  |  Verkefni 6: Símaleikur (9%) | 
+| 46 |  DOM Select T7(3%) | DOM create T7(3%) | JS30 T7(3%) | Verkefni 8: DOM&EVENTS (6%)| 
+| 47 |  SVG T9(3%) | CSS Kvikun T9(3%) |  Web animation API T9(3%) <br> Verkefni 10: Kvikun (6%) | _námsmatsdagur_ | 
+| 48 |  Verkefni 11: SPA (25%)  | Viðmót | Síun | Template | 
 | 48 |  JSON, Fetch | SPA | SPA | SPA | 
+
+_*T = tímaverkefni_
 
 ---
 
@@ -32,15 +34,16 @@
 
 ---
 
-<!--
 
-#### Vika 4 (21.03 - 27.03)
+#### Vika 44 (31.10 - 06.04)
 
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. Tímaverkefni 2.
+1. Tímaverkefni 3 (6%) og Verkefni 4 (9%).
 
 ---
+
+<!--
 
 #### Vika 13 (28.03 - 03.04)
 
@@ -57,6 +60,8 @@
 1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
 
 ---
+
+
 
 #### Vika 16 (20.04 - 24.04)
 
