@@ -30,7 +30,7 @@ _*T = tímaverkefni_
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur) 
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
-
+1. Verkefni 1 (9%) og Verkefni2 (6%) 
 
 ---
 
