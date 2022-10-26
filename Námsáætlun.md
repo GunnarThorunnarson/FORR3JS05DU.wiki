@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- | 
 | 42 |  frí | frí | [V1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md) (9%) | 111 æfingar |  
 | 43 |  Föll  | Objects | Föll II | [V2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md) (6%) | 
-| 44 |  Prototype og Class [T3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T3.md)(6%) | Canvas [T3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T3.md) | Bouncing Ball demo | V4: Hermun (9%) | 
+| 44 |  Prototype og Class [T3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T3.md)(6%) | Canvas T3 | Bouncing Ball demo | V4: Hermun (9%) | 
 | 45 |  Events: lyklaborð og mús T5(6%) |  Touch Events T5 |  _námsmatsdagur_  |  V6: Símaleikur (9%) | 
 | 46 |  DOM Select T7(9%) | DOM create T7 | JS30 T7 | V8: DOM&EVENTS (6%)| 
 | 47 |  SVG T9(9%) | CSS Kvikun T9 |  Web animation API T9 <br> V10: Kvikun (6%) | _námsmatsdagur_ | 
