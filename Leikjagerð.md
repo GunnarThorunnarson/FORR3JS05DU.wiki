@@ -6,7 +6,7 @@
 
 1. [Basic animation (vefgrein)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) _(sleppa kóðasýnidæmum)_
 1. [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
-1. [Bouncing Balls](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)  notar class.  
+1. [Bouncing Balls](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)  _notar class_  
 
 <!-- 
 _([Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features))_ 
