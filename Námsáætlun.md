@@ -15,7 +15,7 @@
 | 48 |  V11: SPA (25%)  | Viðmót | Síun | Template | 
 | 48 |  JSON, Fetch | SPA | SPA | SPA | 
 
-_T = tímaverkefni_, _V = Verkefni_
+_T = tímaverkefni_, _V = verkefni_
 
 
 ---
