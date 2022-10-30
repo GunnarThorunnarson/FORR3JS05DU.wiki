@@ -27,6 +27,8 @@ Búa til kóðasýnidæmi sem byggir á grein með canvas
 
 ---
 
+<!--
+
 #### Leikir (tutorials)
 <!-- 1. [Interacting with the Canvas](https://www.youtube.com/watch?v=vxljFhP2krI&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=4) _mús og function smið framhald af Animation Elements_ -->
 1. [HTML5 Canvas and JavaScript Game Tutorial (Chris Courses)](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
@@ -41,6 +43,8 @@ Búa til kóðasýnidæmi sem byggir á grein með canvas
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
 
 <!-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
+-->
+
 -->
 
 <!--
