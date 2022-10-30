@@ -18,7 +18,7 @@ _([Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/
 #### Collision
 <!--
 Búa til kóðasýnidæmi sem byggir á grein með canvas
-1. [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection), notar library :(
+1. [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection), notar library
 -->
 1. Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
 1. [Rectangular Collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
@@ -38,21 +38,17 @@ Búa til kóðasýnidæmi sem byggir á grein með canvas
 
 <!--
 
----
-
 #### Skynjarar
-
 - [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
 
-<!-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
--->
+<!-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all) -->
 
 -->
 
 <!--
-1. [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory) _Fullscreen API, touch events, swipe, counter, restart_
+#### [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory) _Fullscreen API, touch events, swipe, counter, restart_
 - [Asteroids (1979 Atari)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
 - [Javascript Side Scroller Game Tutorial](https://www.youtube.com/watch?v=7JtLHJbm0kA&t=0s)
 - [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
