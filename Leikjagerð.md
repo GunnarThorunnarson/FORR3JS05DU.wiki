@@ -34,6 +34,10 @@ Búa til kóðasýnidæmi sem byggir á grein með canvas
 1. [HTML5 Canvas and JavaScript Game Tutorial (Chris Courses)](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
 1. [Pacman Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)
 
+-->
+
+<!--
+
 ---
 
 #### Skynjarar
