@@ -16,10 +16,8 @@ _([Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/
 ---
 
 #### Collision
-<!-- 
-Búa til kóðasýnidæmi sem byggir á grein með canvas 
-1. [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection), notar library
--->
+
+1. [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection) skýring
 1. Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
 1. [Rectangular Collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
 1. [Collision Detection Between Rectangles (franks laboratory)](https://www.youtube.com/watch?v=r0sy-Cr6WHY)
