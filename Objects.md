@@ -1,4 +1,5 @@
 * [JavaScript Fundamentals: Object](https://javascript.info/object)
+* [Object methods, "this"](https://javascript.info/object-methods)
 * [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
 * [Host Objects (web apis)](https://developer.mozilla.org/en-US/docs/Web/API)
 
