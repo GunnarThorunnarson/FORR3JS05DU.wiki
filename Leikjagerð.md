@@ -17,9 +17,10 @@ _([Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/
 
 #### Collision
 
-1. [Rectangular Collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
-1. [Collision Detection Between Rectangles (franks laboratory)](https://www.youtube.com/watch?v=r0sy-Cr6WHY)
 1. [Collision Detection Between Circles (franks laboratory)](https://www.youtube.com/watch?v=rtBCVe3j_24)
+1. [Collision Detection Between Rectangles (franks laboratory)](https://www.youtube.com/watch?v=r0sy-Cr6WHY)
+1. [Rectangular Collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
+
 
 <!--
 1. [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection) _útskýring_
