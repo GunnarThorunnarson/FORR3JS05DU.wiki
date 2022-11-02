@@ -36,7 +36,7 @@ _T = tímaverkefni_, _V = verkefni_
 ---
 
 
-#### Vika 44 (31.10 - 06.04)
+#### Vika 44 (31.10 - 06.11)
 
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas API](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
