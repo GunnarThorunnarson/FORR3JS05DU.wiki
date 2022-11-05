@@ -63,7 +63,7 @@ Fetch er notað til að sækja t.d. JSON skrá yfir netið.
 - [Fetching data from the server (vefgrein)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data).
 - [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)
 
-Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server einsog t.d. [NodeJS - a Simple HTTP Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server) eða [Live Server (extension í VSCode)](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer).
+Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server einsog t.d. [NodeJS - a Simple HTTP Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server) eða [Live Server (extension í VSCode)](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer). <br>
 Þú getur einnig notað t.d. [Gist](https://www.liquidweb.com/kb/little-known-ways-to-utilize-github-gists/) á Github til að hýsa JSON (max 60 request pr klst nema notað sé token). Vistaðu skránna með .JSON sniðmáti, veldu `raw` og afritaðu vefslóð (url). Sjá einnig [3 ways to get data from GitHub Gists](https://miguelpiedrafita.com/github-gists).
 
 #### Kóðasýnidæmi
