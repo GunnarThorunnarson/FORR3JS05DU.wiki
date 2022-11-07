@@ -39,8 +39,10 @@ _([Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/
 ---
 
 #### Skynjarar
-- [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
+
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
+- [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
+- [DeviceMotion](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html)
 
 <!-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all) -->
 
