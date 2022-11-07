@@ -36,17 +36,17 @@ _([Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/
 1. [Interacting with the Canvas](https://www.youtube.com/watch?v=vxljFhP2krI&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=4) _mús og function smið framhald af Animation Elements_ 
 -->
 
+---
+
 #### Skynjarar
-- [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), touch, swipe, rotation, pinch and zoom.
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
-
 
 <!-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all) -->
 
 
 <!--
-#### 
+#### Mobile games
 - [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory) 
    _Fullscreen API, touch events, swipe, counter, restart_
 - [Asteroids (1979 Atari)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
