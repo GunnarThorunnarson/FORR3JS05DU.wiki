@@ -38,7 +38,8 @@
 ---
 
 #### Web APIs
-
+- [Sensor API](https://github.com/chriscourses/HTML5-Canvas-and-JavaScript-Games-for-Beginners)
+   - GravitySensor, Gyroscope, OrientationSensor, Accelerometer osfrv.
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
 - [Screen Orientation API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Orientation_API)
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
