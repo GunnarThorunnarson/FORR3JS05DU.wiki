@@ -19,11 +19,18 @@
 
 ---
 
+<!--
+#### Leikjastjórnun
+- [Interacting with The Canvas](https://youtu.be/vxljFhP2krI?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&t=1) _mús_
+
+---
+-->
+
 #### Leikir (tutorials)
+- [Make a Mobile Game with JavaScript](https://youtu.be/D74Z_0I0CUk)  
+   - _simulate device með dev tool, touch events, lengd og átt á swipe, Fullscreen API_
 - [HTML5 Canvas and JavaScript Game Tutorial (Chris Courses)](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses)
-- [Make a Mobile Game with JavaScript](https://www.youtube.com/watch?v=D74Z_0I0CUk&t=784s&ab_channel=Frankslaboratory) 
-   _Fullscreen API, touch events, swipe, counter, restart_
-- _Ítarefni: [Pacman Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) til gamans_
+- _Ítarefni [Pacman Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) (til gamans)_
 
 ---
 
