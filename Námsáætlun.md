@@ -31,7 +31,7 @@ _T = tímaverkefni_, _V = verkefni_
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur) 
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
-1. Verkefni 1 (9%) og Verkefni2 (6%) 
+1. Verkefni 1 (9%) og Verkefni 2 (6%) 
 
 ---
 
@@ -44,21 +44,19 @@ _T = tímaverkefni_, _V = verkefni_
 
 ---
 
-<!--
+#### Vika 45 (07.11 - 13.11)
 
-#### Vika 13 (28.03 - 03.04)
-
-1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JS30)
+1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
+1. Tímaverkefni 5 (6%) og Verkefni 6 (9%).
 
 ---
 
+<!--
 #### Vika 14 (04.04 - 10.04)
 
-1. Tímaverkefni 3
-1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
-1. [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni4.md) 
+1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
+1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JS30)
 
 ---
 
