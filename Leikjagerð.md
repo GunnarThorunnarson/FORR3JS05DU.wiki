@@ -42,6 +42,7 @@
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
 - [Screen Orientation API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Orientation_API)
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
+- [Mobile game development with the Device Orientation and Vibration APIs](https://hacks.mozilla.org/2015/04/mobile-game-development-with-the-device-orientation-and-vibration-apis/)
 
 
 <!-- 
