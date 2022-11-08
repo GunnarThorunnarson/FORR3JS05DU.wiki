@@ -23,13 +23,14 @@
 
 ---
 
-
 #### Touch: Að testa leik í síma 
-   1. Dev. tól í vafra. [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type), sjá CSS stillingar: [myndband](https://youtu.be/D74Z_0I0CUk?t=286) 
-   1. Live Server extension í VSCode: [How to use VS Code Live Server Local Host on Mobile phone](https://medium.com/@pavankapoor31/how-to-use-vs-code-live-server-local-host-on-mobile-phone-8b38a62117d2), sími og tölva þurfa bæði að vera á sama private network
-   1. tengja með usb snúru, ADB Reverse socket
-   1. Láta Github hýsa kóðann og nota Git (push/pull), public, pínu slow update
-   1. [Touch emulator](http://hammerjs.github.io/touch-emulator/) _multitouch events (td. pinch)._
+leið 1 er best á meðan unnið er í tölvu og svo leið 2 til að testa í síma.
+
+1. Dev. tól í vafra. [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type), sjá CSS stillingar: [myndband](https://youtu.be/D74Z_0I0CUk?t=286) 
+1. Láta Github hýsa kóðann og nota Git (push/pull), public, pínu slow update   
+1. Live Server extension í VSCode: [How to use VS Code Live Server Local Host on Mobile phone](https://medium.com/@pavankapoor31/how-to-use-vs-code-live-server-local-host-on-mobile-phone-8b38a62117d2), sími og tölva þurfa bæði að vera á sama private network
+1. tengja með usb snúru, ADB Reverse socket  
+1. [Touch emulator](http://hammerjs.github.io/touch-emulator/) _multitouch events (td. pinch)._
 
 
 
