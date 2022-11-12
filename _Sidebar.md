@@ -9,6 +9,8 @@
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V4.md)
 * [Tímaverkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T5.md)
 * [Verkefni 6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V6.md)
+* [Tímaverkefni 7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V7.md)
+
 
 ### Námsefni
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
