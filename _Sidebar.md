@@ -23,9 +23,8 @@
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-
-<!--
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
+<!--
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
