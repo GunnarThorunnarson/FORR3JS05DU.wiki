@@ -18,7 +18,7 @@
 1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
 1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties): 
    1. [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) _“abstract” class, serving as a base for DOM nodes._
-   1. [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) _base class for DOM elements (HTML, XML,SVG)._
+   1. [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) _base class for DOM elements (HTML, XML, SVG)._
    1. [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement) _basic class for all HTML elements._
 1. [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
 
