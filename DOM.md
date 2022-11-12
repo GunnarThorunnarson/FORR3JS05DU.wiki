@@ -15,7 +15,7 @@ We can also add **events** to these elements to make our page more dynamic.
 
 #### DOM tré  
 
-1. [BOM](https://javascript.info/browser-environment))
+1. [BOM](https://javascript.info/browser-environment)
 1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
 1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties):
    - [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)
