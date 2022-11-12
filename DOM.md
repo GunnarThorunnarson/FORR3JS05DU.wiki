@@ -35,7 +35,4 @@
    1. [DOM Nodes](https://www.youtube.com/watch?v=BWVoPxob5DU&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=5)
 1. [7 Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
 1. [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
-1. _Ítarefni: [DOM](https://javascript.info/document)_
-<!--
-1. Ítarefni (myndbönd): [Part 1, _selectors_](https://www.youtube.com/watch?v=0ik6X4DJKCc&list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s&index=1) og [Part 2, _traversing & create element_](https://www.youtube.com/watch?v=mPd2aJXCZ2g&list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s&index=2)
--->
+1. [DOM](https://javascript.info/document)
