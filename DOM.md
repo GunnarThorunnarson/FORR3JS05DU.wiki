@@ -1,6 +1,5 @@
 
-**DOM** stands for Document Object Model and is a programming interface that allows us to create, change or remove elements from the document. 
-We can also add **events** to these elements to make our page more dynamic.
+**DOM** stands for Document Object Model and is a programming interface that allows us to create, change or remove elements (like html and text) from the document. Usually we add/remove CSS classes with JavaScript, not modify their CSS rules, but that’s also possible. We can also add **events** to elements to make our page more dynamic. 
 
 1. What is the DOM?
 1. How do you target the nodes you want to work with?
