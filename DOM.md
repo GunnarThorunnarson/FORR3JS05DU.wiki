@@ -2,6 +2,15 @@
 **DOM** stands for Document Object Model and is a programming interface that allows us to create, change or remove elements from the document. 
 We can also add **events** to these elements to make our page more dynamic.
 
+1. What is the DOM?
+1. How do you target the nodes you want to work with?
+1. How do you create an element in the DOM?
+1. How do you add an element to the DOM?
+1. How do you remove an element from the DOM?
+1. How can you alter an element in the DOM?
+1. When adding text to a DOM element, should you use textContent or innerHTML? Why?
+1. What does a `nodelist` contain?
+
 ---
 
 #### Vefgreinar og myndbönd
