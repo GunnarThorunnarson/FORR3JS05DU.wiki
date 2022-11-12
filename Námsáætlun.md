@@ -6,7 +6,7 @@
 
 | Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur | 
 | --- | --- | --- | --- | --- | 
-| 42 |  frí | frí | [111 æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md) (9%) | 111 æfingar |  
+| 42 |  frí | frí | [Gagnvirkar æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md) (9%) | 111 æfingar |  
 | 43 |  Föll  | Objects | Föll II | [V2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md) (6%) | 
 | 44 |  Prototype og Class [T3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T3.md) (6%) | Canvas og animation T3 | Collision | [V4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V4.md) (9%) | 
 | 45 |  Events [T5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T5.md) (6%) |  Touch Events T5 |  _námsmatsdagur_  |  [V6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V6.md) (9%) | 
