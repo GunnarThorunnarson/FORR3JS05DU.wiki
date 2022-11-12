@@ -29,10 +29,12 @@ We can also add **events** to these elements to make our page more dynamic.
 
 ---
 
-#### DOM tré:  Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties):
-- [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)
-- [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element)
-- [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
-- [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
+#### DOM tré  
+1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
+1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties):
+   - [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)
+   - [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element)
+   - [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
+   - [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
 
 ![DOM Tree](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/DOMTree.png)
