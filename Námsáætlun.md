@@ -1,8 +1,7 @@
 [Námsáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_H22.pdf)
 
 
-### Vikuáætlun 
-(_með fyrirvara_)
+### Vikuáætlun  _með fyrirvara um breytingu_
 
 | Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur | 
 | --- | --- | --- | --- | --- | 
@@ -63,9 +62,9 @@ _T = tímaverkefni_, _V = verkefni_
 
 #### Vika 47 (20.04 - 24.04)
 
-1. SVG
+1. [SVG](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/SVG)
 1. Kvikun
-1. Tímaverkefni 9 og Verkefni 10
+1. Tímaverkefni 9 (9%) og Verkefni 10 (6%)
 
 ---
 
