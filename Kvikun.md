@@ -9,11 +9,9 @@ Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan
 
 Aðferðirnar hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. SMIL var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. CSS animation er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
 
-Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript, en stuðningur er enn ábótavant (drög). 
+Web Animation API (drög) sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript. 
 
-Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. 
-
-Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
+Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
 ---
 
