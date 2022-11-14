@@ -4,12 +4,12 @@ Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan
 
 1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c)  _hætt að nota_
 1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
-1. [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) _innbyggt í vafra, CSS og JavaScript (draft)_
+1. [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) _innbyggt í vafra, CSS og JavaScript (working draft)_
 1. JavaScript söfn: [10 Popular Choices](https://stackdiary.com/javascript-animation-libraries/)
 
 Aðferðirnar hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. SMIL var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. CSS animation er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirkni. 
 
-Web Animation API (drög) byggir á því að nota CSS og JavaScript saman og er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. 
+Web Animation API (working draft) byggir á því að nota CSS og JavaScript saman og er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. 
 Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánar [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
 ---
