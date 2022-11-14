@@ -63,7 +63,7 @@ _T = tímaverkefni_, _V = verkefni_
 #### Vika 47 (20.04 - 24.04)
 
 1. [SVG](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/SVG)
-1. Kvikun
+1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kvikun)
 1. Tímaverkefni 9 (9%) og Verkefni 10 (6%)
 
 ---
