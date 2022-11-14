@@ -2,10 +2,10 @@ Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan
 
 #### Mismunandi leiðir:
 
-1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c), hætt að nota
+1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c)  _hætt að nota_
 1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
-1. [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API), drög
-1. [JavaScript söfn t.d. Anime.js](https://animejs.com/)
+1. [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) CSS og JavaScript saman  _draft_
+1. JavaScript söfn: [10 Popular Choices](https://stackdiary.com/javascript-animation-libraries/)
 
 Aðferðirnar hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. SMIL var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. CSS animation er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
 
@@ -38,12 +38,11 @@ Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Anim
 
 ---
 
+<!--
 ### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
 
-
-<!--
 #### CSS animation: tutorials 
 - [SVG Animations with with Sass and Bourbon (logo)](https://thoughtbot.com/blog/svg-animations)
 
