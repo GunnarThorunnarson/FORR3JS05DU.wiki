@@ -1,6 +1,6 @@
 Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/)
 
-#### Grunnatriði í kvikun
+**Grunnatriði í kvikun**
 - [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
 - [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
 - Motion
@@ -11,7 +11,7 @@ Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan
 
 ---
 
-### Mismunandi útfærsluleiðir
+#### Mismunandi útfærsluleiðir
 
 1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c)  _hætt að nota_
 1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
@@ -26,7 +26,7 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 
 ---
 
-### CSS kvikun
+#### CSS kvikun
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
   - transition (easing), transform (rotate, scale, translate)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
