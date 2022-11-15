@@ -7,8 +7,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - Motion
    1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)
    1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)
-   1. [Choreography](https://material.io/design/motion/choreography.html#sequencing)
-
+   1. [Choreography](https://material.io/design/motion/choreography.html#sequencing) _sequencing_
 
 ---
 
