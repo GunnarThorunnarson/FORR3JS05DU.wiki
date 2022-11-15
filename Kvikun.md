@@ -1,6 +1,17 @@
 Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/)
 
-#### Mismunandi leiðir:
+#### Grunnatriði í kvikun
+- [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
+- [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
+- Motion
+   1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)
+   1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)
+   1. [Choreography](https://material.io/design/motion/choreography.html#sequencing)
+
+
+---
+
+### Mismunandi útfærsluleiðir
 
 1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c)  _hætt að nota_
 1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
@@ -12,15 +23,6 @@ Aðferðirnar hafa sína kosti og galla en það fer eftir viðfangsefni hverju 
 Web Animation API (working draft) byggir á því að nota CSS og JavaScript saman og er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. 
 Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánar [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
----
-
-### Grunnatriði í kvikun
-- [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
-- [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
-- Motion
-   1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)
-   1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)
-   1. [Choreography](https://material.io/design/motion/choreography.html#sequencing)
 
 ---
 
