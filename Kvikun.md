@@ -4,10 +4,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 **Grunnatriði í kvikun**
 - [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
 - [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
-- Motion
-   1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)
-   1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)
-   1. [Choreography](https://material.io/design/motion/choreography.html#sequencing) _sequencing_
+- Motion: [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles), [Speed](https://material.io/design/motion/speed.html#controlling-speed) og [Choreography](https://material.io/design/motion/choreography.html#sequencing) 
 
 ---
 
