@@ -8,7 +8,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 ---
 
-#### Mismunandi útfærsluleiðir
+### Mismunandi útfærsluleiðir
 
 1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c)  _hætt að nota_
 1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
@@ -23,7 +23,7 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 
 ---
 
-#### CSS kvikun
+### CSS kvikun
 
 1. [CSS kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun.html)
 1. [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms) _transition (easing), transform (rotate, scale, translate)_
@@ -34,20 +34,16 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 
 ---
 
-#### Web Animation API (WAAPI)
+### Web Animation API (WAAPI)
 - [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) og [Using the Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API)
 - [An intro to animation with the Web Animations API](https://mainmatter.com/blog/2021/01/29/web-animations-intro/)
 - [Orchestrating Complexity With Web Animations API](https://www.smashingmagazine.com/2021/09/orchestrating-complexity-web-animations-api/)
 
 ---
+
 <!--
 ### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
-
-#### CSS animation: tutorials 
-- [SVG Animations with with Sass and Bourbon (logo)](https://thoughtbot.com/blog/svg-animations)
-
-#### Dæmi um verkefni
 - [Nemendalausnir Haust 2019 með anime.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Synidaemi/Verkefni1Haust2019.md)
 -->
