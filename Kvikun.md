@@ -31,6 +31,7 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 1. [Animate SVG path with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/) og [kóði](https://codesandbox.io/s/logrocket-svg-tutorial-ykbp7?file=/index.html) _notar path-animation.js safn_
 1. [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
 1. [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f) og [kóðadæmi](https://codepen.io/chriscoyier/pen/NRwANp)
+1. [Shape Morphing](https://css-tricks.com/books/greatest-css-tricks/shape-morphing/)
 
 ---
 
