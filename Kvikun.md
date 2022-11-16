@@ -39,6 +39,9 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 - [An intro to animation with the Web Animations API](https://mainmatter.com/blog/2021/01/29/web-animations-intro/)
 - [Orchestrating Complexity With Web Animations API](https://www.smashingmagazine.com/2021/09/orchestrating-complexity-web-animations-api/)
 
+<!-- 
+- [An introduction to the Web Animations API — making a Pie Timer](https://benfrain.com/an-introduction-to-the-web-animations-api-making-a-pie-timer/)
+-->
 
 <!--
 ### Anime.js
