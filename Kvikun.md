@@ -24,7 +24,6 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 ---
 
 #### CSS kvikun
-Í CSS er hægt að gera það með transition og animation eigindunum. 
 
 1. [CSS kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun.html)
 1. [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms) _transition (easing), transform (rotate, scale, translate)_
