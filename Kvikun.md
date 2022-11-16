@@ -35,6 +35,11 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 
 ---
 
+#### Web Animation API
+- [An intro to animation with the Web Animations API](https://mainmatter.com/blog/2021/01/29/web-animations-intro/)
+- [Using the Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API)
+
+---
 <!--
 ### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
