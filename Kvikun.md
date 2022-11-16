@@ -26,13 +26,12 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 #### CSS kvikun
 Í CSS er hægt að gera það með transition og animation eigindunum. 
 
-- [CSS kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun.html)
-- [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
-  - transition (easing), transform (rotate, scale, translate)
-- [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
-- [Animate SVG with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/)
-- [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
-- [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f)
+1. [CSS kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun.html)
+1. [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms) _transition (easing), transform (rotate, scale, translate)_
+1. [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
+1. [Animate SVG with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/) _notar path-animation.js_
+1. [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
+1. [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f)
    - [Kóðasýnidæmi](https://codepen.io/chriscoyier/pen/NRwANp)
 
 ---
