@@ -29,10 +29,12 @@ Web Animation API (working draft) byggir á því að nota CSS og JavaScript sam
 1. [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms) _transition (easing), transform (rotate, scale, translate)_
 1. [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 1. [The Main Difference Between CSS Animations & Transitions](https://blog.hubspot.com/website/css-transition-vs-animation#:~:text=CSS%20transitions%20are%20generally%20best,You%20can%20visualize%20property%20changes.)
-1. [Animate SVG path with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/) og [kóði](https://codesandbox.io/s/logrocket-svg-tutorial-ykbp7?file=/index.html) _notar path-animation.js safn_
-1. [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
-1. [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f) og [kóðadæmi](https://codepen.io/chriscoyier/pen/NRwANp)
-1. [Shape Morphing](https://css-tricks.com/books/greatest-css-tricks/shape-morphing/)
+
+#### Að vinna með path í CSS
+- [Animate SVG path with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/) og [kóði](https://codesandbox.io/s/logrocket-svg-tutorial-ykbp7?file=/index.html) _notar path-animation.js safn_
+- [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
+- [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f) og [kóðadæmi](https://codepen.io/chriscoyier/pen/NRwANp)
+- [Shape Morphing](https://css-tricks.com/books/greatest-css-tricks/shape-morphing/)
 
 ---
 
