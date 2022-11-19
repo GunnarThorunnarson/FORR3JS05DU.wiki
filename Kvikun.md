@@ -1,7 +1,9 @@
 Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum reglum. Með því að nota hreyfingar getum við gert viðmót eðlilegra, vinalegra og skemmtilegra. Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt. 
 [The State of Web Animation](https://www.viget.com/articles/the-state-of-web-animation-part-1/)
 
-**Grunnatriði í kvikun**
+---
+
+### Grunnatriði í kvikun
 - [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
 - Motion: [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles), [Speed](https://material.io/design/motion/speed.html#controlling-speed) og [Choreography](https://material.io/design/motion/choreography.html#sequencing) 
 - [The illusion of life](https://vimeo.com/93206523) _12 grunnreglur hreyfimyndagerðar (myndband)_
