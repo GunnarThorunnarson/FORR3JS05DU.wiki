@@ -42,7 +42,9 @@ Chrome DevTools: [Animations: Inspect and modify CSS animation effects](https://
 ---
 
 ### Web Animation API 
-- [Using the Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API)
+- [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)
+- [Web Animations API Tutorial Part: 1 - 5](https://danielcwilson.com/blog/2015/07/animations-part-1/) 
+- [CSS Animations vs Web Animations API](https://css-tricks.com/css-animations-vs-web-animations-api/)
 - [An intro to animation with the Web Animations API](https://mainmatter.com/blog/2021/01/29/web-animations-intro/)
 - [Orchestrating Complexity With Web Animations API](https://www.smashingmagazine.com/2021/09/orchestrating-complexity-web-animations-api/)
 
