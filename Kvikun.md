@@ -24,7 +24,7 @@ Web Animation API sem er enn í þróun (working draft) byggir á því að nota
 ---
 
 ### CSS kvikun
-Chrome DevTools: [Animations: Inspect and modify CSS animation effects](https://developer.chrome.com/docs/devtools/css/animations/).
+Chrome DevTools: [Animations: Inspect and modify CSS animation effects](https://developer.chrome.com/docs/devtools/css/animations/)
 
 1. [CSS kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun.html)
 1. [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms) _transition (easing), transform (rotate, scale, translate)_
