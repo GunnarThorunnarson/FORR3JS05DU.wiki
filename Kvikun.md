@@ -41,7 +41,7 @@ Chrome DevTools: [Animations: Inspect and modify CSS animation effects](https://
 
 ---
 
-### Web Animation API (WAAPI)
+### Web Animation API 
 - [Using the Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API)
 - [An intro to animation with the Web Animations API](https://mainmatter.com/blog/2021/01/29/web-animations-intro/)
 - [Orchestrating Complexity With Web Animations API](https://www.smashingmagazine.com/2021/09/orchestrating-complexity-web-animations-api/)
