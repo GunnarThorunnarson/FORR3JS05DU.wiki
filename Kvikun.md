@@ -57,5 +57,6 @@ Chrome DevTools: [Animations: Inspect and modify CSS animation effects](https://
 ### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
-- [Nemendalausnir Haust 2019 með anime.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Synidaemi/Verkefni1Haust2019.md)
+- [Anime.js Tutorial - Part 2: SVG Path, Morphing, Line Drawing](https://www.youtube.com/watch?v=mAKYW_1f-dw&ab_channel=RedStapler)
+- Nemendalausnir Haust 2019 með anime.js - Sjá kennarasvæðir
 -->
