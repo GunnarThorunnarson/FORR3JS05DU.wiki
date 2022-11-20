@@ -33,8 +33,8 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
-- [Bezier curve](https://javascript.info/bezier-curve) og [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
+- [Bezier curve](https://javascript.info/bezier-curve) og [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
 
 <!--
 - [Ítarefni (myndbönd): Everything You Need To Know About SVG](https://css-tricks.com/lodge/svg/)
