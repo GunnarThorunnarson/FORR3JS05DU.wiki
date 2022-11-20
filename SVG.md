@@ -14,7 +14,7 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 
 - SVG 1.1 became a W3C Recommendation on 14 January 2003.
 - Two mobile profiles: SVG Tiny (SVGT) and SVG Basic (SVGB).
-- SVG 2.0 Candidate Recommendation stage 2016 (draft 20, 2018).
+- SVG 2.0 Candidate Recommendation 2018.
 
 ---
 
