@@ -39,4 +39,4 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 - [CodePen](https://codepen.io/)
 - [INKSCAPE til að teikna SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape)
    - [Adobe Illustrator til að teikna SVG (kostar)](https://www.adobe.com/products/illustrator.html)
-- Tól til að hreinsa SVG teikningu [svgomg](https://jakearchibald.github.io/svgomg/)
+- [svgomg](https://jakearchibald.github.io/svgomg/) _tól til að hreinsa SVG teikningu_
