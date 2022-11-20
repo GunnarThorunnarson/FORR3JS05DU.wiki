@@ -34,8 +34,8 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 #### Kóðaritlar og tól
 
 - [Visual Studio Code](https://code.visualstudio.com/)  
-   - _náðu í eftirfarandi extensions; SVG, SVG Viewer, SVG Editor_
+   - _extensions; SVG, SVG Viewer, SVG Editor_
    - [Working with SVG in VS Code](https://www.freecodecamp.org/news/things-you-need-to-know-about-working-with-svg-in-vs-code-63be593444dd/)
-- [CodePen](https://codepen.io/)
-- Teikniforrit: [INKSCAPE ](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) og [Adobe Illustrator (kostar)](https://www.adobe.com/products/illustrator.html)
+- [CodePen](https://codepen.io/) _online_
+- Teikniforrit: [INKSCAPE ](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) eða [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) _(kostar)_
 - [svgomg](https://jakearchibald.github.io/svgomg/) _tól til að hreinsa SVG teikningu_
