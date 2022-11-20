@@ -5,6 +5,8 @@
 
 Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit sem styðja SVG-sniðið á borð við Adobe Illustrator og Inkscape [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
 
+ - [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
+ - [The Wonderful World of SVG (myndband)](https://www.youtube.com/watch?v=tsGa-gcckwY)
 
 ---
 
@@ -13,19 +15,6 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 - SVG 1.1 became a W3C Recommendation on 14 January 2003.
 - Two mobile profiles: SVG Tiny (SVGT) and SVG Basic (SVGB).
 - SVG 2.0 Candidate Recommendation stage 2016 (draft 20, 2018).
-
----
-
-#### Dæmi um SVG 
-
- ```HTML
- <svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="5" cy="5" r="4" />
-</svg>
- ```
-
- - [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
- - [The Wonderful World of SVG (myndband)](https://www.youtube.com/watch?v=tsGa-gcckwY)
 
 ---
 
