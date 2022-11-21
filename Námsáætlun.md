@@ -11,8 +11,8 @@
 | 45 |  Events [T5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T5.md) (6%) |  Touch Events T5 |  _námsmatsdagur_  |  [V6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V6.md) (9%) | 
 | 46 |  DOM Select [T7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T7.md) (9%) | DOM create T7 |  T7 | [V8](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V8.md) (6%)| 
 | 47 |  SVG [T9](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T9.md) (9%) | Kvikun T9 | [V10](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V10.md) (6%) | _námsmatsdagur_ | 
-| 48 |  V11: SPA (25%)  | Viðmót | Síun | Template | 
-| 49 |  JSON, Fetch | SPA | SPA | SPA | 
+| 48 | [V11](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V11.md) (25%)  | Viðmót | Síun | Template | 
+| 49 |  SPA | SPA | SPA | SPA | 
 
 _T = tímaverkefni_, _V = verkefni_
 
