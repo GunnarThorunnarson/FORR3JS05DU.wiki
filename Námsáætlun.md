@@ -58,7 +58,7 @@ _T = tímaverkefni_, _V = verkefni_
 
 ---
 
-#### Vika 47 (21.11 - 2711)
+#### Vika 47 (21.11 - 27.11)
 
 1. [SVG](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/SVG)
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kvikun)
@@ -66,16 +66,13 @@ _T = tímaverkefni_, _V = verkefni_
 
 ---
 
-<!--
+#### Vika 48 og 49 (28.11 - 11.12)
 
-#### Vika 48 og 49 (25.04 - 01.05)
-
-1. [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni5.md)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
-1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+1. Verkefni 11 (25%)
 
--->
+<!-- 1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch) -->
 
 
 
