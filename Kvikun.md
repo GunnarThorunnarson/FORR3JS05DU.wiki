@@ -53,10 +53,16 @@ Chrome DevTools: [Animations: Inspect and modify CSS animation effects](https://
 - [An introduction to the Web Animations API — making a Pie Timer](https://benfrain.com/an-introduction-to-the-web-animations-api-making-a-pie-timer/)
 -->
 
-<!--
+---
+
 ### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
-- [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
 - [Anime.js Tutorial - Part 2: SVG Path, Morphing, Line Drawing](https://www.youtube.com/watch?v=mAKYW_1f-dw&ab_channel=RedStapler)
+
+<!--
+- [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
 - Nemendalausnir Haust 2019 með anime.js - Sjá kennarasvæðir
 -->
+
+---
+
