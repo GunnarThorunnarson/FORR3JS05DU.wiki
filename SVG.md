@@ -19,9 +19,8 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 ---
 
 #### SVG Tutorials
-
-- [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
+- [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
 - [Bezier curve](https://javascript.info/bezier-curve) og [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
 
