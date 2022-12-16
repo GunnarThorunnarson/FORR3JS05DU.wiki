@@ -19,6 +19,7 @@ _T = tímaverkefni_, _V = verkefni_
 
 ---
 
+<!--
 
 #### Vika 42 og 43 (17.10 - 30.10)
 
@@ -74,5 +75,5 @@ _T = tímaverkefni_, _V = verkefni_
 
 <!-- 1. [JSON og Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch) -->
 
-
+-->
 
