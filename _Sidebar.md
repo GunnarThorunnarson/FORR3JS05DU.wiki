@@ -2,6 +2,7 @@
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 
 ### Verkefni
+<!--
 
 * [Gagnvikrar æfingar 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md)
@@ -14,6 +15,7 @@
 * [Tímaverkefni 9](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T9.md)
 * [Verkefni 10](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V10.md)
 * [Verkefni 11](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V11.md)
+-->
 
 ### Námsefni
 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
@@ -33,11 +35,10 @@
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kvikun)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
-<!--
 1. [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
--->
+
 
 
 
