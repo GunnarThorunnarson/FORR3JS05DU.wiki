@@ -8,10 +8,10 @@
 | 1 |  frí | frí | Gagnatýpur | Föll |  
 | 2 |  Objects | Föll II | Class | Próf 1 (20%) | 
 | 3 |  Events |  Events  |  Events |  Próf 2 (15%) | 
-| 4 |  Canvas | _námsmatsdagur_ | Collision | Verkefni 1 (25%) | 
+| 4 |  Verkefni 1 (25%), Canvas | _námsmatsdagur_ | Collision | Leikur | 
 | 5 |  Leikur |  Leikur | Leikur | Leikur  | 
 | 6 |  DOM  | DOM  |  DOM | Próf 3 (15%)| 
-| 7 |  Verkefni 2 (25%) | SPA | SPA  | SPA | 
+| 7 |  Verkefni 2 (25%), Viðmót | Síun | Template | SPA | 
 | 8 |  SPA | SPA | SPA | SPA | 
 | 9 |  SPA | frí | _námsmatsdagur_ | _námsmatsdagur_ | 
 
