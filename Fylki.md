@@ -10,7 +10,7 @@ Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp]
 - Manipulate Arrays With pop()
 - Manipulate Arrays With shift()
 - Manipulate Arrays With unshift()
-- Shopping List
+- **Shopping List**
 
 ---
 
