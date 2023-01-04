@@ -1,9 +1,9 @@
 ## Efnisyfirlit
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_Vor23_Sp%C3%B6nn1.pdf)
 * [Gagnvikar æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/aefingar.md)
+* [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 
 ### Námsefni
-1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
