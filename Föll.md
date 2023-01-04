@@ -14,7 +14,7 @@ Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp]
 - Return a Value from a Function with Return
 - Understanding Undefined Value returned from a Function
 - Assignment with a Returned Value
-- Stand in Line
+- **Stand in Line**
 
 ---
 
