@@ -25,6 +25,6 @@ Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp]
 - Replacing If Else Chains with Switch
 - Returning Boolean Values from Functions
 - Return Early Pattern for Functions
-- Counting Cards
+- **Counting Cards**
 
 ---
