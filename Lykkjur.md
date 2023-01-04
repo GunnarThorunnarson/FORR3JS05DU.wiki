@@ -14,9 +14,9 @@ Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp]
 - Iterate Through an Array with a For Loop
 - Nesting For Loops
 - Iterate with JavaScript Do...While Loops
-- _**Sleppa:** Replace Loops using Recursion_
 - **Profile Lookup**
-- _**Sleppa** rest frá og með: Generate Random Fractions with JavaScript_
+- _Sleppa: Replace Loops using Recursion_
+- _Sleppa frá og með: Generate Random Fractions with JavaScript_
  
 ---
 
