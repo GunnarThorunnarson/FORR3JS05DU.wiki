@@ -4,7 +4,7 @@
 ### Verkefni
 
 
-* [Gagnvikrar æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/aefingar.md)
+* [Gagnvikar æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/aefingar.md)
 <!--
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md)
 * [Tímaverkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T3.md)
