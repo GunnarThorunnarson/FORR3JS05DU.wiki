@@ -1,5 +1,5 @@
 ## Efnisyfirlit
-* [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_Vor23_Sp%C3%B6nn1.pdf)
+* [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 * [Gagnvikar æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/aefingar.md)
 * [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 
