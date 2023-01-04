@@ -1,20 +1,19 @@
-[Námsáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_H22.pdf)
+[Námsáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_Vor23_Sp%C3%B6nn1.pdf)
 
 
-### Vikuáætlun  _með fyrirvara um breytingu_
+### Vikuáætlun  _drög_
 
-| Vika | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur | 
+| Vika | Mánudagur | Þriðjudagur | Fimmtudagur | Föstudagur | 
 | --- | --- | --- | --- | --- | 
-| 42 |  frí | frí | [Æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md) (9%) | 111 æfingar |  
-| 43 |  Föll  | Objects | Föll II | [V2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md) (6%) | 
-| 44 |  Prototype og Class [T3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T3.md) (6%) | Canvas og animation T3 | Collision | [V4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V4.md) (9%) | 
-| 45 |  Events [T5](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T5.md) (6%) |  Touch Events T5 |  _námsmatsdagur_  |  [V6](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V6.md) (9%) | 
-| 46 |  DOM Select [T7](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T7.md) (9%) | DOM create T7 |  T7 | [V8](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V8.md) (6%)| 
-| 47 |  SVG [T9](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T9.md) (9%) | Kvikun T9 | [V10](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V10.md) (6%) | _námsmatsdagur_ | 
-| 48 | Viðmót [V11](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V11.md) (25%) | Síun | Template  | SPA | 
-| 49 |  SPA | SPA | SPA | SPA | 
-
-_T = tímaverkefni_, _V = verkefni_
+| 1 |  frí | frí | Gagnatýpur | Föll |  
+| 2 |  Objects | Föll II | Class | Próf 1 (20%) | 
+| 3 |  Events |  Events  |  Events |  Próf 2 (15%) | 
+| 4 |  Canvas | _námsmatsdagur_ | Collision | Verkefni 1 (25%) | 
+| 5 |  Leikur |  Leikur | Leikur | Leikur  | 
+| 6 |  DOM  | DOM  |  DOM | Próf 3 (15%)| 
+| 7 |  Verkefni 2 (25%) | SPA | SPA  | SPA | 
+| 8 |  SPA | SPA | SPA | SPA | 
+| 9 |  SPA | frí | _námsmatsdagur_ | _námsmatsdagur_ | 
 
 
 ---
