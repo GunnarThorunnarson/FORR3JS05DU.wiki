@@ -26,7 +26,7 @@ Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp]
 - Manipulating Complex Objects
 - Accessing Nested Objects
 - Accessing Nested Arrays
-- Record Collection
+- **Record Collection**
 
 ---
 
