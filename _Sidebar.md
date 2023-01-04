@@ -2,9 +2,10 @@
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_Vor23_Sp%C3%B6nn1.pdf)
 
 ### Verkefni
-<!--
 
-* [Gagnvikrar æfingar 1](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V1.md)
+
+* [Gagnvikrar æfingar](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/aefingar.md)
+<!--
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V2.md)
 * [Tímaverkefni 3](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/T3.md)
 * [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/V4.md)
@@ -27,6 +28,7 @@
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
+<!--
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
@@ -38,13 +40,5 @@
 1. [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
-
-
-
-
-
-
-
-
-
+-->
 
