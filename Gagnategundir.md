@@ -1,6 +1,4 @@
-Fylgdu Beau Carnes í [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) gagnvirku myndböndunum (32 mín). <br>
-Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
-
+Stofnaðu reikning (nafn + ártal) og gerðu æfingarnar í [Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) í freeCodeCamp, haltu utan um framvinduna þína. Sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript).
 
 - Comment Your JavaScript Code
 - Declare JavaScript Variables
