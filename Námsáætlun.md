@@ -8,7 +8,7 @@
 | 1 |  frí | frí | Gagnategundir | Föll |  
 | 2 |  Objects | Föll II | Class | Próf 1 (20%) | 
 | 3 |  Events |  Events  |  Events |  Próf 2 (15%) | 
-| 4 |  Verkefni 1 (25%), Canvas | _námsmatsdagur_ | Collision | Leikur | 
+| 4 |  Verkefni 1 (25%) | _námsmatsdagur_ | Leikur | Leikur | 
 | 5 |  Leikur |  Leikur | Leikur | Leikur  | 
 | 6 |  DOM  | DOM  |  DOM | Próf 3 (15%)| 
 | 7 |  Verkefni 2 (25%), Viðmót | Síun | Template | SPA | 
