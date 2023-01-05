@@ -5,7 +5,7 @@
 
 | Vika | Mánudagur | Þriðjudagur | Fimmtudagur | Föstudagur | 
 | --- | --- | --- | --- | --- | 
-| 1 |  frí | frí | Gagnatýpur | Föll |  
+| 1 |  frí | frí | Gagnategundir | Föll |  
 | 2 |  Objects | Föll II | Class | Próf 1 (20%) | 
 | 3 |  Events |  Events  |  Events |  Próf 2 (15%) | 
 | 4 |  Verkefni 1 (25%), Canvas | _námsmatsdagur_ | Collision | Leikur | 
