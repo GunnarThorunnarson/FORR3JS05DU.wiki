@@ -1,5 +1,4 @@
 
-1. [Object methods, "this"](https://javascript.info/object-methods)
 1. [Class basic syntax](https://javascript.info/class)
 1. [Class inheritance](https://javascript.info/class-inheritance)
 
