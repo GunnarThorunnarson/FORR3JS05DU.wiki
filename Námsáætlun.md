@@ -13,7 +13,7 @@
 | 6 |  DOM  | DOM  |  DOM | Próf 3 (15%)| 
 | 7 |  Verkefni 2 (25%), Viðmót | Síun | Template | SPA | 
 | 8 |  SPA | SPA | SPA | SPA | 
-| 9 |  SPA | frí | _námsmatsdagur_ | _námsmatsdagur_ | 
+| 9 |  frí | SPA | _námsmatsdagur_ | _námsmatsdagur_ | 
 
 
 ---
