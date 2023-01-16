@@ -48,3 +48,27 @@ Sjá nánar [Halló heimur með JavaScript í HTML](https://javascript.info/hell
 
 1. [Basic animation](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) _vefgrein (sleppa kóðasýnidæmum)_
 1. [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) _byggt á [Advanced Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations)_
+
+___
+
+
+## Æfingar
+
+#### 1. Canvas elements 
+
+1. Teiknaðu [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) dots.
+1. Teiknaðu Pac-Man Power Pellets.
+
+---
+
+#### 2. Canvas drawings 
+
+1. Teiknaðu [Pac-Man](https://www.youtube.com/watch?v=ysG37V_j1Xs).
+1. Teiknaðu [Ghosts](https://www.youtube.com/watch?v=qP7tcFiKl6w);  Blinky (red), Pinky (pink), Inky (cyan) og Clyde (orange).
+
+---
+  
+#### 3. Canvas animation 
+
+1. Láttu Pac-Man hreyfast á skjáborði
+1. hann á að skoppast frá jaðrinum. 
