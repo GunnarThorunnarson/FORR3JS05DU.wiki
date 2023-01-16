@@ -7,7 +7,7 @@
 | --- | --- | --- | --- | --- | 
 | 1 |  frí | frí | Gagnategundir | Föll |  
 | 2 |  Objects | Föll II og this | Class | Próf 1 (20%) | 
-| 3 |  Events |  Events  |  Events |  Próf 2 (15%) | 
+| 3 |  Canvas |  Events  |  Events |  Próf 2 (15%) | 
 | 4 |  Verkefni 1 (25%) | _námsmatsdagur_ | Leikur | Leikur | 
 | 5 |  Leikur |  Leikur | Leikur | Leikur  | 
 | 6 |  DOM  | DOM  |  DOM | Próf 3 (15%)| 
