@@ -9,8 +9,6 @@
 1. [Using bind()](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e) og [myndband](https://www.youtube.com/watch?v=sxRnmKldiBs)
 1. [Desktop mouse and keyboard controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Desktop_with_mouse_and_keyboard)
 1. [Keyboard Events](https://www.section.io/engineering-education/keyboard-events-in-javascript/) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/keyboard.html)
-1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) _touch, swipe, rotation, pinch and zoom_.
-1. [Touch í 2d leik (myndband)](https://youtu.be/D74Z_0I0CUk?t=286) _touchstart, touchmove, touchend, swipe direction_.
 
 <!--  - [Call Stack & Event Loop](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D) -->
 
@@ -24,13 +22,14 @@
 
 ---
 
-### Touch: Að testa í síma 
-leið 1 er best á meðan unnið er í tölvu og svo leið 2 til að testa í síma.
-
-1. Dev. tól í vafra. [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type), sjá CSS stillingar: [myndband](https://youtu.be/D74Z_0I0CUk?t=286) 
-1. Láta Github hýsa kóðann og nota Git (push/pull), public, pínu slow update   
-1. Live Server extension í VSCode: [How to use VS Code Live Server Local Host on Mobile phone](https://medium.com/@pavankapoor31/how-to-use-vs-code-live-server-local-host-on-mobile-phone-8b38a62117d2), sími og tölva þurfa bæði að vera á sama private network
-1. tengja með usb snúru, ADB Reverse socket  
+### Touch
+1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) _touch, swipe, rotation, pinch and zoom_.
+1. [Touch í 2d leik (myndband)](https://youtu.be/D74Z_0I0CUk?t=286) _touchstart, touchmove, touchend, swipe direction_.
+1. Að testa touch í síma _leið 1 er best á meðan unnið er í tölvu_.
+  1. Dev. tól í vafra. [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type), sjá CSS stillingar: [myndband](https://youtu.be/D74Z_0I0CUk?t=286) 
+  1. Láta Github hýsa kóðann og nota Git (push/pull), public, pínu slow update   
+  1. Live Server extension í VSCode: [How to use VS Code Live Server Local Host on Mobile phone](https://medium.com/@pavankapoor31/how-to-use-vs-code-live-server-local-host-on-mobile-phone-8b38a62117d2), sími og tölva þurfa bæði að vera á sama private network
+  1. tengja með usb snúru, ADB Reverse socket  
 
 <!-- 1. [Touch emulator](http://hammerjs.github.io/touch-emulator/) _multitouch events (td. pinch)._ -->
 
