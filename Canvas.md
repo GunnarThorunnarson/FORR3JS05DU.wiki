@@ -52,7 +52,7 @@ Sjá nánar [Halló heimur með JavaScript í HTML](https://javascript.info/hell
 ___
 
 
-## Æfingar
+### Æfingar
 
 #### 1. Canvas elements 
 
