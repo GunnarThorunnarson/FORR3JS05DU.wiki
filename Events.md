@@ -1,5 +1,5 @@
 
-#### Vefgreinar og myndbönd
+### Vefgreinar og myndbönd
 1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 1. [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
@@ -15,7 +15,7 @@
 
 ---
 
-#### Kóðasýnidæmi
+### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/anon/pen/BWLwbN)
 1. [Event Listener (nánari útfærslur)](http://codepen.io/gunnith/pen/EKgoZy?editors=1010)
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
@@ -23,7 +23,7 @@
 
 ---
 
-#### Touch: Að testa leik í síma 
+#### Touch: Að testa í síma 
 leið 1 er best á meðan unnið er í tölvu og svo leið 2 til að testa í síma.
 
 1. Dev. tól í vafra. [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type), sjá CSS stillingar: [myndband](https://youtu.be/D74Z_0I0CUk?t=286) 
@@ -32,5 +32,34 @@ leið 1 er best á meðan unnið er í tölvu og svo leið 2 til að testa í s�
 1. tengja með usb snúru, ADB Reverse socket  
 1. [Touch emulator](http://hammerjs.github.io/touch-emulator/) _multitouch events (td. pinch)._
 
+---
 
+### Æfingar
+
+#### 1. Lyklaborð
+
+Stýrðu Pacman object með lyklaborði í Canvas í:
+
+1. 4 áttir (norður, suður, vestur, austur) 
+1. og á ská (NV, NA, SV ,SA) 
+
+---
+
+#### 2. Mús
+
+1. Láttu Ghost objects birtast random á skjá. 
+1. Ghosts hverfa af skjá með að smella á þá. 
+
+---
+
+#### 3. Touch 
+
+Stýrðu Pacman object með touch í Canvas.
+
+1. Notaðu touch til að ákveða í hvaða átt Pacman á að fara. (x og y hnit.)
+1. Notaðu swipe til að stýra í hvaða átt Pacman á að fara, lengra swipe skilar meiri hraða. 
+
+<!-- [Að reikna fjarlægð á milli tveggja punkta](https://github.com/GunnarThorunnarson/Kennari-FORR3JS05DU/tree/master/Canvas#a%C3%B0-reikna-fjarl%C3%A6g%C3%B0-%C3%A1-milli-hnita-%C3%AD-canvas) -->
+
+---
 
