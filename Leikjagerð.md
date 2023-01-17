@@ -16,19 +16,6 @@
 
 ---
 
-<!--
-#### Leikjastjórnun
-- [touch](https://youtu.be/D74Z_0I0CUk?t=286) _touchstart, touchmove, touchend, swipe direction_
-- [Sjá nánar main.js kóða](https://github.com/chriscourses/HTML5-Canvas-and-JavaScript-Games-for-Beginners)
-
--->
-
-<!--
-- [Interacting with The Canvas](https://youtu.be/vxljFhP2krI?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&t=1) _mús_
--->
-
----
-
 #### Leikir (tutorials)
 - [Make a Mobile Game with JavaScript](https://youtu.be/D74Z_0I0CUk) 
    - _simulate device með dev tool, restart, touch events, lengd og átt á swipe, Fullscreen API_
