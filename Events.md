@@ -10,7 +10,7 @@
 1. [Desktop mouse and keyboard controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Desktop_with_mouse_and_keyboard)
 1. [Keyboard Events](https://www.section.io/engineering-education/keyboard-events-in-javascript/) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/keyboard.html)
 1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) _touch, swipe, rotation, pinch and zoom_.
-1. [Touch í 2d leik](https://youtu.be/D74Z_0I0CUk?t=286) (myndband) _touchstart, touchmove, touchend, swipe direction_.
+1. [Touch í 2d leik (myndband)](https://youtu.be/D74Z_0I0CUk?t=286) _touchstart, touchmove, touchend, swipe direction_.
 
 <!--  - [Call Stack & Event Loop](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D) -->
 
