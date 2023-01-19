@@ -1,7 +1,6 @@
 
 1. [Intro to events](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events) og [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
-1. [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
 1. [JavaScript Visualized: Event Loop](https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif)
@@ -10,7 +9,7 @@
 
 
 <!--  
-
+1. [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 - [Desktop mouse and keyboard controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Desktop_with_mouse_and_keyboard)
 - [Call Stack & Event Loop](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24oKSB7CiAgICAgICBjb25zb2xlLmxvZygnWW91IGNsaWNrZWQgdGhlIGJ1dHRvbiEnKTsgICAgCn0pOwoK!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D) 
 
