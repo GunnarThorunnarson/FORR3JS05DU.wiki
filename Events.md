@@ -1,5 +1,5 @@
 
-1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
+1. [Intro to events](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events) og [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 1. [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
 1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
