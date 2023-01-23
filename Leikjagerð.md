@@ -20,7 +20,7 @@
 - [Make a Mobile Game with JavaScript](https://youtu.be/D74Z_0I0CUk) 
    - _simulate device með dev tool, restart, touch events, lengd og átt á swipe, Fullscreen API_
 - [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
-- _Ítarefni [Pacman Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)_
+- [Pacman Tutorial](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses)
 
 ---
 
@@ -30,6 +30,7 @@
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
 - [Screen Orientation API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Orientation_API)
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
+- [DeviceMotion](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html)
 
 <!-- 
 - [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features) 
@@ -37,7 +38,6 @@
 - [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection) _útskýring_
 - Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
-- [DeviceMotion](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html)
 - [Interacting with the Canvas](https://www.youtube.com/watch?v=vxljFhP2krI&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=4) _mús og function smið framhald af Animation Elements_ 
 - [Asteroids (1979 Atari)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
 - [Javascript Side Scroller Game Tutorial](https://www.youtube.com/watch?v=7JtLHJbm0kA&t=0s)
