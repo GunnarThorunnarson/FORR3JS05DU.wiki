@@ -8,12 +8,12 @@
 | 1 |  frí | frí | Gagnategundir | Föll |  
 | 2 |  Objects | Föll II og this | Class | Próf 1 (20%) | 
 | 3 |  Canvas |  Events  |  Events |  Próf 2 (15%) | 
-| 4 |  Verkefni 1 (25%) | _námsmatsdagur_ | Leikur | Leikur | 
+| 4 |  Leikur (25%) | _námsmatsdagur_ | Leikur | Leikur | 
 | 5 |  Leikur |  Leikur | Leikur | Leikur  | 
 | 6 |  DOM  | DOM  |  DOM | Próf 3 (15%)| 
-| 7 |  Verkefni 2 (25%), Viðmót | Síun | Template | SPA | 
-| 8 |  SPA | SPA | SPA | SPA | 
-| 9 |  frí | SPA | _námsmatsdagur_ | _námsmatsdagur_ | 
+| 7 |  Vefapp (25%), Viðmót | Síun | Template | Vefapp | 
+| 8 |  Vefapp | Vefapp | Vefapp | Vefapp | 
+| 9 |  frí | Vefapp | _námsmatsdagur_ | _námsmatsdagur_ | 
 
 
 ---
