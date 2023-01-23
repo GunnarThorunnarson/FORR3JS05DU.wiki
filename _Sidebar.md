@@ -17,6 +17,7 @@
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
 ### Leikur 
+1. [Verkefni 1 (25%)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni1.md)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 
