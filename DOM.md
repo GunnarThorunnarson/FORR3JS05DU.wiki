@@ -3,11 +3,7 @@
 
 1. What is the DOM?
 1. How do you target the nodes you want to work with?
-1. How do you create an element in the DOM?
-1. How do you add an element to the DOM?
-1. How do you remove an element from the DOM?
-1. How can you alter an element in the DOM?
-1. When adding text to a DOM element, should you use textContent or innerHTML? Why?
+1. How do you create, add, remove and altern an element in the DOM?
 1. What does a `nodelist` contain?
 
 ---
@@ -36,3 +32,82 @@
 1. [7 Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
 1. [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
 1. [DOM](https://javascript.info/document)
+
+---
+
+## DOM æfingar
+
+#### 1. Að velja eitt element 
+_getElementById() og querySelector()_
+
+Notaðu querySelector() til að velja málsgrein og birtu "Gleðileg Jól!" með `textContent` í console.
+
+```HTML <p>Gleðileg Jól!</p>```
+
+---
+
+#### 2. Að velja mörg element og DOM aðgerðir
+_querySelectorAll(), NodeList (live/static) og HTMLCollection (live)_
+_style, setAttribute (hasAttribute, deleteAttribute), classList.add_
+
+```HTML
+      <ul>
+        <li class="hot">figs</li>
+        <li>pine nuts</li>
+        <li class="hot">honey</li>
+        <li>balsamic vinegar</li>
+      </ul>
+```
+1. Notaðu QuerySelectorAll() til að velja öll item sem innihalda class="hot" og birtu textann með `textContent` í console.
+1. Litaðu texta í li items sem innihalda class rauðan með style eða setAttribute í JavaScript.
+
+
+---
+
+
+#### 3. DOM Manipulation
+
+_createElement, createTextNode, textContent()_ <br>
+_append(), prepend(), appendChild(), after(), before(), insertAfter(), insertBefore()_
+
+1. Notaður document.createElement() til að búa til raðaðan lista `<ol>` með þrjú `<li>` items ásamt einhverjum texta. 
+1. `<li>` á að vera með rómverskum tölum.
+1. Settu þetta yfir í html með innerHTML.
+
+Pæling: Hvað gerir OuterHTML?
+
+---
+
+#### 4. Búðarlisti 
+
+Þú ert með eftirfarandi html (form og listi): 
+
+```html
+<style> .red { color: black; } </style>
+<h1>Matarkarfan</h1>
+<form>
+  <label for="vara">bættu við vöru</label><br>
+  <input type="text" id="vara" name="vara" value=""><br>
+</form>
+<ul id="vorur">
+  <li class="red"><a href="/item">kjúklingur</a></li> 
+  <li><a href="/item">ostur</a></li>
+  <li><a href="/item">jalapeno</a></li>
+  <li><a href="/item">salsa sósa</a></li>
+</ul>
+```
+
+Notaðu JavaScript til að gera eftirfarandi í html skrá:
+
+1. breyttu jalapeno í paprika. Notaðu _querySelector_ fyrir selector 
+1. eyddu völdum hlut sem þú smellir á með músinni sem er í listanum. 
+1. bættu við vöru frá inntaki úr formi neðst í listann. Notaðu `blur` event  og `.value` aðferð. 
+1. Notaðu focus event til að breyta bakgrunnslit í input reit sjá t.d [focus event](https://developer.mozilla.org/en-US/docs/Web/API/Element/focus_event)
+
+---
+
+#### 5. 30 Day Vanilla JS Coding Challange
+
+Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér einn dag  og breyttu einhverju með DOM aðgerðum.
+
+
