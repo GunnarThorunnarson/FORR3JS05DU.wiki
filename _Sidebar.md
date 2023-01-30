@@ -21,11 +21,12 @@
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 
-<!--
+
 ### Dom (Próf 3)
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
 
+<!--
 ### Vefapp
 1. UI
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
