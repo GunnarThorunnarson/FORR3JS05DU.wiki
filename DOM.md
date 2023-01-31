@@ -108,6 +108,6 @@ Notaðu JavaScript til að gera eftirfarandi í html skrá:
 
 #### 5. 30 Day Vanilla JS Coding Challange
 
-Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér einn dag  og breyttu einhverju með DOM aðgerðum.
+Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér einn dag og breyttu einhverri hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 
 
