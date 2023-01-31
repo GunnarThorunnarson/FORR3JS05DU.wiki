@@ -71,7 +71,7 @@ _append(), prepend(), appendChild(), after(), before(), insertAfter(), insertBef
 
 1. Notaður document.createElement() til að búa til raðaðan lista `<ol>` með þrjú `<li>` items ásamt einhverjum texta. 
 1. `<li>` á að vera með rómverskum tölum.
-1. Settu þetta yfir í html með innerHTML.
+1. Settu þetta yfir í html (ekki nota innerHTML).
 
 Pæling: Hvað gerir OuterHTML?
 
