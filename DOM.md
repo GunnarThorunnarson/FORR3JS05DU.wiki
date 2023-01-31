@@ -40,9 +40,8 @@
 #### 1. Að velja eitt element 
 _getElementById() og querySelector()_
 
-Notaðu querySelector() til að velja málsgrein og birtu "Gleðileg Jól!" með `textContent` í console.
+Notaðu querySelector() til að velja málsgrein ```HTML <p>Gleðileg Jól!</p> ``` í html og birtu "Gleðileg Jól!" með `textContent` í console.
 
-```HTML <p>Gleðileg Jól!</p>```
 
 ---
 
