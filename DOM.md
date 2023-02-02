@@ -103,10 +103,13 @@ Notaðu JavaScript til að gera eftirfarandi í html skrá:
 1. bættu við vöru frá inntaki úr formi neðst í listann. Notaðu `blur` event  og `.value` aðferð. 
 1. Notaðu focus event til að breyta bakgrunnslit í input reit sjá t.d [focus event](https://developer.mozilla.org/en-US/docs/Web/API/Element/focus_event)
 
+
 ---
 
-#### 5. 30 Day Vanilla JS Coding Challange
+#### 5. 30 Day Vanilla JS Coding Challange 
 
-Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér einn dag og breyttu einhverri hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
+Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 
-
+<!--
+Skilaðu html með CSS og JavaScript ásamt skýringu á virkni í Innu.
+-->
