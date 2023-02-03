@@ -1,4 +1,11 @@
 
+## Verkefni
+- Veldu þér einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
+- **Skilaðu á Innu undir Próf 3** html með CSS og JavaScript ásamt skýringum á virkni (efst í comments). 
+- Verkefnið gildir 30% af Prófi 3.
+
+---
+
 ### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
 - Day  1: Drum kit  (keyCode, data attribute) 
@@ -32,10 +39,5 @@
 - Day 29: Countdown Clock (setInterval, Date, submit)
 - Day 30: Whack a mole game (textContent, setTimeout, click)
 
----
 
-### Verkefni:
-- Veldu þér einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
-- **Skilaðu á Innu undir Próf 3** html með CSS og JavaScript ásamt skýringum á virkni (efst í comments). 
-- Verkefnið gildir 30% af Prófi 3.
  
