@@ -4,7 +4,6 @@
 - **Skilaðu á Innu undir Próf 3** html með CSS og JavaScript ásamt skýringum á virkni (efst í comments). 
 - Verkefnið gildir 30% af Prófi 3.
 
----
 
 ### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
