@@ -83,4 +83,4 @@ Pæling: Hvað gerir OuterHTML?
 Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér svo einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 
 
-**Skilaðu** html með CSS og JavaScript ásamt skýringu á virkni (efst í comments) í Innu.
+**Skilaðu í Innu** html með CSS og JavaScript ásamt skýringu á virkni (efst í comments).
