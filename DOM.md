@@ -35,7 +35,7 @@
 
 ---
 
-## DOM verkefni
+## DOM æfingar
 
 #### 1. Að velja eitt element 
 _getElementById() og querySelector()_
