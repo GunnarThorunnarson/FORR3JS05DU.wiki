@@ -35,7 +35,7 @@
 
 ---
 
-## DOM æfingar
+## DOM verkefni
 
 #### 1. Að velja eitt element 
 _getElementById() og querySelector()_
@@ -50,16 +50,17 @@ _querySelectorAll(), NodeList (live/static) og HTMLCollection (live)_
 _style, setAttribute (hasAttribute, deleteAttribute), classList.add_
 
 ```HTML
-      <ul>
+    <ul>
         <li class="hot">figs</li>
-        <li>pine nuts</li>
+        <li>nuts</li>
         <li class="hot">honey</li>
         <li>balsamic vinegar</li>
-      </ul>
+   </ul>
 ```
-1. Notaðu QuerySelectorAll() til að velja öll item sem innihalda class="hot" og birtu textann með `textContent` í console.
-1. Litaðu texta í li items sem innihalda class rauðan með style eða setAttribute í JavaScript.
 
+1. Notaðu QuerySelectorAll() til að velja öll item sem innihalda class="hot" og birtu textann með textContent í console.
+1. Litaðu texta í `li` items sem innihalda class rauðan með _style_ eða _setAttribute_ aðferð í JavaScript (ekki CSS).
+1. Breyttu honey í sugar.
 
 ---
 
@@ -77,39 +78,9 @@ Pæling: Hvað gerir OuterHTML?
 
 ---
 
-#### 4. Búðarlisti 
+#### 4. 30 Day Vanilla JS Coding Challange (4.5% af heildareinkunn)
 
-Þú ert með eftirfarandi html (form og listi): 
-
-```html
-<style> .red { color: black; } </style>
-<h1>Matarkarfan</h1>
-<form>
-  <label for="vara">bættu við vöru</label><br>
-  <input type="text" id="vara" name="vara" value=""><br>
-</form>
-<ul id="vorur">
-  <li class="red"><a href="/item">kjúklingur</a></li> 
-  <li><a href="/item">ostur</a></li>
-  <li><a href="/item">jalapeno</a></li>
-  <li><a href="/item">salsa sósa</a></li>
-</ul>
-```
-
-Notaðu JavaScript til að gera eftirfarandi í html skrá:
-
-1. breyttu jalapeno í paprika. Notaðu _querySelector_ fyrir selector 
-1. eyddu völdum hlut sem þú smellir á með músinni sem er í listanum. 
-1. bættu við vöru frá inntaki úr formi neðst í listann. Notaðu `blur` event  og `.value` aðferð. 
-1. Notaðu focus event til að breyta bakgrunnslit í input reit sjá t.d [focus event](https://developer.mozilla.org/en-US/docs/Web/API/Element/focus_event)
+Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér svo einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 
 
----
-
-#### 5. 30 Day Vanilla JS Coding Challange 
-
-Skoðaðu vel [30 Day Vanilla JS Coding Challenges](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30). Veldu þér einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
-
-<!--
-Skilaðu html með CSS og JavaScript ásamt skýringu á virkni í Innu.
--->
+**Skilaðu** html með CSS og JavaScript ásamt skýringu á virkni (efst í comments) í Innu.
