@@ -34,6 +34,7 @@ Skoðaðu vel eftirfarandi:
 - Day 29: Countdown Clock (setInterval, Date, submit)
 - Day 30: Whack a mole game (textContent, setTimeout, click)
 
+---
 
 ### Verkefni:
 - Veldu þér einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
