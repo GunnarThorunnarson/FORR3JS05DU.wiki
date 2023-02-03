@@ -1,8 +1,6 @@
 
 ### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
-Skoðaðu vel eftirfarandi: 
-
 - Day  1: Drum kit  (keyCode, data attribute) 
 - Day  2: CSS + JS Clock (setInterval, CSS style)
 - Day  3: Playing with CSS variables and JS (CSS breytur)
