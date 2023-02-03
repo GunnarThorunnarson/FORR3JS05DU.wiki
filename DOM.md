@@ -8,7 +8,7 @@
 
 ---
 
-#### DOM tré  
+### DOM tré  
 
 1. [BOM](https://javascript.info/browser-environment)
 1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
@@ -22,7 +22,7 @@
 
 ---
 
-#### Vefgreinar og myndbönd
+### DOM vefgreinar og myndbönd
 
 1. Myndbönd
    1. [Selecting & Changing Website Elements (DOM manipulation)](https://www.youtube.com/watch?v=eaLKqoB9Fu0&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=1)
@@ -37,13 +37,12 @@
 
 ---
 
-## DOM æfingar
+### DOM æfingar
 
 #### 1. Að velja eitt element 
 _getElementById() og querySelector()_
 
 Notaðu querySelector() til að velja málsgrein ```HTML <p>Gleðileg Jól!</p> ``` í html og birtu "Gleðileg Jól!" með `textContent` í console.
-
 
 ---
 
@@ -65,7 +64,6 @@ _style, setAttribute (hasAttribute, deleteAttribute), classList.add_
 1. Breyttu honey í sugar.
 
 ---
-
 
 #### 3. DOM Manipulation
 
