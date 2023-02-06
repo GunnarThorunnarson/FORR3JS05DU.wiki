@@ -32,7 +32,7 @@
    1. [DOM](https://javascript.info/document)
    1. [Intro to DOM](https://www.freecodecamp.org/news/what-is-the-dom-document-object-model-meaning-in-javascript/)
    1. [7 Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
-   1. [Samanburður](https://dev.to/wlytle/performance-tradeoffs-of-queryselector-and-queryselectorall-1074)
+   1. [Samanburður á DOM Selectors](https://dev.to/wlytle/performance-tradeoffs-of-queryselector-and-queryselectorall-1074)
    1. [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
    
 
