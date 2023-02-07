@@ -10,7 +10,7 @@
 | 3 |  Canvas |  Events  |  Events |  Próf 2 (15%) | 
 | 4 |  Leikur (25%) | _námsmatsdagur_ | Leikur | Leikur | 
 | 5 |  Leikur |  Leikur | Leikur | Leikur  | 
-| 6 |  DOM  | DOM  |  DOM | Próf 3 (15%)| 
+| 6 |  DOM  | DOM  |  DOM/JS30 | Próf 3 (15%)| 
 | 7 |  Vefapp (25%), Viðmót | Síun | Template | Vefapp | 
 | 8 |  Vefapp | Vefapp | Vefapp | Vefapp | 
 | 9 |  frí | Vefapp | _námsmatsdagur_ | _námsmatsdagur_ | 
