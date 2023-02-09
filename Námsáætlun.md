@@ -12,7 +12,7 @@
 | 5 |  Leikur |  Leikur | Leikur | Leikur  | 
 | 6 |  DOM  | DOM  |  DOM/JS30 | Próf 3 (15%)| 
 | 7 |  Vefapp (25%), Viðmót | Síun | Template | Vefapp | 
-| 8 |  Vefapp | Vefapp | Vefapp | Vefapp | 
+| 8 |  JSON/Fetch | Vefapp | Vefapp | Vefapp | 
 | 9 |  frí | Vefapp | _námsmatsdagur_ | _námsmatsdagur_ | 
 
 
