@@ -21,7 +21,7 @@
 - [Make a Mobile Game with JavaScript](https://youtu.be/D74Z_0I0CUk) 
    - _simulate device með dev tool, restart, touch events, lengd og átt á swipe, Fullscreen API_
 - [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
-- [Pacman Tutorial (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman)
+- [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman)
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman)
 
 ---
