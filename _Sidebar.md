@@ -28,7 +28,7 @@
 
 
 ### Vefapp
-1. [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md)
+1. [Verkefni 2 (25%)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Verkefni/Verkefni2.md)
 1. [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Síun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
