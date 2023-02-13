@@ -7,14 +7,12 @@
 #### Uppbygging
 * key/value parasamband
 * key verður að vera með tvöföldum gæsalöppum og vera strengur
-* value geta verið; String,numbers (Double, Float), Boolean (true/false), Array, object, null
+* value geta verið; string, numbers, boolean (true/false), array, object, null
 * JSON strengir verða að vera með tvöföldum gæsalöppum
 * {}, Slaufusvigi eru utan um JSON object og innri objecta 
-* [], hornklofi er utan um fylki
 * JSON hefur ekki föll
 * JSON skráarsnið er með .json endingu, MIME type fyrir JSON text er "application/json"
-* Ekki hægt að commenta í JSON skrá
-* JSON í JS skrá er í formi strengs.
+* Ekki er hægt að commenta í JSON skrá
 
 
 #### Kóðasýnidæmi
