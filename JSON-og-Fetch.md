@@ -56,7 +56,7 @@
 
 ## Fetch API
 
-Fetch er notað til að sækja JSON skrá (local og yfir netið). Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server eins og [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (extension í VSCode) eða [NodeJS](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server).<br>
+Fetch er notað til að sækja gögn t.d. JSON skrá (local og yfir netið) án þess að endurhlaða (reloade) vefsíðunni. Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server eins og [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (extension í VSCode) eða [NodeJS](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server).<br>
 
 - [Fetching data from the server (vefgrein)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data).
 - [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)
