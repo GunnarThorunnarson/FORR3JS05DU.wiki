@@ -2,7 +2,7 @@
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 * [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode)
 
-### Málskipan (Próf 1)
+### Málskipan 
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fylki)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
@@ -10,9 +10,10 @@
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
-1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 
-### Events & Canvas (Próf 2)
+
+### Events & Canvas 
+1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
@@ -22,7 +23,7 @@
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 
 
-### Dom (Próf 3)
+### Dom 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
 
