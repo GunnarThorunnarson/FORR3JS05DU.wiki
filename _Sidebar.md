@@ -12,7 +12,7 @@
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
 
 
-### Events & Canvas 
+### Canvas & Events 
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
