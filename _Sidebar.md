@@ -12,23 +12,23 @@
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
 
 
-### Vika 3
+#### Vika 3
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 
-### Vika 4
+#### Vika 4
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
-### Vika 5
+#### Vika 5
 1. Símaskynjarar (væntanlegt)
 
-### Vika 6 
+#### Vika 6 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 <!--
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
 -->
 
-### Vika 7 & 8
+#### Vika 7 & 8
 1. [JSON & Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Síun & array aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
