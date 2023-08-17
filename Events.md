@@ -45,6 +45,8 @@ Notaðu Dev. tól í vafra. [Simulate mobile devices with Device Mode](https://d
 
 ---
 
+<!--
+
 ### Æfingar
 
 #### 1. Lyklaborð
@@ -66,3 +68,4 @@ Stýrðu Pacman object með touch í Canvas.
 
 ---
 
+-->
