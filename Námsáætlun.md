@@ -11,8 +11,8 @@
 | 4 |  Events | Events | Verkefni 3 (15%) | 
 | 5 |  Símaskynjarar | Tækniskóladagur | Verkefni 4 (10%) | 
 | 6 |  DOM  | DOM  |  Verkefni 5 (15%) | 
-| 7 |  Vefapp (30%)  <br> JSON/Fetch | Template | Síun | 
-| 8 |  Vefapp  | Vefapp | Vefapp | 
+| 7 |  JSON/Fetch | Template | Síun | 
+| 8 |  Vefapp  | Vefapp | Vefapp (30%) | 
 
 ---
 
