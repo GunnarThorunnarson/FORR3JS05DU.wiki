@@ -54,21 +54,11 @@ ___
 
 ### Æfingar
 
-#### 1. Canvas elements 
-
-1. Teiknaðu [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) dots.
-1. Teiknaðu Pac-Man Power Pellets.
-
----
-
-#### 2. Canvas drawings 
-
+1. Teiknaðu [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) Power Pellets.
 1. Teiknaðu [Pac-Man](https://www.youtube.com/watch?v=ysG37V_j1Xs).
-1. Teiknaðu einn [Ghosts](https://www.youtube.com/watch?v=qP7tcFiKl6w);  Blinky (red), Pinky (pink), Inky (cyan) eða Clyde (orange).
-
----
-  
-#### 3. Canvas animation 
-
 1. Láttu Pac-Man hreyfast á skjáborði
 1. hann á að skoppast frá jaðrinum. 
+
+<!-- 
+1. Teiknaðu einn [Ghosts](https://www.youtube.com/watch?v=qP7tcFiKl6w);  Blinky (red), Pinky (pink), Inky (cyan) eða Clyde (orange).
+-->
