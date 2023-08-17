@@ -7,7 +7,8 @@
 -->
 
 ---
-
+<!--
+nota pacman.
 ### Æfingar
 
 1. Búðu til klasa (class) User sem hefur nafn og netfang. Klasinn á að hafa get og set aðferð fyrir nafn.
@@ -17,6 +18,7 @@
    1. Rabbit á að erfa Animal. Rabbit á einnig að kunna að `hoppa`. Búðu til eigindi með tölugildið 0 og `jump` aðferð sem hækkar tölugildið um `3`.
 
 ---
+-->
 
 ### Ítarefni
 
