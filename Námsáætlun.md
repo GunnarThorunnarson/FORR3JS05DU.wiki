@@ -14,7 +14,7 @@
 | 7 |  JSON/Fetch | Template | Síun | 
 | 8 |  Vefapp  | Vefapp | Verkefni 6 (30%) | 
 
----
+
 
 <!--
 
