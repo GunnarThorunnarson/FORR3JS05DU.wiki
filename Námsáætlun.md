@@ -1,4 +1,4 @@
-[Námsáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_Vor23_Sp%C3%B6nn1.pdf)
+[Námsáætlun (pdf)]()
 
 
 ### Vikuáætlun  _drög_
