@@ -12,7 +12,7 @@
 | 5 |  Símaskynjarar | Tækniskóladagur | Verkefni 4 (10%) | 
 | 6 |  DOM  | DOM  |  Verkefni 5 (15%) | 
 | 7 |  JSON/Fetch | Template | Síun | 
-| 8 |  Vefapp  | Vefapp | Vefapp (30%) | 
+| 8 |  Vefapp  | Vefapp | Verkefni 6 (30%) | 
 
 ---
 
