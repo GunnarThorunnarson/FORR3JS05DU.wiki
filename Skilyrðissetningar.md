@@ -1,4 +1,3 @@
-Fylgdu Beau Carnes í [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) gagnvirku myndböndunum (35 mín). <br>
 Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
 
 - Understanding Boolean Values
