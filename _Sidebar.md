@@ -14,8 +14,8 @@
 
 
 #### Vika 3
-1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
+1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 
 #### Vika 4
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
