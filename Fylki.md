@@ -1,5 +1,4 @@
-Gerðu eftirfarandi æfingar í [Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) í freeCodeCamp. Sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript)
-<br>
+Gerðu eftirfarandi æfingar í [Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) í freeCodeCamp:
 
 
 - Store Multiple Values in one Variable using JavaScript Arrays
