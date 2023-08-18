@@ -1,5 +1,4 @@
-Fylgdu Beau Carnes í [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) gagnvirku myndböndunum (10 mín). <br>
-Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
+Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/), sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript):
 
 - Store Multiple Values in one Variable using JavaScript Arrays
 - Nest one Array within Another Array
