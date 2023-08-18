@@ -7,7 +7,7 @@
 | --- | --- | --- | --- |
 | 1 |  Kynning | Gagnategundir | Föll |  
 | 2 |  Objects | Föll II og this | Verkefni 1 (20%) | 
-| 3 |  Class |  Canvas  |  Verkefni 2 (10%) |  
+| 3 |  Canvas |  Class  |  Verkefni 2 (10%) |  
 | 4 |  Events | Events | Verkefni 3 (15%) | 
 | 5 |  Símaskynjarar | Tækniskóladagur | Verkefni 4 (10%) | 
 | 6 |  DOM  | DOM  |  Verkefni 5 (15%) | 
