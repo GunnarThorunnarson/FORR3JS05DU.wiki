@@ -1,3 +1,5 @@
+Skoðaðu eftifarandi:
+
 * [JavaScript Fundamentals: Object](https://javascript.info/object)
 * [Object references and copying](https://javascript.info/object-copy)
 * [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
@@ -10,7 +12,6 @@
 
 ---
 
-Fylgdu Beau Carnes í [Scrimba: Learn basic JavaScript](https://scrimba.com/course/gbasicjavascript) gagnvirku myndböndunum (14 mín). <br>
 Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
 
 
