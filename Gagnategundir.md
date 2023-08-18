@@ -1,4 +1,4 @@
-Stofnaðu reikning (nafn + ártal) og gerðu eftirfarandi æfingar í [Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) í freeCodeCamp, haltu utan um framvinduna þína. Sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript).
+Gerðu eftirfarandi æfingar í [Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) í freeCodeCamp. Sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript).
 
 - Comment Your JavaScript Code
 - Declare JavaScript Variables
