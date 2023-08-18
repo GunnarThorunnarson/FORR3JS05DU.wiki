@@ -1,3 +1,4 @@
+Lestu eftifarandi:
 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 1. [Function Expressions](https://javascript.info/function-expressions)
