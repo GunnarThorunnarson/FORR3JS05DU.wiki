@@ -54,7 +54,6 @@ ___
 
 ### Æfingar
 
-1. Teiknaðu [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) Power Pellets.
 1. Teiknaðu [Pac-Man](https://www.youtube.com/watch?v=ysG37V_j1Xs).
 1. Láttu Pac-Man hreyfast á skjáborði
 1. Láttu Pac-Man skoppast frá jaðrinum. 
