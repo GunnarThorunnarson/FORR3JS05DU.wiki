@@ -1,4 +1,6 @@
-Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/), sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript):
+Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/): <br>
+_sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript)_
+
 
 - Store Multiple Values in one Variable using JavaScript Arrays
 - Nest one Array within Another Array
