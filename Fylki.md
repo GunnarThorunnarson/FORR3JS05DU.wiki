@@ -1,5 +1,4 @@
 Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/): <br>
-_sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript)_
 
 
 - Store Multiple Values in one Variable using JavaScript Arrays
@@ -12,6 +11,8 @@ _sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/co
 - Manipulate Arrays With shift()
 - Manipulate Arrays With unshift()
 - **Shopping List**
+
+_sjá einnig meðfylgjandi [gagnvirk skýringarmyndbönd](https://scrimba.com/course/gbasicjavascript)_
 
 ---
 
