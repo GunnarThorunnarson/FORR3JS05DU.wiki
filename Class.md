@@ -10,11 +10,11 @@
 
 ### Æfingar
 
-1. Búðu til klasa (class) fyrir Pac-Man 
+1. Búðu til klasa (class) fyrir Pac-Man í Canvas umhverfi.
    - Pac-Man er með hrinlaga form, lit, auga og munn. Pac-Man er með 3 líf. 
-   - Láttu Pac-Man hreyfast á skjáborði
+   - Láttu Pac-Man hreyfast á skjáborði.
    - Láttu Pac-Man skoppast frá jaðrinum.
-1. Búðu til klasa (class) fyrir Ghost 
+1. Búðu til klasa (class) fyrir Ghost í Canvas umhverfi.
    - Ghost er með kúlulaga form og lit.
    - Ghost eru staðsettir random á skjá og fara í random áttir.
    - Ghost komast ekki út fyrir jaðarinn. 
