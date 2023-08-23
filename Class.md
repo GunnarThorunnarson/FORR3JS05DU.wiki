@@ -21,10 +21,10 @@
    - Láttu Pac-Man hreyfast á skjáborði.
    - Láttu Pac-Man skoppast frá jaðrinum.
 1. Búðu til eftirfarandi objecta í Canvas umhverfi: 
+   - 4 x Power Pellets í hornum.
    - Pac-Man.
    - Blinky (red), Pinky (pink), Inky (cyan) og Clyde (orange). Notaðu fylki til að halda utan um Ghosts objects.
-   - 4 x Power Pellets í hornum.
-
+   
 ---
 
 
