@@ -1,3 +1,11 @@
+Skoðaðu eftirfarandi:
+
+1. [Yfirlit datatypes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types)
+1. [Sýndidæmi datatypes](https://javascript.info/types)
+1. [use strict](https://javascript.info/strict-mode)
+
+---
+
 Gerðu eftirfarandi æfingar í [Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) í freeCodeCamp:
 
 - Comment Your JavaScript Code
