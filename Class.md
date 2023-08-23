@@ -7,7 +7,6 @@
 -->
 
 ---
-<!--
 
 ### Æfingar
 
@@ -22,7 +21,7 @@
    1. Blinky (red), Pinky (pink), Inky (cyan) og Clyde (orange). Notaðu fylki til að halda utan um Ghosts objects.
    
 ---
--->
+
 
 ### Ítarefni
 
