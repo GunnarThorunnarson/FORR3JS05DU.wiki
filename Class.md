@@ -12,6 +12,8 @@
 
 1. Búðu til klasa (class) fyrir Pac-Man 
    - Pac-Man er með hrinlaga form, lit, auga og munn. Pac-Man er með 3 líf. 
+   - Láttu Pac-Man hreyfast á skjáborði
+   - Láttu Pac-Man skoppast frá jaðrinum.
 1. Búðu til klasa (class) fyrir Ghost 
    - Ghost er með kúlulaga form og lit.
    - Ghost eru staðsettir random á skjá og fara í random áttir.
