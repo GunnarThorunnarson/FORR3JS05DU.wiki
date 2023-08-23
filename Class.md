@@ -8,15 +8,19 @@
 
 ---
 <!--
-nota pacman.
+
 ### Æfingar
 
-1. Búðu til klasa (class) Pac-Man sem hefur nafn og netfang. Klasinn á að hafa get og set aðferð fyrir nafn.
-1. Búðu til object sem notar klasann og birtu nafn og netfang með `console.log()`. 
-1. Búðu til tvo klasa `Ghost` og `Blinky`. 
-   1. Ghost inniheldur `nafn` og `speed = 1` ásamt aðferðina `run()` sem hækkar `speed` um gildið 3.
-   1. Blinky á að erfa Ghost. Blinky á einnig að kunna að `blikka`. Búðu til `blikk` aðferð.
-
+1. Búðu til klasa (class) fyrir Pac-Man 
+   - Pac-Man er með hrinlaga form, lit, auga og munn. Pac-Man er með 3 líf. 
+1. Búðu til klasa (class) fyrir Ghost 
+   - Ghost er með kúlulaga form og lit.
+   - Ghost eru staðsettir random á skjá og fara í random áttir.
+   - Ghost komast ekki út fyrir jaðarinn. 
+1. Búðu til eftirfarandi objecta í Canvas umhverfi: 
+   1. Pac-Man.
+   1. Blinky (red), Pinky (pink), Inky (cyan) og Clyde (orange). Notaðu fylki til að halda utan um Ghosts objects.
+   
 ---
 -->
 
