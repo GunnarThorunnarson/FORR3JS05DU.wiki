@@ -26,7 +26,7 @@
 ---
 
 ### Touch
-Notaðu Dev. tól í vafra. [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type), sjá CSS stillingar: [myndband](https://youtu.be/D74Z_0I0CUk?t=286) til að prófa touch virkni.
+Notaðu Dev. tól í vafra (skoðaðu CSS stillingar). [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type). 
 
 1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) _touch, swipe, rotation, pinch and zoom_.
 1. [Touch í 2d leik (myndband)](https://youtu.be/D74Z_0I0CUk?t=286) _touchstart, touchmove, touchend, swipe direction_.
