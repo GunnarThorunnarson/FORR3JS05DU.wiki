@@ -1,5 +1,5 @@
 
-[Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) are a set of interfaces built to a common design that expose device sensors in a consistent way to the web platform example; GravitySensor, Gyroscope, OrientationSensor, Accelerometer etc.
+[Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) eru símaskynjarar sem þú hefur aðgang að með JavaScript einsog t.d. GravitySensor, Gyroscope, OrientationSensor, Accelerometer. Það er einnig til stórt safna af [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) sem þú getur nýtt þér.
 
 ---
 
