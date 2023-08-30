@@ -1,4 +1,4 @@
-#### Web APIs
+
 [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) are a set of interfaces built to a common design that expose device sensors in a consistent way to the web platform example; GravitySensor, Gyroscope, OrientationSensor, Accelerometer etc.
 
 ---
