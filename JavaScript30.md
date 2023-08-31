@@ -1,5 +1,4 @@
 
-## Verkefni
 <!--
 - Veldu þér einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 - **Skilaðu á Innu undir Próf 3** html með CSS og JavaScript ásamt skýringum á virkni (efst í comments). 
