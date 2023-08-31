@@ -26,6 +26,7 @@
 #### Vika 6 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
+1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 
 
 #### Vika 7 & 8
@@ -35,7 +36,6 @@
 
 
 <!--
-1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [SVG](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/SVG)
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kvikun)
