@@ -38,6 +38,8 @@
 
 ---
 
+<!---
+
 ### DOM æfingar
 
 #### 1. Að velja eitt element 
@@ -78,3 +80,4 @@ _append(), prepend(), appendChild(), after(), before(), insertAfter(), insertBef
 Pæling: Hvað gerir OuterHTML?
 
 
+-->
