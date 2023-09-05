@@ -50,10 +50,10 @@ Notaðu Developer tól í vafra til að vinna með touch, [Simulate mobile devic
 ### Æfingar 
 
 1. Stýrðu Pacman object með lyklaborði í Canvas í 4 áttir (norður, suður, vestur, austur) <!-- 1. og á ská (NV, NA, SV ,SA) -->
-1. Ghosts hverfa af skjá í Canvas með að smella á þá með mús. 
 1. Notaðu touch til að ákveða í hvaða átt PacMan á að fara. (x og y hnit.)
 
 <!-- 1. Láttu Ghost objects birtast random á skjá. -->
+<!-- 1. Ghosts hverfa af skjá í Canvas með að smella á þá með mús. -->
 <!-- 1. Notaðu swipe til að stýra í hvaða átt Pacman á að fara, lengra swipe skilar meiri hraða. -->
 
 
