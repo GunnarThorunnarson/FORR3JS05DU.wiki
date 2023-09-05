@@ -13,16 +13,17 @@
 1. Búðu til class fyrir Power Pellets í Canvas umhverfi.
    - Power Pellets eru hringlaga og gul á lit.
 1. Búðu til klasa (class) fyrir Pac-Man í Canvas umhverfi.
-   - Pac-Man er með hrinlaga form, lit, auga og munn. Pac-Man er með 3 líf. 
+   - Pac-Man er með hrinlaga form, lit, auga og munn. 
+   - Pac-Man er með 3 líf. 
    - Láttu Pac-Man hreyfast á skjáborði.
-   - Pac-Man á ekki að komast út fyrir jaðarinn.
+   - Pac-Man á ekki að komast út fyrir jaðar á Canvas.
 1. Búðu til klasa (class) fyrir Ghost í Canvas umhverfi.
    - Ghost er með kúlulaga form og lit.
    - Ghost eru staðsettir random á skjá og fara í random áttir.
    - Ghost á ekki að komast út fyrir jaðarinn á Canvas heldur að skoppast af honum.
 1. Búðu til eftirfarandi objecta í Canvas umhverfi: 
-   - 4 x Power Pellets í hornum.
    - Pac-Man.
+   - 4 x Power Pellets í hornum.
    - Blinky (red), Pinky (pink), Inky (cyan) og Clyde (orange). Notaðu fylki til að halda utan um Ghosts objects.
    
 ---
