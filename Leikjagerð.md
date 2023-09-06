@@ -25,6 +25,7 @@
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman)
 
 ---
+- [PacMan leikir](https://gunnarthorunnarson.github.io/FORR3JS05DU/) nemendalausnir, vor 2023 
 
 <!-- 
 - [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features) 
