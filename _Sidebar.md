@@ -19,6 +19,7 @@
 
 #### Vika 4
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
 #### Vika 5
 1. [Símaskynjarar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADmaskynjarar)
@@ -36,7 +37,6 @@
 
 
 <!--
-1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [SVG](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/SVG)
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kvikun)
 -->
