@@ -12,7 +12,7 @@
 | 5. ( 12.09 - 24.09 ) |  Símaskynjarar | Tækniskóladagur | Verkefni 4 (10%) | 
 | 6. ( 25.09 - 01.10 ) |  DOM Query | DOM Manipulation |  Verkefni 5 (15%) | 
 | 7. ( 02.10 - 08.10 ) |  JSON/Fetch | Template | Síun | 
-| 8. ( 09.10 - 15.10 ) |  Vefapp  | Vefapp | Verkefni 6 (30%) | 
+| 8. ( 09.10 - 15.10 ) |  Verkefni 6   | Verkefni 6  | Verkefni 6 (30%) | 
 
 
 
