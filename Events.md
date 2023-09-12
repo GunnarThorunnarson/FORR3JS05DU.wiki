@@ -28,8 +28,9 @@
 ### Touch
 Notaðu Developer tól í vafra til að vinna með touch, [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type). 
 
-1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) _touch, swipe, rotation, pinch and zoom_.
-1. [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch)
+1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
+1. [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
+1. [Touch Events, Elequent JS (kóðadæmi)](https://eloquentjavascript.net/15_event.html#i_jF9QgltzXD)
 1. [Touch í 2d leik (myndband)](https://youtu.be/D74Z_0I0CUk?t=286) _touchstart, touchmove, touchend, swipe direction_.
 
 <!--
