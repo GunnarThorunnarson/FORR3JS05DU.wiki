@@ -29,7 +29,7 @@
 Notaðu Developer tól í vafra til að vinna með touch, sjá nánar [Simulate mobile devices with Device Mode](https://developer.chrome.com/docs/devtools/device-mode/#type) (ath. virkar ekki með multitouch). 
 
 1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
-1. [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
+1. [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) (Pure JavaScript demo) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
 1. [Touch Events, Elequent JS](https://eloquentjavascript.net/15_event.html#i_jF9QgltzXD)  (kóðadæmi)
 1. [Touch í 2d leik](https://youtu.be/D74Z_0I0CUk?t=286) (myndband) _touchstart, touchmove, touchend, swipe direction._
 1. _Ítarefni_ [Learn Touch Events In 17 Minutes](https://www.youtube.com/watch?v=TaPdgj8mucI&ab_channel=WebDevSimplified) (myndband)
