@@ -27,7 +27,7 @@
 
 ### Touch
 Notaðu [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa **touch** virkni í tölvu (multitouch virkar ekki). <br> 
-Til að prófa touch virkni í síma þá er hægt láta public Github repository hýsa kóðann (mundu að breyta svo aftur í private). Einnig er hægt að tengja símann við Live Server í VSCode og vinna þannig beint á símann, sjá [myndband](https://www.youtube.com/watch?v=TaPdgj8mucI&ab_channel=WebDevSimplified).
+Til að prófa touch virkni í síma þá er hægt að tengja símann við Live Server í VSCode og vinna þannig beint á símann, sjá [myndband](https://www.youtube.com/watch?v=TaPdgj8mucI&ab_channel=WebDevSimplified). Einnig er hægt að látaa public Github repository hýsa kóðann (mundu að breyta aftur í private). 
 
 
 1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
