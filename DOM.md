@@ -26,13 +26,13 @@
 
 ### Algengar DOM aðferðir til að velja.
 
-| Aðferð | Tilheyrir | Skilar | Athugasemd | 
-| --- | --- | --- | --- | 
-| [document.getElementById("id")](https://javascriptbook.com/code/c05/get-element-by-id.html) | document  | staki  | hraðvirkust | 
-| [*.querySelector("CSS")](https://javascriptbook.com/code/c05/query-selector.html) | ?  | stak  | skilar fyrsta staki sem hún finnur sem passar við CSS selector | 
-| *.querySelectorAll("CSS") | ?  |  NodeList  | skilar öllum stökum sem passa við CSS selector | 
-| *.getElementsByClassName <br> *.getElementsByTagName| ?  |  HTML Collection  | skilar öllum stökum  | 
-|  |  |  |  | 
+| Aðferð |  Skilar | Athugasemd | 
+| --- | --- | --- | 
+| [document.getElementById("id")](https://javascriptbook.com/code/c05/get-element-by-id.html) |  stak  | hraðvirkust | 
+| [Element.querySelector("CSS")](https://javascriptbook.com/code/c05/query-selector.html) |  stak  | skilar fyrsta staki sem hún finnur sem passar við CSS selector | 
+| Element.querySelectorAll("CSS") |  static NodeList  | skilar öllum stökum sem passa við CSS selector | 
+| Element.getElementsByClassName <br> *.getElementsByTagName| HTML Collection  | skilar öllum stökum  | 
+|  |  |  |  
 
 ---
 
