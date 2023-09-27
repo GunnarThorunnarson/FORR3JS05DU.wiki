@@ -34,6 +34,19 @@
 | Element.getElementsByClassName <br> *.getElementsByTagName| HTML Collection  | skilar öllum stökum  | 
 |  |  |  |  
 
+### Algengar DOM aðferðir til að lesa/skrifa/breyta/eyða.
+
+| Aðferð |  demo | athugasemd | kóðasýnidæmi | 
+| --- | --- | --- | --- | 
+| Node.nodeValue | `node.firstChild.nodeValue;`  | vinnur með texta, firstChild vísar á textann |  [kóði](https://javascriptbook.com/code/c05/node-value.html) |  
+|  |  |  |  |  
+|  |  |  |  |  
+
+### Algengar DOM aðferðir til að vinna með CSS og attribute.
+
+| Aðferð |  Skilar | Athugasemd | 
+| --- | --- | --- | 
+
 ---
 
 -->
