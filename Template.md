@@ -190,90 +190,12 @@ Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.co
 1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Template er fall sem vinnur með gögn og skilar markup streng.
 1. Fall til að rendera template í DOM (html síðu).
 
+Sjá [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/) 
 
-Sjá nánari í greininni [State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/exvbwP). 
 
 <!-- 
-ítarefni: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/).
-
+[State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) -->
 #### Sanitize and cross-siting scripting
 Whenever strings are converted to DOM (through whatever method) it has to be checked thoroughly to make sure they are safe. 
 In general, converting strings to DOM is not a good idea. The better way is to us use `textContent` and `append` methods.
--->
-
-
-
-<!--
-
-## Template engines
-
-- [What's a template?](https://mfrachet.github.io/create-frontend-framework/templating/intro.html#template-in-vuejs)
-- [Web Components Crash Course (Templates)](https://medium.com/javascript-in-plain-english/web-components-crash-course-b0a2feb11be1)
-
----
-## [Tagged templates](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#Taggedtemplates)
-
-Tags allow you to parse template literals with a function. 
-
-1.  make a function
-1.  put the name of function in front of the string you want to run against.
-
-```JavaScript
-/* The first argument of a tag function contains an array of string values. The remaining arguments are related to the expressions. 
-The tag function can then perform whatever operations on these arguments you wish, ex. return the manipulated string.
-*/
-const div = (strings, ...args) =>
-  strings.reduce(
-    (acc, currentString, index) => acc + currentString + (args[index] || ""),
-    ""
-  );
-
-const firstName = "Marvin";
-const lastName = "Frachet";
-
-const template = div`Hello ${firstName} ${lastName} !`;
-console.log(template); // prints `Hello Marvin Frachet !`
-```
-
-Tagged templates allow developers to create a domain specific language (DSL) that let users only have to worry about writing a string while the library authors deal with the rest
-
-
----
-
-## [&lt;template&gt;](https://javascript.info/template-element) 
-
-&lt;template&gt; allows you to keep content that’s not rendered but will be used in JavaScript later on.
-
-A built-in &lt;template&gt; element serves as a storage for HTML markup templates. The browser ignores it contents, only checks for syntax validity, but we can access and use it in JavaScript, to create other elements.
-
-Í index.html skrá:
-
-```html
-<body>
-
-<template id="tmpl">
-    <div class="message">Hello, world!</div>
- </template>    
-
-</body>
-```
-
-Í app.js skrá:
-
-```JavaScript
-  // create fragment to hold template
-  const fragment = document.createDocumentFragment();
-  // Clone the template content to reuse it.
-  fragment.append(tmpl.content.cloneNode(true));
-  // render tempkate to html
-  document.body.append(fragment);
-```
-
----
-
-## JavaScript Templates söfn
-- [Mustache (simple)](https://mustache.github.io/)
-- [Handlebars (complex)](https://handlebarsjs.com/)
-
----
 -->
