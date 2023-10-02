@@ -194,7 +194,9 @@ Sjá [How to create a state-based UI component](https://gomakethings.com/how-to-
 
 
 <!-- 
-[State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) -->
+
+[State-based UI with JS](https://gomakethings.com/state-based-ui-with-vanilla-js/) 
+
 #### Sanitize and cross-siting scripting
 Whenever strings are converted to DOM (through whatever method) it has to be checked thoroughly to make sure they are safe. 
 In general, converting strings to DOM is not a good idea. The better way is to us use `textContent` and `append` methods.
