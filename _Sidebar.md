@@ -6,7 +6,6 @@
 #### Vika 1 & 2
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
-1. [Skilyrðissetningar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Skilyr%C3%B0issetningar)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Lykkjur](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Lykkjur)
 1. [Föll II](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll-II)
