@@ -1,12 +1,6 @@
-Lestu eftifarandi:
 
-### Föll
 1. [Basic Functions](https://javascript.info/function-basics) 
 1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
-
----
-
-### Föll & Objects
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 1. [Function Expressions](https://javascript.info/function-expressions)
 1. [Arrow Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
