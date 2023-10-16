@@ -58,11 +58,12 @@ Til að prófa touch virkni í síma þá er hægt að tengja símann við Live 
 1. Stýrðu Pacman object með lyklaborði í Canvas í 4 áttir (norður, suður, vestur, austur) <!-- 1. og á ská (NV, NA, SV ,SA) -->
 1. Notaðu touch til að ákveða í hvaða átt PacMan á að fara. (x og y hnit.)
 
+-->
+
 <!-- 1. Láttu Ghost objects birtast random á skjá. -->
 <!-- 1. Ghosts hverfa af skjá í Canvas með að smella á þá með mús. -->
 <!-- 1. Notaðu swipe til að stýra í hvaða átt Pacman á að fara, lengra swipe skilar meiri hraða. -->
 
--->
 
 <!-- [Að reikna fjarlægð á milli tveggja punkta](https://github.com/GunnarThorunnarson/Kennari-FORR3JS05DU/tree/master/Canvas#a%C3%B0-reikna-fjarl%C3%A6g%C3%B0-%C3%A1-milli-hnita-%C3%AD-canvas) -->
 
