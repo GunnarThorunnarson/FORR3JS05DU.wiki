@@ -4,6 +4,8 @@ Skoðaðu eftirfarandi:
 1. [Sýndidæmi datatypes](https://javascript.info/types)
 1. [use strict](https://javascript.info/strict-mode)
 
+<!--
+
 ---
 
 Gerðu eftirfarandi æfingar í [Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) í freeCodeCamp:
@@ -45,5 +47,7 @@ Gerðu eftirfarandi æfingar í [Introduction to JavaScript](https://www.freecod
 - **Word Blanks**
 
 ---
+1. Fleiri string aðferðir; .includes(), .startsWith(), .endsWith()
 
-Fleiri string aðferðir; .includes(), .startsWith(), .endsWith()
+-->
+
