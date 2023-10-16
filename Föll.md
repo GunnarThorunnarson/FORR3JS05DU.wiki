@@ -3,6 +3,7 @@ Lestu eftifarandi:
 1. [Basic Functions](https://javascript.info/function-basics) 
 1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)
 
+<!--
 ---
 
 Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
@@ -18,4 +19,4 @@ Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp]
 - **Stand in Line**
 
 ---
-
+-->
