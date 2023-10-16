@@ -1,5 +1,3 @@
-[Námsáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/FORR3JS05DU_H23.pdf)
-
 
 ### Vikuáætlun  _Haust 2023_
 
