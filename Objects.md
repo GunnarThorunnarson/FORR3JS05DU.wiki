@@ -10,7 +10,7 @@ Skoðaðu eftifarandi:
 * Vefgrein: [Object methods, "this"](https://javascript.info/object-methods)
 -->
 
----
+
 <!--
 Gerðu eftirfarandi æfingar í **Introduction to JavaScript** í [freeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/):
 
