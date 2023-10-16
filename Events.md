@@ -51,7 +51,7 @@ Til að prófa touch virkni í síma þá er hægt að tengja símann við Live 
 
 ---
 
-
+<!--
 
 ### Æfingar 
 
@@ -62,7 +62,7 @@ Til að prófa touch virkni í síma þá er hægt að tengja símann við Live 
 <!-- 1. Ghosts hverfa af skjá í Canvas með að smella á þá með mús. -->
 <!-- 1. Notaðu swipe til að stýra í hvaða átt Pacman á að fara, lengra swipe skilar meiri hraða. -->
 
-
+-->
 
 <!-- [Að reikna fjarlægð á milli tveggja punkta](https://github.com/GunnarThorunnarson/Kennari-FORR3JS05DU/tree/master/Canvas#a%C3%B0-reikna-fjarl%C3%A6g%C3%B0-%C3%A1-milli-hnita-%C3%AD-canvas) -->
 
