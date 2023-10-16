@@ -12,18 +12,15 @@
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 
-#### Vika 4
+#### Vika 4 & 5
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
-<!-- 1. [Símaskynjarar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADmaskynjarar) -->
-
-#### Vika 5
 
 #### Vika 6 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
-<!-- 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30) -->
+
 
 #### Vika 7 & 8
 1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
@@ -32,7 +29,9 @@
 
 
 <!--
+1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30) 
 1. [SVG](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/SVG)
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kvikun)
+1. [Símaskynjarar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADmaskynjarar) 
 -->
 
