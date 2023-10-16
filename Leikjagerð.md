@@ -19,7 +19,7 @@
 
 #### Skynjarar
 
-[Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) eru símaskynjarar sem þú hefur aðgang að með JavaScript einsog t.d. GravitySensor, Gyroscope, OrientationSensor, Accelerometer. Það er einnig til stórt safna af [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) sem hægt er að nýta sér.
+[Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) eru skynjarar sem þú hefur aðgang að með JavaScript eins og t.d. GravitySensor, Gyroscope, OrientationSensor, Accelerometer. Það er einnig til stórt safna af [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) sem hægt er að nýta sér.
 
 
 - [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
