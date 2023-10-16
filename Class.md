@@ -8,6 +8,15 @@
 
 ---
 
+### Ítarefni
+
+1. [Hinar greinarnar um class](https://javascript.info/classes)
+1. [Prototype-based programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
+1. [A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
+1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
+
+<!--
+
 ### Æfingar
 
 1. Búðu til class fyrir Power Pellets í Canvas umhverfi.
@@ -27,12 +36,4 @@
    - Blinky (red), Pinky (pink), Inky (cyan) og Clyde (orange). Notaðu fylki til að halda utan um Ghosts objects.
    
 ---
-
-
-### Ítarefni
-
-1. [Hinar greinarnar um class](https://javascript.info/classes)
-1. [Prototype-based programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
-1. [A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
-1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
-
+-->
