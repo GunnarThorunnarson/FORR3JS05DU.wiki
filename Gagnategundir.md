@@ -1,4 +1,4 @@
-Skoðaðu eftirfarandi:
+
 
 1. [Yfirlit datatypes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types)
 1. [Sýndidæmi datatypes](https://javascript.info/types)
