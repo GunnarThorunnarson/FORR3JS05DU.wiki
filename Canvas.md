@@ -60,15 +60,12 @@ Sjá nánar [Halló heimur með JavaScript í HTML](https://javascript.info/hell
 
 ___
 
-
+<!--
 ### Æfingar
 
 1. Teiknaðu Power Pellets í hornum á Canvas.
 1. Teiknaðu [Pac-Man](https://www.youtube.com/watch?v=ysG37V_j1Xs).
 1. Láttu Pac-Man hreyfast á skjáborði
 1. Láttu Pac-Man skoppast frá jaðrinum. 
-
-
-<!-- 
 1. Teiknaðu einn [Ghosts](https://www.youtube.com/watch?v=qP7tcFiKl6w);  Blinky (red), Pinky (pink), Inky (cyan) eða Clyde (orange).
 -->
