@@ -6,7 +6,9 @@
 1. [Arrow Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
 1. [Object methods, og `this`](https://javascript.info/object-methods)
 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
-1. _ítarefni [Understanding Higher-Order Functions](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad)_
+
+
+>_ítarefni [Understanding Higher-Order Functions](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad)_
 
 ---
 
