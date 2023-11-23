@@ -23,7 +23,7 @@
 
 
 #### Vika 7 & 8
-1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON-og-Fetch)
+1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Síun & array aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 
