@@ -8,7 +8,7 @@
 
 ---
 
-### Ítarefni
+#### Protoype og ítarefni
 
 1. [Hinar greinarnar um class](https://javascript.info/classes)
 1. [Prototype-based programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
