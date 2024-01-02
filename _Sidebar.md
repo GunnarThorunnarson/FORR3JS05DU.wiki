@@ -1,9 +1,9 @@
 ## Efnisyfirlit
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 * [Verkefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Verkefni)
-* [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) 
 
 #### Vika 1, 2 og 3
+1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) 
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
