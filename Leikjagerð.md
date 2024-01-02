@@ -15,7 +15,6 @@
 1. [Bouncing Balls](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)  _notar class_  
 -->
 
----
 
 #### Skynjarar
 
