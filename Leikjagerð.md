@@ -2,7 +2,7 @@
 - [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game)
 
 ---
-
+<!--
 #### Animation og collision
 
 1. [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) _byggt á vefgrein [Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations)_
@@ -10,7 +10,7 @@
 1. [Collision Detection Between Rectangles](https://www.youtube.com/watch?v=r0sy-Cr6WHY) _myndband_
 1. [Collision Detection and physics](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/collision-detection-physics) _vefgrein_
 1. _Ítarefni: [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html)_
-
+-->
 <!-- 
 1. [Bouncing Balls](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice)  _notar class_  
 -->
