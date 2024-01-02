@@ -1,7 +1,7 @@
 
 
-1. [Yfirlit datatypes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types)
-1. [Datatypes](https://javascript.info/types) _sýnidæmi_
+1. [Yfirlit](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types)
+1. [Sýnidæmi](https://javascript.info/types)
 1. [use strict](https://javascript.info/strict-mode)
 
 <!--
