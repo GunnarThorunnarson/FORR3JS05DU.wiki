@@ -9,7 +9,7 @@
 
 ---
 
-#### Ítarefni (má sleppa): Protoype
+#### Prototype _ítarefni (má sleppa)_
 
 1. [Prototype-based programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
 1. [A Beginner's Guide to JavaScript's Prototype](https://tylermcginnis.com/beginners-guide-to-javascript-prototype/)
