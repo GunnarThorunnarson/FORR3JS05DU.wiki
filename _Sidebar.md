@@ -3,16 +3,16 @@
 * [Verkefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Verkefni)
 * [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) 
 
-#### Vika 1 & 2
+#### Vika 1, 2 og 3
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
 
-#### Vika 3
+#### Vika 4
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 
-#### Vika 4 & 5
+#### Vika 5
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
@@ -22,7 +22,7 @@
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
 
 
-#### Vika 7 & 8
+#### Vika 7, 8 og 9 
 1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Síun & array aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
