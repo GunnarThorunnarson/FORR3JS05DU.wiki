@@ -7,7 +7,7 @@
 | 3. ( 15.01 - 21.01 ) |  Verkefni 1 | Verkefni 1 | Verkefni 1 |  
 | 4. ( 22.01 - 28.01 ) |  Canvas | Class | Verkefni 2 (15%) | 
 | 5. ( 29.01 - 04.02 ) |  Events | Skynjarar | Verkefni 3 (15%)  | 
-| 6. ( 05.02 - 11.02 ) |  DOM | localStorage | Verkefni 4 (15%) | 
+| 6. ( 05.02 - 11.02 ) |  DOM | Webstorage | Verkefni 4 (15%) | 
 | 7. ( 12.02 - 18.02 ) |  Fetch | Síun | Template | 
 | 8. ( 19.02 - 25.02 ) |  Próf (15%) | Verkefni 5 (25%) | Verkefni 5 | 
 | 9. ( 26.02 - 03.03 ) |  Verkefni 5 | Verkefni 5 | Vetrarfrí | 
