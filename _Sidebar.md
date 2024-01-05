@@ -15,6 +15,7 @@
 
 #### Vika 5
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
+1. [Símaskynjarar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADmaskynjarar)
 
 #### Vika 6 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
