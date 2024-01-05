@@ -7,22 +7,9 @@
 - [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman)
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman)
-- [Make a Mobile Game with JavaScript](https://youtu.be/D74Z_0I0CUk) _touch events, swipe, Fullscreen_
 
 ---
 
-### Símaskynjarar
-
-[Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs) eru skynjarar sem þú hefur aðgang að með JavaScript eins og t.d. GravitySensor, Gyroscope, OrientationSensor, Accelerometer. 
-
-- [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API/Guide)
-- [Screen Orientation API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Orientation_API)
-- [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) og [demo](https://googlechrome.github.io/samples/vibration/)
-- [Device orientation and motion](https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events), [sýnidæmi](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html)
-
-> Það er einnig til stórt safna af [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) sem hægt er að nýta sér.
-
----
 
 <!--
 - [PacMan leikir](https://gunnarthorunnarson.github.io/FORR3JS05DU/) nemendalausnir, vor 2023 
