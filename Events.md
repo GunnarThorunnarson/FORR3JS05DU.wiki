@@ -14,7 +14,7 @@
 -->
 
 
-### Kóðasýnidæmi
+#### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/gunnith/pen/YzdVjJr)
 1. [Event Listener (nánari útfærslur)](https://codepen.io/gunnith/pen/EKgoZy)
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
