@@ -5,6 +5,7 @@
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
 1. [JavaScript Visualized: Event Loop](https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif)
 1. [Using bind()](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e) og [myndband](https://www.youtube.com/watch?v=sxRnmKldiBs)
+1. [Keyboard Events](https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/Leikjagerd/keyboard.html)
 
 <!--  
 1. [Working with Events](https://www.javascripttutorial.net/javascript-dom/javascript-events/)
