@@ -13,7 +13,6 @@
 
 -->
 
----
 
 ### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/gunnith/pen/YzdVjJr)
