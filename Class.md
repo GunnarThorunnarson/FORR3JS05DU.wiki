@@ -1,7 +1,7 @@
 
 1. [Class basic syntax](https://javascript.info/class)
-1. [Class inheritance](https://javascript.info/class-inheritance)
-1. [Hinar greinarnar um class](https://javascript.info/classes)
+1. [Class inheritance](https://javascript.info/class-inheritance) _(skoða lauslega)_
+1. [Hinar greinarnar um class](https://javascript.info/classes) _(má sleppa)_
 
 <!-- 
 1. [Class (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
