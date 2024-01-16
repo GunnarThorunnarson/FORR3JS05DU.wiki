@@ -3,8 +3,8 @@
 | Vika | Þriðjudagur (4x50mín) | Fimmtudagur (2x50mín) | Föstudagur (2x50mín) |
 | --- | --- | --- | --- |
 | 1. ( 02.01 - 07.01 ) |  x | x | Gagnategundir |  
-| 2. ( 08.01 - 14.01 ) |  Objects | Föll | Verkefni 1 (15%) | 
-| 3. ( 15.01 - 21.01 ) |  Verkefni 1 | Verkefni 1 | Verkefni 1 |  
+| 2. ( 08.01 - 14.01 ) |  Objects | Föll | this | 
+| 3. ( 15.01 - 21.01 ) |  Verkefni 1 (15%) | Verkefni 1 | Verkefni 1 |  
 | 4. ( 22.01 - 28.01 ) |  Canvas | Class | Verkefni 2 (15%) | 
 | 5. ( 29.01 - 04.02 ) |  Events | Skynjarar | Verkefni 3 (15%)  | 
 | 6. ( 05.02 - 11.02 ) |  DOM | Webstorage | Verkefni 4 (15%) | 
