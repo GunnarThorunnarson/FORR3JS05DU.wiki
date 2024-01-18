@@ -20,8 +20,6 @@
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
 1. [Event Delegation  (Event listener á parent element)](https://codepen.io/gunnith/pen/MyjQbm?editors=1010)
 
-<br>
-
 ---
 
 #### Stýringar
@@ -29,7 +27,7 @@
 1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) og [swipe kóðadæmi](https://youtu.be/D74Z_0I0CUk?t=286)
 1. [Device orientation Events](https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events), [sýnidæmi (grein)](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html) og [live demo](https://gunnarthorunnarson.github.io/FORR3JS05DU/sensors/devicemotion.html)
 
-<br>
+
 <!--
 
 ### Touch
