@@ -1,12 +1,5 @@
 ### Vikuáætlun - Vor 2024
 
-- Verkefni 1 15% Gagnvirkar málfræðiæfingar
-- Verkefni 2 15% Tölvuleikur
-- Verkefni 3 15% Símaleikur
-- Verkefni 4 15% Vefapp 
-- Verkefni 5 25% Vefapp 
-- Próf       15% Lykilmatsþáttur
-
 | Vika | Þriðjudagur (4x50mín) | Fimmtudagur (2x50mín) | Föstudagur (2x50mín) |
 | --- | --- | --- | --- |
 | 1. ( 02.01 - 07.01 ) |  x | x | Gagnategundir |  
@@ -23,6 +16,16 @@
 - 20.02 próf lykilmatsþáttur (þriðjudagur).
 - 01.03 vetrarfrí (föstudagur).
 
+---
+
+### Námsmat (verkefni og próf)
+
+- Verkefni 1 15% Gagnvirkar málfræðiæfingar
+- Verkefni 2 15% Tölvuleikur
+- Verkefni 3 15% Símaleikur
+- Verkefni 4 15% Vefapp 
+- Verkefni 5 25% Vefapp 
+- Próf       15% Lykilmatsþáttur
 
 <!--
 
