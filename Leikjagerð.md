@@ -9,12 +9,15 @@
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman)
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman)
 
+### Leikir frá nemendum
+- [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
+- [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
+
 ---
 
 
 <!--
-- [PacMan leikir](https://gunnarthorunnarson.github.io/FORR3JS05DU/) nemendalausnir, vor 2023 
-- [PacMan leikir](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/), nemendalausnir, haust 2023
+
 -->
 
 <!-- 
