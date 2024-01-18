@@ -7,9 +7,9 @@
 1. [Gagnategundir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Föll](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
+1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 
 #### Vika 4
-1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 
