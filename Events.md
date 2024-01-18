@@ -28,6 +28,9 @@
 1. [Device orientation Events](https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events), [sýnidæmi (grein)](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html) og [live demo](https://gunnarthorunnarson.github.io/FORR3JS05DU/sensors/devicemotion.html)
 
 
+<br>
+<br>
+<br>
 <!--
 
 ### Touch
