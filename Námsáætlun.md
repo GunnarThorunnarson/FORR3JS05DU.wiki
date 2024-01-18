@@ -1,15 +1,22 @@
 ### Vikuáætlun - Vor 2024
 
+1. Verkefni 1 15% Gagnvirkar málfræðiæfingar
+1. Verkefni 2 15% Tölvuleikur
+1. Verkefni 3 15% Símaleikur
+1. Verkefni 4 15% Vefapp 
+1. Verkefni 5 25% Vefapp 
+1. Próf       15% Lykilmatsþáttur
+
 | Vika | Þriðjudagur (4x50mín) | Fimmtudagur (2x50mín) | Föstudagur (2x50mín) |
 | --- | --- | --- | --- |
 | 1. ( 02.01 - 07.01 ) |  x | x | Gagnategundir |  
 | 2. ( 08.01 - 14.01 ) |  Objects | Föll | this | 
-| 3. ( 15.01 - 21.01 ) |  Verkefni 1 (15%) | Verkefni 1 | Verkefni 1 |  
-| 4. ( 22.01 - 28.01 ) |  Canvas | Class | Verkefni 2 (15%) | 
-| 5. ( 29.01 - 04.02 ) |  Events | Símaskynjarar | Verkefni 3 (15%)  | 
-| 6. ( 05.02 - 11.02 ) |  DOM | Webstorage | Verkefni 4 (15%) | 
+| 3. ( 15.01 - 21.01 ) |  Verkefni 1 | Verkefni 1 | Class |  
+| 4. ( 22.01 - 28.01 ) |  Canvas | Verkefni 2 | Verkefni 2 | 
+| 5. ( 29.01 - 04.02 ) |  Events | Símaskynjarar | Verkefni 3 | 
+| 6. ( 05.02 - 11.02 ) |  DOM | Webstorage | Verkefni 4 | 
 | 7. ( 12.02 - 18.02 ) |  Fetch | Síun | Template | 
-| 8. ( 19.02 - 25.02 ) |  Próf (15%) | Verkefni 5 (25%) | Verkefni 5 | 
+| 8. ( 19.02 - 25.02 ) |  Próf | Verkefni 5 | Verkefni 5 | 
 | 9. ( 26.02 - 03.03 ) |  Verkefni 5 | Verkefni 5 | Vetrarfrí | 
 | 10. ( 04.03 - 10.03 ) |  Námsmat | x | x | 
 
