@@ -1,11 +1,11 @@
 ### Vikuáætlun - Vor 2024
 
-1. Verkefni 1 15% Gagnvirkar málfræðiæfingar
-1. Verkefni 2 15% Tölvuleikur
-1. Verkefni 3 15% Símaleikur
-1. Verkefni 4 15% Vefapp 
-1. Verkefni 5 25% Vefapp 
-1. Próf       15% Lykilmatsþáttur
+- Verkefni 1 15% Gagnvirkar málfræðiæfingar
+- Verkefni 2 15% Tölvuleikur
+- Verkefni 3 15% Símaleikur
+- Verkefni 4 15% Vefapp 
+- Verkefni 5 25% Vefapp 
+- Próf       15% Lykilmatsþáttur
 
 | Vika | Þriðjudagur (4x50mín) | Fimmtudagur (2x50mín) | Föstudagur (2x50mín) |
 | --- | --- | --- | --- |
