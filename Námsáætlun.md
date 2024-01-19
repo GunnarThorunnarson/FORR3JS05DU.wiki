@@ -6,7 +6,7 @@
 | 2. ( 08.01 - 14.01 ) |  Objects | Föll | this | 
 | 3. ( 15.01 - 21.01 ) |  Verkefni 1 | Verkefni 1 | Class |  
 | 4. ( 22.01 - 28.01 ) |  Canvas | Verkefni 2 | Verkefni 2 | 
-| 5. ( 29.01 - 04.02 ) |  Events | Símaskynjarar | Verkefni 3 | 
+| 5. ( 29.01 - 04.02 ) |  Events | Verkefni 3| Verkefni 3 | 
 | 6. ( 05.02 - 11.02 ) |  DOM | Webstorage | Verkefni 4 | 
 | 7. ( 12.02 - 18.02 ) |  Fetch | Síun | Template | 
 | 8. ( 19.02 - 25.02 ) |  **Próf** | Verkefni 5 | Verkefni 5 | 
