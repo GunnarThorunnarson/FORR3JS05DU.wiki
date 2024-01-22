@@ -1,21 +1,26 @@
+
 ### Tutorials
-- [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
-- [Bouncing balls](https://mdn.github.io/learning-area/javascript/oojs/bouncing-balls/index-finished.html), [vefgrein](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [kóðaskrár](https://github.com/mdn/learning-area/tree/main/javascript/oojs/bouncing-balls)
-- [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
-- [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman)
-- [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman)
+1. [Animating Elements](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) _kóðadæmi_
+1. [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
+1. [Bouncing balls](https://mdn.github.io/learning-area/javascript/oojs/bouncing-balls/index-finished.html), [vefgrein](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [kóðaskrár](https://github.com/mdn/learning-area/tree/main/javascript/oojs/bouncing-balls)
+
+> [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
 
 ### Collision
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
 1. [Collision Detection and physics](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/collision-detection-physics) _vefgrein_
 
-<!-- 1. [Animating Elements](https://www.youtube.com/watch?v=yq2au9EfeRQ&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=3) _myndband_ -->
-### Leikir frá nemendum
+### Tutorials: Pacman
+- [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman)
+- [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman)
+
+### Pacmanleikir gerðir af nemendum
 - [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
 
 ---
 
+<!-- 1. [Animating Elements](https://www.youtube.com/watch?v=yq2au9EfeRQ&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=3) _myndband_ -->
 
 <!--
 - [Web Game development](https://developer.mozilla.org/en-US/docs/Games)
