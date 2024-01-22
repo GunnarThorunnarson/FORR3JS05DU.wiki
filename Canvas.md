@@ -46,7 +46,7 @@ Sjá nánar [Halló heimur með JavaScript í HTML](https://javascript.info/hell
 
 ---
 
-### Tutorioals: Animation & collision
+### Tutoriols: Animation & collision
 
 1. [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) og [tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Advanced_animations)
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_
