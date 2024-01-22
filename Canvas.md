@@ -33,8 +33,7 @@ Sjá nánar [Halló heimur með JavaScript í HTML](https://javascript.info/hell
 
 1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&t=167) _myndband_
 1. [Drawing Elements](https://youtu.be/83L6B13ixQ0?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) _myndband_ (rectangles, lines, arcs/circles)
-1. [Animation & collision](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) _kóðadæmi_
-1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ og [vefgrein](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/collision-detection-physics) 
+1. [Animating Elements](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) _kóðadæmi_
 
 > [Drawing shapes](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) 
 
