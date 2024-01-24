@@ -4,7 +4,7 @@
 1. [Sýnidæmi](https://javascript.info/types)
 1. [use strict](https://javascript.info/strict-mode)
 
-> [Kynning á JavaScript og grunnmálfræði](https://www.youtube.com/watch?v=W6NZfCO5SIk) (youtube)
+> [Kynning á JavaScript grunnatriðum](https://www.youtube.com/watch?v=W6NZfCO5SIk) (youtube)
 
 <!--
 
