@@ -6,4 +6,3 @@ Model) í veflausnum. Söfn eru skoðuð og notuð til að einfalda verk og við
 viðmótsforrita með notkun JavaScript.
 
 
-> [Kynning á JavaScript](https://www.youtube.com/watch?v=W6NZfCO5SIk) (youtube)
