@@ -20,9 +20,6 @@
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman) _með tilemap_
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman) _með tilemap_
 
-<!--
-- [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
--->
 
 ---
 
