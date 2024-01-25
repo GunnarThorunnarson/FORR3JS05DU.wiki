@@ -6,6 +6,11 @@
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
 1. [Collision Detection and physics](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/collision-detection-physics) _vefgrein_
 
+<!-- 
+- [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html) 
+- [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
+-->
+
 ### Pacman (nemendur)
 - [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
@@ -15,29 +20,27 @@
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman) _með tilemap_
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman) _með tilemap_
 
+<!--
+- [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
+-->
 
 ---
 
 <!-- 1. [Animating Elements](https://www.youtube.com/watch?v=yq2au9EfeRQ&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=3) _myndband_ -->
-
-<!--
-- [Web Game development](https://developer.mozilla.org/en-US/docs/Games)
-
--->
 
 <!-- 
 - [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features) 
 - [chris rect. collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
 - [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection) _útskýring_
 - Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
+
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
 - [Interacting with the Canvas](https://www.youtube.com/watch?v=vxljFhP2krI&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=4) _mús og function smið framhald af Animation Elements_ 
 - [Asteroids (1979 Atari)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
 - [Javascript Side Scroller Game Tutorial](https://www.youtube.com/watch?v=7JtLHJbm0kA&t=0s)
-- [Pacman](https://www.youtube.com/watch?v=Tk48dQCdQ3E)
+
 - [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
 - [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
-- [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
 -->
 
 <!--
