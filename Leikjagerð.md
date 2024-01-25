@@ -1,10 +1,7 @@
 
-### Tutorials: 
 1. [Animating Elements](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) _kóðadæmi_
 1. [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
 1. [Bouncing balls](https://mdn.github.io/learning-area/javascript/oojs/bouncing-balls/index-finished.html), [vefgrein](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [kóðaskrár](https://github.com/mdn/learning-area/tree/main/javascript/oojs/bouncing-balls)
-
-> Ítarefni [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
 
 ### Collision detection
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
@@ -14,9 +11,10 @@
 - [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
 
-### Tutorials: Pacman (með tilemap)
-- [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman)
-- [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman)
+### Tutorials
+- [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
+- [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman) _með tilemap_
+- [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman) _með tilemap_
 
 
 ---
