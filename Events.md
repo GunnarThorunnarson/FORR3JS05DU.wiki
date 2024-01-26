@@ -24,7 +24,7 @@
 
 #### Stýringar
 1. [Keyboard Events](https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/Leikjagerd/keyboard.html)
-1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) og [swipe kóðadæmi](https://youtu.be/D74Z_0I0CUk?t=286)
+1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), [tutorial](https://www.codeguage.com/courses/js/touch-events-basics) og [swipe kóðadæmi](https://youtu.be/D74Z_0I0CUk?t=286)
 1. [Device orientation Events](https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events), [sýnidæmi (grein)](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html) og [live demo](https://gunnarthorunnarson.github.io/FORR3JS05DU/sensors/devicemotion.html)
 
 
