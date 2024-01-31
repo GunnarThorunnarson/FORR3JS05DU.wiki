@@ -1,10 +1,5 @@
+**DOM** stendur fyrir Document Object Model og er forritunarviðmót sem gerir okkur kleift að búa til, breyta eða fjarlægja stak (e. element) eins og html og texta úr skjalinu (vefsíðu). Venjulega bætum við eða fjarlægjum CSS klasa með JavaScript, við breytum ekki CSS reglum en það er líka mögulegt. 
 
-**DOM** stands for Document Object Model and is a programming interface that allows us to create, change or remove elements (like html and text) from the document. Usually we add/remove CSS classes with JavaScript, not modify their CSS rules, but that’s also possible. We can also add **events** to elements to make our page more dynamic. 
-
-1. What is the DOM?
-1. How do you target the nodes you want to work with?
-1. How do you create, add, remove and altern an element in the DOM?
-1. What does a `nodelist` contain?
 
 ---
 
