@@ -18,8 +18,8 @@
 
 #### Vika 6 
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
-1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
+1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 
 
 #### Vika 7, 8 og 9 
