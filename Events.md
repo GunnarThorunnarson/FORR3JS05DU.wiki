@@ -28,6 +28,10 @@
 1. [Device Orientation Events](https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events), [sýnidæmi (grein)](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html) og [live demo](https://gunnarthorunnarson.github.io/FORR3JS05DU/sensors/devicemotion.html)
 
 
+Hægt er að prófa touch virkni með [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra eða [með síma tengdan við tölvu með VSCode](https://youtu.be/TaPdgj8mucI?t=213).
+<br>
+Til að nota `devicemotion event` þá þarf vefsíðan að vera hýst á  **https** server td. Github eða á localhost með https, sjá t.d. [Enabling HTTPS for Live Server](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension).
+
 <!--
 
 ### Touch
