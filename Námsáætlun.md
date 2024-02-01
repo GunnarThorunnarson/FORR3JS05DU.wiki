@@ -13,7 +13,7 @@
 | 9. ( 26.02 - 03.03 ) |  Verkefni 5 | Verkefni 5 | Vetrarfrí | 
 | 10. ( 04.03 - 10.03 ) |  Námsmat | x | x | 
 
-- 20.02 próf lykilmatsþáttur (þriðjudagur).
+- 22.02 próf lykilmatsþáttur (fimmtudagur).
 - 01.03 vetrarfrí (föstudagur).
 
 ---
