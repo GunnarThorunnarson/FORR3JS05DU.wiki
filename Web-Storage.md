@@ -4,7 +4,7 @@
 
 <br>
 
-> Ítarefni: [IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)
+> _Ítarefni: [IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)_
 
 <!--
 - [State-based UI with vanilla JS](https://gomakethings.com/state-based-ui-with-vanilla-js/#bolting-in-features)
