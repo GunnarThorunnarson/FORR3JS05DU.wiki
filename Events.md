@@ -27,6 +27,7 @@
 1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events), [tutorial](https://www.codeguage.com/courses/js/touch-events-basics) og [swipe kóðadæmi](https://youtu.be/D74Z_0I0CUk?t=286)
 1. [Device Orientation Events](https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events), [sýnidæmi (grein)](https://marmelab.com/blog/2020/02/05/getting-the-ball-rolling-with-devicemotion.html) og [live demo](https://gunnarthorunnarson.github.io/FORR3JS05DU/sensors/devicemotion.html)
 
+<br>
 
 Hægt er að prófa touch virkni með [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra eða [með síma tengdan við tölvu með VSCode](https://youtu.be/TaPdgj8mucI?t=213).
 
