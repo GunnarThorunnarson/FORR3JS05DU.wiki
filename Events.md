@@ -61,7 +61,6 @@ Til að prófa touch virkni í síma þá er hægt að tengja símann við Live 
   1. [Touch emulator](http://hammerjs.github.io/touch-emulator/) _multitouch events (td. pinch)._ 
 -->
 
----
 
 <!--
 ### Æfingar 
