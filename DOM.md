@@ -7,7 +7,7 @@
 
 1. [BOM](https://javascript.info/browser-environment)
 1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
-1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties): 
+1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties) og [myndbandsskýring](https://www.youtube.com/watch?v=BWVoPxob5DU&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=5): 
    1. [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) _“abstract” class, serving as a base for DOM nodes. Provides common DOM node properties._
    1. [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) _base class for DOM elements (HTML, XML, SVG). Provides generic element methods._
    1. [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement) _basic class for all HTML elements. Provides common HTML element methods._
@@ -51,13 +51,13 @@
 1. Myndbönd
    1. [Selecting & Changing Website Elements (DOM manipulation)](https://www.youtube.com/watch?v=eaLKqoB9Fu0&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=1)
    1. [CSS styles in JavaScript (setting and getting) ](https://www.youtube.com/watch?v=z_mSgK-6pOQ&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=2)
-   1. [DOM Nodes](https://www.youtube.com/watch?v=BWVoPxob5DU&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=5)
 1. Vefgreinar
    1. [Intro to DOM](https://www.freecodecamp.org/news/what-is-the-dom-document-object-model-meaning-in-javascript/)
    1. [7 Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
    1. [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
-   1. [DOM](https://javascript.info/document) _ítarlegt_
-   1. [Mastering DOM manipulation with vanilla JavaScript](https://phuoc.ng/collection/html-dom/)
+   1. [Mastering DOM manipulation with vanilla JavaScript](https://phuoc.ng/collection/html-dom/) (tonn af sýnidæmum)
+
+> Ítarefni [DOM](https://javascript.info/document) 
 
 <!--
    1. [Samanburður á DOM Selectors](https://dev.to/wlytle/performance-tradeoffs-of-queryselector-and-queryselectorall-1074)
