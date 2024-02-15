@@ -9,6 +9,8 @@ Fetch er notað til að sækja gögn með http request t.d. JSON skrá (local og
 
 ---
 
+<br>
+
 ### Að hýsa JSON á Github (ekki gera)
 Þú getur notað [Gist](https://www.liquidweb.com/kb/little-known-ways-to-utilize-github-gists/) á Github til að hýsa JSON (max 60 request pr klst nema notað sé token). Vistaðu skránna með .JSON sniðmáti, veldu `raw` og afritaðu vefslóð (url). Sjá einnig [3 ways to get data from GitHub Gists](https://miguelpiedrafita.com/github-gists).
 
