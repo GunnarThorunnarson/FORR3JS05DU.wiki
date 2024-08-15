@@ -20,7 +20,7 @@
 - Verkefni 2 20% Tölvuleikur
 - Verkefni 3 20% Vefapp  
 - Verkefni 4 30% Vefapp 
-- Próf       15% Lykilmatsþáttur
+- Próf       15% (Lykilmatsþáttur)
 
 <!--
 
