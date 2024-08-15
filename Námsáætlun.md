@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 1. ( 19.08 - 25.08 ) |  Gagnategundir | Objects | Föll og scope  |  
 | 2. ( 26.08 - 01.09 ) |  Function expression, Arrow functions, <br> Higher-Order Functions | Object aðferðir, this | Class | 
-| 3. ( 02.09 - 09.09 ) |  Canvas | Events | Leikjagerð |  
+| 3. ( 02.09 - 09.09 ) |  Canvas | Events | V2 |  
 | 4. ( 09.09 - 15.09 ) |  V2 | V2 | V2 | 
 | 5. ( 16.09 - 22.09 ) |  DOM | localStorage | Template | 
 | 6. ( 23.09 - 29.09 ) |  V3 | V3 | Fetch og síun | 
