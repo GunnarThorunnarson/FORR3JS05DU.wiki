@@ -17,8 +17,8 @@
 #### Vika 5
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
-1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
+1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
 
 #### Vika 6 
 1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
