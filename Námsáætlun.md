@@ -1,30 +1,25 @@
-### Vikuáætlun - Vor 2024
+### Vikuáætlun  Haust 2024
 
-| Vika | Þriðjudagur (4x50mín) | Fimmtudagur (2x50mín) | Föstudagur (2x50mín) |
+| Vika | Mánudagar (2x50mín) | Þriðjudagar (4x50mín) | Fimmtudagar (2x50mín) |
 | --- | --- | --- | --- |
-| 1. ( 02.01 - 07.01 ) |  x | x | Gagnategundir |  
-| 2. ( 08.01 - 14.01 ) |  Objects | Föll | this | 
-| 3. ( 15.01 - 21.01 ) |  Verkefni 1 | Verkefni 1 | Class |  
-| 4. ( 22.01 - 28.01 ) |  Canvas | Verkefni 2 | Verkefni 2 | 
-| 5. ( 29.01 - 04.02 ) |  Events | Verkefni 3| Verkefni 3 | 
-| 6. ( 05.02 - 11.02 ) |  DOM | Verkefni 4 | Verkefni 4 | 
-| 7. ( 12.02 - 18.02 ) |  Verkefni 4 | Verkefni 5, Fetch | Template | 
-| 8. ( 19.02 - 25.02 ) |  Síun  | **Próf** | Verkefni 5 | 
-| 9. ( 26.02 - 03.03 ) |  Verkefni 5 | Verkefni 5 | Vetrarfrí | 
-| 10. ( 04.03 - 10.03 ) |  Námsmat | x | x | 
-
-- 22.02 próf lykilmatsþáttur (fimmtudagur).
-- 01.03 vetrarfrí (föstudagur).
+| 1. ( 19.08 - 25.08 ) |  Gagnategundir | Objects | Föll og scope  |  
+| 2. ( 26.08 - 01.09 ) |  Function expression, Arrow functions, <br> Higher-Order Functions | Object aðferðir, this | Class | 
+| 3. ( 02.09 - 09.09 ) |  Canvas | Events | device motion & touch |  
+| 4. ( 09.09 - 15.09 ) |  V2 | V2 | V2 | 
+| 5. ( 16.09 - 22.09 ) |  DOM | localStorage | Template | 
+| 6. ( 23.09 - 29.09 ) |  V3 | V3 | Fetch og síun | 
+| 7. ( 30.09 - 06.10 ) |  Próf | V4 | V4 | 
+| 8. ( 07.10 - 13.10 ) |  V4 | V4 | V4 | 
+| 9. ( 14.10 - 20.10 ) |  Námsmat | Námsmat |  | 
 
 ---
 
 ### Námsmat (verkefni og próf)
 
-- Verkefni 1 15% Gagnvirkar málfræðiæfingar
-- Verkefni 2 15% Tölvuleikur
-- Verkefni 3 15% Símaleikur
-- Verkefni 4 15% Vefapp 
-- Verkefni 5 25% Vefapp 
+- Verkefni 1 15% Málfræði
+- Verkefni 2 20% Tölvuleikur
+- Verkefni 3 20% Vefapp I 
+- Verkefni 4 30% Vefapp II
 - Próf       15% Lykilmatsþáttur
 
 <!--
