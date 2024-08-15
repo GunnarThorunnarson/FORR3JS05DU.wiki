@@ -18,8 +18,8 @@
 
 - Verkefni 1 15% Málfræði
 - Verkefni 2 20% Tölvuleikur
-- Verkefni 3 20% Vefapp I 
-- Verkefni 4 30% Vefapp II
+- Verkefni 3 20% Vefapp  
+- Verkefni 4 30% Vefapp 
 - Próf       15% Lykilmatsþáttur
 
 <!--
