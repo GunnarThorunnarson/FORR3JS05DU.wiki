@@ -4,6 +4,7 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 <!-- Önnur leið er að nota terminal í VS Code `node skráarheiti.js` -->
 
 ---
+
 -->
 
 ### Að keyra JavaScript skrá í vafra.
