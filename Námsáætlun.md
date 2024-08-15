@@ -14,7 +14,7 @@
 
 ---
 
-### Námsmat (verkefni og próf)
+### Námsmat
 
 - Verkefni 1 15% Málfræði
 - Verkefni 2 20% Tölvuleikur
