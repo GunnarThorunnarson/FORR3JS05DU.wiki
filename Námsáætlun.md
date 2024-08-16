@@ -7,8 +7,8 @@
 | 3. ( 02.09 - 09.09 ) |  Canvas | Events | Leikjagerð |  
 | 4. ( 09.09 - 15.09 ) |  V2 | V2 | V2 | 
 | 5. ( 16.09 - 22.09 ) |  DOM | localStorage | Template | 
-| 6. ( 23.09 - 29.09 ) |  V3 | V3 | Fetch og síun | 
-| 7. ( 30.09 - 06.10 ) |  Próf | V4 | V4 | 
+| 6. ( 23.09 - 29.09 ) |  V3 | V3 | V3 | 
+| 7. ( 30.09 - 06.10 ) |  Próf | Fetch | V4 | 
 | 8. ( 07.10 - 13.10 ) |  V4 | V4 | V4 | 
 | 9. ( 14.10 - 20.10 ) |  V4 / Námsmat | Námsmat |  | 
 
@@ -16,11 +16,11 @@
 
 ### Námsmat
 
-- Verkefni 1 15% Málfræði
-- Verkefni 2 20% Tölvuleikur
-- Verkefni 3 20% Vefapp  
-- Verkefni 4 30% Vefapp 
-- Próf       15% (Lykilmatsþáttur)
+- Verkefni 1 15% Málskipan
+- Verkefni 2 25% Tölvuleikur
+- Verkefni 3 15% Vefapp I  
+- Verkefni 4 25% Vefapp II
+- Próf       20% (Lykilmatsþáttur)
 
 <!--
 
