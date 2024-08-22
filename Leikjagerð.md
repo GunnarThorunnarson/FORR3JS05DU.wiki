@@ -19,9 +19,10 @@
 
 ### Tutorials
 - [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
+<!--
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman) _með tilemap_
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman) _með tilemap_
-
+-->
 
 
 ---
