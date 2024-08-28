@@ -35,7 +35,7 @@
 
 Hægt er að prófa touch virkni með [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra eða [með síma (android) tengdan við tölvu með VSCode](https://youtu.be/TaPdgj8mucI?t=213).
 
-Til að nota `devicemotion event` þá þarf vefsíðan að vera hýst á **https** server td. á Github.com eða localhost með https t.d. _Live Server extension_ í VSCode, sjá [Enabling HTTPS for Live Server](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) eða [myndband](https://www.youtube.com/watch?v=v4jgr0ppw8Q).
+Til að nota devicemotion event þá þarf vefsíðan að vera hýst á **https** server td. á Github.com eða localhost með https t.d. _Live Server extension_ í VSCode, sjá [Enabling HTTPS for Live Server](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) eða [myndband](https://www.youtube.com/watch?v=v4jgr0ppw8Q).
 
 <!--
 
