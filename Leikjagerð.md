@@ -6,8 +6,14 @@
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
 1. [Collision Detection and physics](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/collision-detection-physics) _vefgrein_
 
+<!--
+#### Hegðun og hreyfingar
+1. [p5.js (5.1 - 5.7)](https://www.youtube.com/watch?v=P_xJMH8VvAE&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM&index=38) 
+1. [How To Code Creatures](https://www.youtube.com/watch?v=aEDADLtLEbk) 
+1. [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html) 
+-->
+
 <!-- 
-- [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html) 
 - [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
 -->
 
