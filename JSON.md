@@ -8,11 +8,9 @@
 * key verður að vera með tvöföldum gæsalöppum og vera strengur
 * value geta verið; string, numbers, boolean (true/false), array, object, null
 * JSON strengir verða að vera með tvöföldum gæsalöppum
-* {}, Slaufusvigi eru utan um JSON object og innri objecta 
 * JSON hefur ekki föll
-* JSON skráarsnið er með .json endingu, MIME type fyrir JSON text er "application/json"
 * Ekki er hægt að commenta í JSON skrá
-
+* JSON skráarsnið er með .json endingu
 
 #### Kóðasýnidæmi
 
