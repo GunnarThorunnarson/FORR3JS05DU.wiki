@@ -11,8 +11,8 @@
 
 #### Vika 3 og 4
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
+1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
 #### Vika 5 og 6
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
