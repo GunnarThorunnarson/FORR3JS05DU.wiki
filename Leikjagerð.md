@@ -11,6 +11,11 @@
 1. _Ítarefni: [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html)_
 -->
 
+### Leikir (nemendur)
+- [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
+- [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
+- [Símaleikur vor 2024](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) og [verkefnalýsing](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/verkefnalysing.md)
+
 <!--
 #### Hegðun og hreyfingar
 1. [p5.js (5.1 - 5.7)](https://www.youtube.com/watch?v=P_xJMH8VvAE&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM&index=38) 
