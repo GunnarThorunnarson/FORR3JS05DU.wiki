@@ -1,3 +1,21 @@
+## State Based UI 
+Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er uppsetning (layout) uppfærð (render) í html.
+Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY).
+
+### Með state-based UI nálgun þurfum við þrjá hluti:
+
+
+1. Data object, þar sem við geymum gögnin okkar. Ath. gera skal ráð fyrir að gögnin geta breyst (dynamískt).
+   ```JavaScript
+   let data = {
+      listItems: [ 'Veterinarian', 'Beach Bum', 'Web Developer' ]
+   };
+   ```
+1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Template er fall sem vinnur með gögn og skilar markup streng.
+1. Fall til að rendera template í DOM (html síðu).
+
+---
+
 ## Sýnidæmi
 
 ### 1. String concatenation + innerHTML  
@@ -173,24 +191,7 @@ Sjá nánar [DocumentFragment](https://www.javascripttutorial.net/javascript-dom
 
 ---
 
-## State Based UI 
-Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. Þú notar JavaScript til að búa til DOM byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er uppsetning (layout) uppfærð (render) í html.
-Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY).
-
-
-### Með state-based UI nálgun þurfum við þrjá hluti:
-
-
-1. Data object, þar sem við geymum gögnin okkar. Ath. gera skal ráð fyrir að gögnin geta breyst (dynamískt).
-   ```JavaScript
-   let data = {
-      listItems: [ 'Veterinarian', 'Beach Bum', 'Web Developer' ]
-   };
-   ```
-1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Template er fall sem vinnur með gögn og skilar markup streng.
-1. Fall til að rendera template í DOM (html síðu).
-
-> Sjá nánar [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/) 
+> Ítarefni [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/) 
 
 
 <!-- 
