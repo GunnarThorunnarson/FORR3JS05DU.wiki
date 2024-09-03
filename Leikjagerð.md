@@ -37,7 +37,7 @@
 #### Leikir (nemendur)
 - [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
-- [Símaleikur vor 2024](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) og [verkefnalýsing](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/verkefnalysing.md)
+- [Símaleikur vor 2024](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) 
 
 
 ---
