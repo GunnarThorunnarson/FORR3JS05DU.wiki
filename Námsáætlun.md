@@ -6,8 +6,8 @@
 | 2. ( 26.08 - 01.09 ) |  Function expression, Arrow functions, <br> Higher-Order Functions | Object aðferðir, this | Class | 
 | 3. ( 02.09 - 09.09 ) |  Canvas | Leikjagerð | Events |  
 | 4. ( 09.09 - 15.09 ) |  Keyboard, bind() | V2 | V2 | 
-| 5. ( 16.09 - 22.09 ) |  DOM | Template | Touch events | 
-| 6. ( 23.09 - 29.09 ) |  localStorage | V3 | V3 | 
+| 5. ( 16.09 - 22.09 ) |  DOM | DOM meira | Templates | 
+| 6. ( 23.09 - 29.09 ) |  touch events | localstorage | V3 | 
 | 7. ( 30.09 - 06.10 ) |  Próf | Fetch | V4 | 
 | 8. ( 07.10 - 13.10 ) |  V4 | V4 | V4 | 
 | 9. ( 14.10 - 20.10 ) |  V4 / Námsmat | Námsmat |  | 
