@@ -7,7 +7,7 @@
 | 3. ( 02.09 - 09.09 ) |  Canvas | Leikjagerð | Events |  
 | 4. ( 09.09 - 15.09 ) |  Keyboard, bind() | V2 | V2 | 
 | 5. ( 16.09 - 22.09 ) |  DOM | DOM meira | Templates | 
-| 6. ( 23.09 - 29.09 ) |  touch events | localstorage | V3 | 
+| 6. ( 23.09 - 29.09 ) |  localstorage| touch events  | V3 | 
 | 7. ( 30.09 - 06.10 ) |  Próf | Fetch | V4 | 
 | 8. ( 07.10 - 13.10 ) |  V4 | V4 | V4 | 
 | 9. ( 14.10 - 20.10 ) |  V4 / Námsmat | Námsmat |  | 
