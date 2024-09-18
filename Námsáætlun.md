@@ -19,7 +19,7 @@
 - Verkefni 1 15% Málskipan
 - Verkefni 2 25% Tölvuleikur
 - Verkefni 3 15% Vefapp I  
-- Verkefni 4 25% Vefapp II
+- Verkefni 4 25% Vefapp (GUI) II
 - Próf       20% (Lykilmatsþáttur)
 
 <!--
