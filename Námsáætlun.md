@@ -3,7 +3,7 @@
 | Vika | Mánudagar (2x50mín) | Þriðjudagar (4x50mín) | Fimmtudagar (2x50mín) |
 | --- | --- | --- | --- |
 | 1. ( 19.08 - 25.08 ) |  Gagnategundir | Objects | Föll og scope  |  
-| 2. ( 26.08 - 01.09 ) |  Function expression, Arrow functions, <br> Higher-Order Functions | Object aðferðir, this | Class | 
+| 2. ( 26.08 - 01.09 ) |  Function expression, Arrow functions, <br> Higher-Order Functions | Object method, this | Class | 
 | 3. ( 02.09 - 09.09 ) |  Canvas | Leikjagerð | Events |  
 | 4. ( 09.09 - 15.09 ) |  Keyboard, bind() | V2 | V2 | 
 | 5. ( 16.09 - 22.09 ) |  DOM I | DOM II | Templates | 
