@@ -10,7 +10,7 @@
 | 6. ( 23.09 - 29.09 ) |  localstorage| touch events  | V3 | 
 | 7. ( 30.09 - 06.10 ) |  **Próf** | Fetch | V4 | 
 | 8. ( 07.10 - 13.10 ) |  V4 | V4 | V4 | 
-| 9. ( 14.10 - 20.10 ) |  V4 / Námsmat | Námsmat |  | 
+| 9. ( 14.10 - 20.10 ) |  V4 / Námsmat | V4 / Námsmat |  | 
 
 ---
 
