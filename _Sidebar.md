@@ -16,13 +16,13 @@
 
 #### Vika 5 og 6
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
-1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage)
 
 #### Vika 7  
-1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
-1. [Síun & array aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
+1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
+1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
+1. [Síun & array aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADun)
 
 
 
