@@ -7,8 +7,6 @@ Við þurfum að hafa [Node.js](https://nodejs.org/en/) í tölvunni, með honum
 
 <!-- Önnur leið er að nota terminal í VS Code `node skráarheiti.js` -->
 
-
-### Að keyra JavaScript skrá í vafra.
 1. Búðu til JavaScript skrá og gefðu henni heiti t.d. `app.js`
 1. Búðu til html skrá t.d. `index.html` og vísaðu á JavaScript skránna `app.js` neðst í html með að nota tagið `<script>`.
 1. Opnaðu html skránna í vafra með að tvísmella á hana eða með því að nota `open in Browser` extension.
