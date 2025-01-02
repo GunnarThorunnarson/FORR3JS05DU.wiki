@@ -1,4 +1,4 @@
-## Efnisyfirlit
+# Efnisyfirlit
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 * [Verkefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Verkefni)
 
