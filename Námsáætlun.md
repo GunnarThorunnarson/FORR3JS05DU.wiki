@@ -12,8 +12,6 @@
 | 24.02-02.03 |  Verkefni 2 | Verkefni 2 | Verkefni 2 | Verkefni 2 |  
 | 03.03-09.03 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
 
----
-
 - 7 feb. Námsmat / Miðspannarmat / Skóli lokaður
 - 3 - 4. mars. Námsmat
 - 5 mars. Starfsdagur / Skóli lokaður
