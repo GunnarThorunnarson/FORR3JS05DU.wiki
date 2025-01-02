@@ -1,6 +1,6 @@
 ### Vikuáætlun  Vor 2025
 
-| Vika ........... | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
+| Vika ............ | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
 | --- | --- | --- | --- | --- |
 | 06.01-12.01 |  Datatypes <br>  **Verkefni 1 (15%)** | Objects | Functions and scope  | Function expression |  
 | 13.01-19.01 |  Higher-Order functions | Object methods, this | Class | Array methods |  
