@@ -7,7 +7,7 @@
 | 20.01-26.01 |  **Próf 1 (15%)** | Canvas | lyklaborð | Leikjagerð |  
 | 27.01-02.02 |  **Verkefni 2 (20%)** | Verkefni 2  | Verkefni 2  | Verkefni 2  |  
 | 03.02-09.02 |  DOM fyrirspurnir | DOM meðhöndlun | Events | _Námsmat_ |  
-| 10.02-16.02 |  **Próf 2 (15%)**  |  Fetch | Template | Slider  |  
+| 10.02-16.02 |  **Próf 2 (15%)**  |  Fetch | Template | JS söfn  |  
 | 17.02-23.02 |  **Verkefni 3 (35%)** | Verkefni 3 | Verkefni 3 | Verkefni 3 |  
 | 24.02-02.03 |  Verkefni 3 | Verkefni 3 | Verkefni 3 | Verkefni 3 |  
 | 03.03-09.03 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
