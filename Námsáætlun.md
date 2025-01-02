@@ -2,7 +2,7 @@
 
 | Vika ........... | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
 | --- | --- | --- | --- | --- |
-| 06.01-12.01 |  Datatypes <br> Gagnvirkar æfingar **(15%)** | Objects | Functions and scope  | Function expression |  
+| 06.01-12.01 |  Datatypes <br>  Æfingar **(15%)** | Objects | Functions and scope  | Function expression |  
 | 13.01-19.01 |  Higher-Order functions | Object methods, this | Class | Array methods |  
 | 20.01-26.01 |  **Próf 1 (15%)** | Canvas | lyklaborð | Leikjagerð |  
 | 27.01-02.02 |  Verkefni 1 **(20%)** | Verkefni 1  | Verkefni 1  | Verkefni 1  |  
