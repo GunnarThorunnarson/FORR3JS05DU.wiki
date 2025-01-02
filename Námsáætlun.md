@@ -5,11 +5,11 @@
 | 06.01-12.01 |  Datatypes | Objects | Functions and scope  | Function expression |  
 | 13.01-19.01 |  Higher-Order functions | Object methods, this | Class | Array methods |  
 | 20.01-26.01 |  **Próf 1** | Canvas | lyklaborð | Leikjagerð |  
-| 27.01-02.02 |  V1 | V1 | V1 | V1 |  
+| 27.01-02.02 |  Verkefni 1 | Verkefni 1  | Verkefni 1  | Verkefni 1  |  
 | 03.02-09.02 |  DOM fyrirspurnir | DOM meðhöndlun | Events | _Námsmat_ |  
 | 10.02-16.02 |   **Próf 2**  |  Fetch | Template | Slider  |  
-| 17.02-23.02 |  V2 | V2 | V2 | V2 |  
-| 24.02-02.03 |  V2 | V2 | V2 | V2 |  
+| 17.02-23.02 |  Verkefni 2 | Verkefni 2 | Verkefni 2 | Verkefni 2 |  
+| 24.02-02.03 |  Verkefni 2 | Verkefni 2 | Verkefni 2 | Verkefni 2 |  
 | 03.03-09.03 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
 
 ---
