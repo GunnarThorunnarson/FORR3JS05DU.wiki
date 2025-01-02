@@ -19,7 +19,7 @@
 ---
 
 ### Námsmat
-- Gagnvirkar æfingar 15%
+- Æfingar 15%
 - Próf 1 15%
 - Verkefni 1 Tölvuleikur 20% 
 - Próf 2 15%
