@@ -1,5 +1,3 @@
-#### Array methods
-
 - [JavaScript 30](https://javascript30.com/)
   - Day 4:    Array Cardio Day 1 (23 mín)
   - Day 7:    Array Cardio Day 2 (some, every, find) (7 mín)
