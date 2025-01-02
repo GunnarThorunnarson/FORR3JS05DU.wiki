@@ -1,2 +1,2 @@
 
-JavaScript - Tölvubraut - Tækniskólinn_
+_JavaScript - Tölvubraut - Tækniskólinn_
