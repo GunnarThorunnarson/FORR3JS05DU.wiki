@@ -45,7 +45,6 @@
 - [Gyro símaleikur vor 2024](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) 
 -->
 
----
 
 <!-- 1. [Animating Elements](https://www.youtube.com/watch?v=yq2au9EfeRQ&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=3) _myndband_ -->
 
