@@ -1,4 +1,4 @@
-### Vikuáætlun  Vor 2025
+### Vikuáætlun  Vor 2025 (spönn 1)
 
 | Vika .............. | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
 | --- | --- | --- | --- | --- |
