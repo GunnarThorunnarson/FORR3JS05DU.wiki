@@ -33,10 +33,12 @@
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman) _með tilemap_
 -->
 
-
+<!--
 #### Leikir (nemendur)
 - [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
+-->
+
 <!--
 - [Gyro símaleikur vor 2024](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) 
 -->
