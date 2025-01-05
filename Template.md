@@ -2,7 +2,7 @@
 Staða (state) eru gögn á ákveðnum tímapunkti, þe. núverandi staða á gögnunum þínum. Þú notar JavaScript til að búa til DOM (HTML & CSS) byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er uppsetning (layout) uppfærð (render) í html.
 Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY).
 
-### Með state-based UI nálgun þurfum við þrjá hluti:
+Með state-based UI nálgun þurfum við þrjá hluti:
 
 
 1. Data object, þar sem við geymum gögnin okkar. Ath. gera skal ráð fyrir að gögnin geta breyst (dynamískt).
