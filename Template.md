@@ -148,7 +148,6 @@ Sjá einnig [append vs appendChild](https://dev.to/prof3ssorst3v3/dom-methods-ap
 ### 7. createElement API + template literal + map 
 
 ```JavaScript
-
 // Data object
 let data = {
 	products: [ { item: 'Vara 1', price: 1000 }, { item: 'Vara 2',  price: 9000 } ]
@@ -163,9 +162,10 @@ function template(data){
     	return li;
     });
     ulNode.append(...nodes) // Bætum li við ul með append og spread syntax.
-    document.body.append(ulNode); // Birtum lista í html.
+    return ulNode;
 }
-template(data.products);
+let tmpl = template(data.products);
+document.body.append(tmpl); // Birtum lista í html.
 ```
 Sjá nánar [Rest parameters and spread syntax](https://javascript.info/rest-parameters-spread#spread-syntax)
 
