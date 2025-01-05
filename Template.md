@@ -21,6 +21,7 @@ Með state-based UI nálgun þurfum við þrjá hluti:
 ### 1. String concatenation + innerHTML  
 
 ```JavaScript
+
 const headingText = 'I am a heading!';
 const markup = '<div><h1>' + headingText + '</h1></div>';
 
@@ -55,22 +56,22 @@ document.body.innerHTML = markup;
 ### 3. Nested Template literals + [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) + [join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join#:~:text=The%20join()%20method%20creates,returned%20without%20using%20the%20separator.) + innerHTML
 
 ```JavaScript
+// Data
 const dogs = [
     { name: 'Snickers', age: 2 },
     { name: 'Hugo', age: 8 },
     { name: 'Sunny', age: 1 }
 ];
 
-/*  
-  map skilar fylki. 
-  join aðferð býr til streng úr stökum í fylki. 
-*/
+
+// Template
+// map skilar fylki. join býr til streng úr stökum í fylki. 
 const markup = `
     <ul class="dogs">
         ${dogs.map(dog => `<li> ${dog.name} is ${dog.age * 7} </li>`).join('')}
     </ul>
 `;
-
+// Render
 document.body.innerHTML = markup;
 ```
 Sjá nánari kóðaskýringar á  [.join()](https://www.javascripttutorial.net/javascript-array-join/) og [Templating html with template strings](https://wesbos.com/template-strings-html/)
@@ -102,13 +103,13 @@ document.body.innerHTML = markup;
 ### 5. Template literal + data object + function + innerHTML
 
 ```JavaScript
-
+// Data
 const person = {
     name: 'Gunnar',
     position: 'teacher',
     courses: ['JS', 'HTML', 'CSS']
 }
-
+// Template
 const markup = `
  <div class="person">
     <h3>${person.name}</h3>
@@ -122,7 +123,7 @@ const markup = `
 function tempList(arr) {
     return arr.map( item => { return `<li>${item}</li>`; } ).join('');
 }
-
+// Render
 document.body.innerHTML = markup;
 ```
 
@@ -153,7 +154,7 @@ let data = {
 	products: [ { item: 'Vara 1', price: 1000 }, { item: 'Vara 2',  price: 9000 } ]
 };
 
-// data er array með item og price
+// Template 
 function template(data){
     let ulNode = document.createElement('ul');
     let nodes = data.map(obj => {
@@ -175,15 +176,17 @@ Sjá nánar [Rest parameters and spread syntax](https://javascript.info/rest-par
 Hægt er að nota document fragments (sem eyðist eftir notkun) í stað þess að búa til div element sem ílát (e. container).
 
 ```JavaScript
+// Data
 let fruits = ['Apple', 'Orange', 'Banana', 'Melon']
-let fragment = new DocumentFragment() // document.createDocumentFragment();
 
+// Template
+let fragment = new DocumentFragment() // document.createDocumentFragment();
 fruits.forEach(function (fruit) {
   let li = document.createElement('li')
   li.textContent = fruit
   fragment.append(li)
 })
-
+// Render
 document.body.prepend(fragment);
 
 ```
