@@ -3,7 +3,7 @@
 | Vika .............. | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
 | --- | --- | --- | --- | --- |
 | 06.01-12.01 |  Datatypes <br>  **Verkefni 1 (15%)** | Objects | Functions and scope  | Function expression |  
-| 13.01-19.01 |  Higher-Order functions | Object methods, this | Class | Array methods |  
+| 13.01-19.01 |  Object methods og this | Class | V1 | V1 |  
 | 20.01-26.01 |  **Próf 1 (15%)** | Canvas | Lyklaborð | Leikjagerð |  
 | 27.01-02.02 |  **Verkefni 2 (20%)** | Verkefni 2  | Verkefni 2  | Verkefni 2  |  
 | 03.02-09.02 |  DOM fyrirspurnir | DOM meðhöndlun | Events | _Námsmat_ |  
