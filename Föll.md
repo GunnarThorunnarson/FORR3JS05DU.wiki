@@ -9,7 +9,6 @@
 1. [Object methods, og `this`](https://javascript.info/object-methods)
 
 
----
 
 <!--
  
