@@ -6,9 +6,9 @@
 - [Use .map(), .reduce(), and .filter()](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
 - [Use .some() and .find()](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
 - [sort](https://www.javascripttutorial.net/javascript-array-sort/) og [join](https://www.javascripttutorial.net/javascript-array-join/)
-- [filter with array of objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/staticFilter.js)
 
 <!--
+- [filter with array of objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/staticFilter.js)
 - [CSS display og JavaScript](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/show_hide.html) 
 - [How to show and hide elements with vanilla JavaScript](https://gomakethings.com/how-to-show-and-hide-elements-with-vanilla-javascript/)
 -->
