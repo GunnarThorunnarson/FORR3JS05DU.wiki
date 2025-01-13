@@ -11,9 +11,11 @@
 
 ---
 
+<!--
+ 
 >_ítarefni [Understanding Higher-Order Functions](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad) og [EloquentJS](https://eloquentjavascript.net/05_higher_order.html)_
 
-
+-->
 
 <!--
 - [MDN: Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
