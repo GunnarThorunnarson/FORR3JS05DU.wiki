@@ -12,5 +12,5 @@
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
 1. [Event Delegation  (Event listener á parent element)](https://codepen.io/gunnith/pen/MyjQbm?editors=1010)
 1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm)
-1. [Keyboard Events](https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/Leikjagerd/keyboard.html)
-
+1. [Keyboard Events](https://www.codeguage.com/courses/js/events-keyboard-events) 
+1. [Keyboard Events](https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/) _vefgrein_
