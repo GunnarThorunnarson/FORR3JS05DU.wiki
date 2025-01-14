@@ -26,8 +26,6 @@
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
 -->
 
-<br>
-
 ---
 
 #### Tutorials _(ítarefni)_
