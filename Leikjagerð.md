@@ -22,7 +22,7 @@
 
 ---
 
-### Leikir (nemendur)
+#### Leikir (nemendur)
 - [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
 
