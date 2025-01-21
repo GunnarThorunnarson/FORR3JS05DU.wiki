@@ -20,11 +20,11 @@
 1. [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
 -->
 
-<!--
-### Pacman (nemendur)
+---
+
+### Leikir (nemendur)
 - [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
--->
 
 ---
 
