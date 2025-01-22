@@ -4,9 +4,11 @@
 1. [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
 
 #### Stjórnun 
-- [Keyboard events](https://www.codeguage.com/courses/js/events-keyboard-events)
 - [Keyboard: vefgrein](https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/)
 - [Keyboard kóðadæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/Leikjagerd/keyboard.html)
+
+<!-- [Keyboard events](https://www.codeguage.com/courses/js/events-keyboard-events) -->
+
 
 #### Árekstur (Collision detection)
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
