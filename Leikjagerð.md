@@ -20,9 +20,12 @@
 #### Tutorials 
 - [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
 - [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
+- [Franks laboratory](https://www.youtube.com/@Frankslaboratory/featured)
+
+<!--
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman) _með **tilemap**_
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman) _með **tilemap**_
-- [Franks laboratory](https://www.youtube.com/@Frankslaboratory/featured)
+-->
 
 #### Leikir (nemendur)
 <!-- - [V2024: Gyro símaleikur](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) -->
