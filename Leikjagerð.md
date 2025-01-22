@@ -1,4 +1,4 @@
-#### Animation
+#### Kvikun (Animation)
 1. [Animating Elements](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) _kóðadæmi_
 1. [Bouncing balls](https://mdn.github.io/learning-area/javascript/oojs/bouncing-balls/index-finished.html), [vefgrein](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [kóðaskrár](https://github.com/mdn/learning-area/tree/main/javascript/oojs/bouncing-balls)
 1. [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
@@ -6,7 +6,7 @@
 #### Stjórnun
 1. [Keyboard](https://www.codeguage.com/courses/js/events-keyboard-events) og [vefgrein](https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/) 
 
-#### Collision detection
+#### Árekstur (Collision detection)
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
 1. [Collision Detection and physics](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/collision-detection-physics) _vefgrein_
 
