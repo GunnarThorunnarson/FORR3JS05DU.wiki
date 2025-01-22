@@ -3,21 +3,18 @@
 1. [Bouncing balls](https://mdn.github.io/learning-area/javascript/oojs/bouncing-balls/index-finished.html), [vefgrein](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [kóðaskrár](https://github.com/mdn/learning-area/tree/main/javascript/oojs/bouncing-balls)
 1. [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
 
+#### Stjórnun
+1. [Keyboard](https://www.codeguage.com/courses/js/events-keyboard-events) og [vefgrein](https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/) 
+
 #### Collision detection
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
 1. [Collision Detection and physics](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/collision-detection-physics) _vefgrein_
 
+> _Ítarefni: [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html)_
+
 <!--
 1. [Collision Detection Between Rectangles](https://www.youtube.com/watch?v=r0sy-Cr6WHY) _myndband_
 1. _Ítarefni: [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html)_
--->
-
-<!--
-#### Hegðun og hreyfingar
-1. [p5.js (5.1 - 5.7)](https://www.youtube.com/watch?v=P_xJMH8VvAE&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM&index=38) 
-1. [How To Code Creatures](https://www.youtube.com/watch?v=aEDADLtLEbk) 
-1. [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html) 
-1. [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
 -->
 
 ---
@@ -37,9 +34,11 @@
 -->
 
 <!--
-#### Leikir (nemendur)
-- [PacMan vor 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
-- [PacMan haust 2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
+#### Hegðun og hreyfingar
+1. [p5.js (5.1 - 5.7)](https://www.youtube.com/watch?v=P_xJMH8VvAE&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM&index=38) 
+1. [How To Code Creatures](https://www.youtube.com/watch?v=aEDADLtLEbk) 
+1. [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html) 
+1. [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
 -->
 
 <!--
