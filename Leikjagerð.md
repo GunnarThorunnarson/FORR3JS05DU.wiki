@@ -9,7 +9,8 @@
 #### Tutorials 
 - [Bouncing balls](https://mdn.github.io/learning-area/javascript/oojs/bouncing-balls/index-finished.html), [vefgrein](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [kóðaskrár](https://github.com/mdn/learning-area/tree/main/javascript/oojs/bouncing-balls)
 - [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
-- [Franks laboratory](https://www.youtube.com/@Frankslaboratory/featured)
+
+> _Ítarefni:  [Franks laboratory](https://www.youtube.com/@Frankslaboratory/featured)
 
 <!--
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman) _með **tilemap**_
