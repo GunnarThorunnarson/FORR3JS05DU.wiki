@@ -22,6 +22,8 @@
 - [V2023: PacMan](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [H2023: PacMan](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
 
+> ath. þessir leikir eru með mismunandi útfærslur og ekki sömu kröfur 
+
 <!--
 #### Hegðun og hreyfingar
 1. [p5.js (5.1 - 5.7)](https://www.youtube.com/watch?v=P_xJMH8VvAE&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM&index=38) 
