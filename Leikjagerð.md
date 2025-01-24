@@ -24,24 +24,3 @@
 
 > ath. þessir leikir eru með mismunandi útfærslur og ekki sömu kröfur 
 
-<!--
-#### Hegðun og hreyfingar
-1. [p5.js (5.1 - 5.7)](https://www.youtube.com/watch?v=P_xJMH8VvAE&list=PLRqwX-V7Uu6ZV4yEcW3uDwOgGXKUUsPOM&index=38) 
-1. [How To Code Creatures](https://www.youtube.com/watch?v=aEDADLtLEbk) 
-1. [Gravity](https://www.youtube.com/watch?v=3b7FyIxWW94&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=5)
-1. [Animating Elements](https://www.youtube.com/watch?v=yq2au9EfeRQ&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=3) _myndband_ 
--->
-
-<!-- 
-- [Bouncing balls II](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Adding_bouncing_balls_features) 
-- [chris rect. collision](https://www.youtube.com/watch?v=_MyPLZSGS3s&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=8)
-- [2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection) _útskýring_
-- Ball Collision [Part I](https://www.youtube.com/watch?v=XYzA_kPWyJ8&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=6&t=145s), [Part II](https://www.youtube.com/watch?v=789weryntzM&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=7)
-- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs), [Sensors for the web](https://web.dev/generic-sensor/), [W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
-- [Interacting with the Canvas](https://www.youtube.com/watch?v=vxljFhP2krI&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&index=4) _mús og function smið framhald af Animation Elements_ 
-- [Asteroids (1979 Atari)](https://www.youtube.com/watch?v=H9CSWMxJx84) 
-- [Javascript Side Scroller Game Tutorial](https://www.youtube.com/watch?v=7JtLHJbm0kA&t=0s)
-- [Snake (vefgrein)](https://dev.to/nitdgplug/learn-javascript-through-a-game-1beh)
-- [2D breakout game (vefgrein)](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_Breakout_game_pure_JavaScript)
--->
-
