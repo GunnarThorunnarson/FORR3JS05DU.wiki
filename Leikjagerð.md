@@ -1,4 +1,4 @@
-1. [Einföld kóðadæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
+1. [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Leikjagerd) 
 1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
 1. [Develop an HTML5 game](https://spicyyoghurt.com/tutorials/html5-javascript-game-development/develop-a-html5-javascript-game) 
 
