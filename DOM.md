@@ -64,7 +64,6 @@
 
 -->
 
-<!--
 
 ---
 
@@ -106,6 +105,3 @@ _append(), prepend(), appendChild(), after(), before(), insertAfter(), insertBef
 1. Settu þetta yfir í html (ekki nota innerHTML).
 
 Pæling: Hvað gerir OuterHTML?
-
-
--->
