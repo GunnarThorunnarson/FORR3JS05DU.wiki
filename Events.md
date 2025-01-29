@@ -5,6 +5,7 @@
 1. [JavaScript Visualized: Event Loop](https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif)
 1. [Using bind()](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e) og [myndband](https://www.youtube.com/watch?v=sxRnmKldiBs)
 
+> Ítarefni: [Events](https://www.codeguage.com/courses/js/events-basics)
 
 #### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/gunnith/pen/YzdVjJr)
