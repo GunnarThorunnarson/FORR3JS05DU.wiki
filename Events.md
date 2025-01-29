@@ -14,3 +14,9 @@
 1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm) _skoða sýnidæmin_
 
 > Ítarefni: [Events](https://www.codeguage.com/courses/js/events-basics)
+
+---
+
+#### Todo List (æfingarverkefni)
+- [Simple Todo List](https://courses.webdevsimplified.com/view/courses/javascript-simplified-beginner/521736-Basic-DOM/1510717-43-Simple-Todo-List) 
+- [Todo App From Start To Finish](https://codingthesmartway.com/building-a-vanilla-javascript-todo-app-from-start-to-finish-ep-1-introduction-project-setup/) _(5 myndbönd)_ 
