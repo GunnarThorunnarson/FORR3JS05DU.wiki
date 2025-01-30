@@ -17,40 +17,12 @@
 
 ---
 
-<!--
-
-### Algengar DOM aðferðir til að velja.
-
-| Aðferð |  Skilar | Athugasemd | 
-| --- | --- | --- | 
-| [document.getElementById("id")](https://javascriptbook.com/code/c05/get-element-by-id.html) |  stak  | hraðvirkust | 
-| [Element.querySelector("CSS")](https://javascriptbook.com/code/c05/query-selector.html) |  stak  | skilar fyrsta staki sem hún finnur sem passar við CSS selector | 
-| Element.querySelectorAll("CSS") |  static NodeList  | skilar öllum stökum sem passa við CSS selector | 
-| Element.getElementsByClassName <br> *.getElementsByTagName| HTML Collection  | skilar öllum stökum  | 
-|  |  |  |  
-
-### Algengar DOM aðferðir til að lesa/skrifa/breyta/eyða.
-
-| Aðferð |  demo | athugasemd | kóðasýnidæmi | 
-| --- | --- | --- | --- | 
-| Node.nodeValue | `node.firstChild.nodeValue;`  | vinnur með texta, firstChild vísar á textann |  [kóði](https://javascriptbook.com/code/c05/node-value.html) |  
-|  |  |  |  |  
-|  |  |  |  |  
-
-### Algengar DOM aðferðir til að vinna með CSS og attribute.
-
-| Aðferð |  Skilar | Athugasemd | 
-| --- | --- | --- | 
-
----
-
--->
-
 ### DOM vefgreinar 
-1. [Codeguage: DOM](https://www.codeguage.com/courses/js/html-dom-introduction) _Basics, Nodes, Elements, Attributes, Selecting Elements_
+1. [Codeguage: HTML DOM](https://www.codeguage.com/courses/js/html-dom-introduction) _Basics, Nodes, Elements, Attributes, Selecting Elements_
 1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(sýnidæmi)_
 
 > _Ítarefni: [javascript.info: DOM](https://javascript.info/document)_
+
 
 <!--
 1. Myndbönd
