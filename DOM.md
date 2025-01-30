@@ -46,8 +46,13 @@
 
 -->
 
-### DOM vefgreinar og myndbönd
+### DOM (vefgreinar) 
+1. [codeguage: DOM](https://www.codeguage.com/courses/js/html-dom-basics) _Basics, Nodes, Elements, Attributes, Selecting Elements_
+1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(sýnidæmi)_
 
+> _Ítarefni: [javascript.info: DOM](https://javascript.info/document)_
+
+<!--
 1. Myndbönd
    1. [Selecting & Changing Website Elements (DOM manipulation)](https://www.youtube.com/watch?v=eaLKqoB9Fu0&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=1)
    1. [CSS styles in JavaScript (setting and getting) ](https://www.youtube.com/watch?v=z_mSgK-6pOQ&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=2)
@@ -55,11 +60,5 @@
    1. [Intro to DOM](https://www.freecodecamp.org/news/what-is-the-dom-document-object-model-meaning-in-javascript/)
    1. [7 Methods That Aid DOM Manipulation](https://dev.to/desoga/7-javascript-methods-that-aids-dom-manipulation-kkj)
    1. [innerHTML vs createElement](https://www.javascripttutorial.net/javascript-dom/javascript-innerhtml-vs-createelement/) 
-   1. [Mastering DOM manipulation with vanilla JavaScript](https://phuoc.ng/collection/html-dom/) (tonn af sýnidæmum)
-
-> Ítarefni [javascript.info: DOM](https://javascript.info/document) og [codeguage: DOM](https://www.codeguage.com/courses/js/html-dom-basics)
-
-<!--
    1. [Samanburður á DOM Selectors](https://dev.to/wlytle/performance-tradeoffs-of-queryselector-and-queryselectorall-1074)
-
 -->
