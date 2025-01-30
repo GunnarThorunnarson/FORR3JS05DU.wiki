@@ -47,7 +47,7 @@
 -->
 
 ### DOM (vefgreinar) 
-1. [Codeguage: DOM](https://www.codeguage.com/courses/js/html-dom-basics) _Basics, Nodes, Elements, Attributes, Selecting Elements_
+1. [Codeguage: DOM](https://www.codeguage.com/courses/js/html-dom-introduction) _Basics, Nodes, Elements, Attributes, Selecting Elements_
 1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(sýnidæmi)_
 
 > _Ítarefni: [javascript.info: DOM](https://javascript.info/document)_
