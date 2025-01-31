@@ -3,6 +3,7 @@
 1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation_
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
 
+> Ítarefni: [javascript.info: Events]()
 <!--
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
@@ -14,7 +15,8 @@
 1. [Event Listener (nánari útfærslur)](https://codepen.io/gunnith/pen/EKgoZy)
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
 1. [Event Delegation  (Event listener á parent element)](https://codepen.io/gunnith/pen/MyjQbm?editors=1010)
-1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm) _skoða sýnidæmin_
+1. [Object handlers](https://javascript.info/introduction-browser-events#object-handlers-handleevent)
+1. [Handling Events](https://eloquentjavascript.net/15_event.html#c_+CJF+cvKTm) _fleiri sýnidæmi_
 
 
 
