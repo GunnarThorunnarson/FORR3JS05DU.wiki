@@ -3,7 +3,8 @@
 1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation_
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
 
-> Ítarefni: [javascript.info: Events]()
+> _Ítarefni: [javascript.info: Introduction to Events](https://javascript.info/events)
+
 <!--
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
