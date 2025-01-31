@@ -1,4 +1,4 @@
-### Vefgreinar
+#### Vefgreinar
 1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
 1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation_
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
@@ -9,7 +9,7 @@
 1. [Using bind()](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e) og [myndband](https://www.youtube.com/watch?v=sxRnmKldiBs)
 -->
 
-### Kóðasýnidæmi
+#### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/gunnith/pen/YzdVjJr)
 1. [Event Listener (nánari útfærslur)](https://codepen.io/gunnith/pen/EKgoZy)
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
@@ -20,6 +20,6 @@
 
 ---
 
-### TodoList tutorial (DOM og Events) 
+#### TodoList tutorial (DOM og Events) 
 - [Simple Todo List](https://courses.webdevsimplified.com/view/courses/javascript-simplified-beginner/521736-Basic-DOM/1510717-43-Simple-Todo-List) _(myndband)_
 - [Todo App From Start To Finish](https://codingthesmartway.com/building-a-vanilla-javascript-todo-app-from-start-to-finish-ep-1-introduction-project-setup/) _(5 myndbönd)_ 
