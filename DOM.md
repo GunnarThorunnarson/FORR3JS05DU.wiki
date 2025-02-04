@@ -17,11 +17,11 @@
 
 ---
 
-### DOM vefgreinar 
+### DOM vefgreinar  
+1. [JavaScript in the Browser: How the DOM and Events Work](JavaScript in the Browser – How the Document Object Model (DOM) and Events Work) _vefgrein_
 1. [Codeguage: HTML DOM](https://www.codeguage.com/courses/js/html-dom-introduction) _Basics, Nodes, Elements, Attributes, Selecting Elements_
-1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(sýnidæmi)_
-
-> _Ítarefni: [javascript.info: DOM](https://javascript.info/document)_
+1. [javascript.info: DOM](https://javascript.info/document)
+1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(ýmis sýnidæmi)_
 
 
 <!--
