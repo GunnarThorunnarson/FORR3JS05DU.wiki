@@ -1,7 +1,7 @@
 #### Vefgreinar
 1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
 1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation, Mouse Events, Keyboard Events_
-1. [javascript.info: Introduction to Events](https://javascript.info/events)
+1. [javascript.info: Introduction to Events](https://javascript.info/events) og [UI Events](https://javascript.info/event-details) _mouse og keyboard_
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
 
 
