@@ -6,8 +6,8 @@
 | 13.01-19.01 |  Object methods og this | Class | V1 | V1 |  
 | 20.01-26.01 |  **Próf 1 (15%)** | Canvas | Kvikun | Leikjagerð |  
 | 27.01-02.02 |  **Verkefni 2 (20%)** | Verkefni 2  | Verkefni 2  | Verkefni 2  |  
-| 03.02-09.02 |  DOM fyrirspurnir | DOM meðhöndlun | Events | _Námsmat_ |  
-| 10.02-16.02 |  **Próf 2 (15%)**  |  JSON & Fetch | Template | JS söfn  |  
+| 03.02-09.02 |  DOM fyrirspurnir | DOM meðhöndlun | _óveður_ | _Námsmat_ |  
+| 10.02-16.02 |  Events | **Próf 2 (15%)** | JSON & Fetch | Template |  
 | 17.02-23.02 |  **Verkefni 3 (35%)** | Verkefni 3 | Verkefni 3 | Verkefni 3 |  
 | 24.02-02.03 |  Verkefni 3 | Verkefni 3 | Verkefni 3 | Verkefni 3 |  
 | 03.03-09.03 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
