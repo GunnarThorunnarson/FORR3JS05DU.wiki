@@ -65,7 +65,7 @@ const dogs = [
 
 
 // Template
-// Array.map býr til nýtt fylki, en Array.join býr til streng úr stökum í fylkinu og tengir þá saman í einn streng. 
+// Array.map býr til array, Array.join býr til streng úr items í array og tengir þá saman í einn streng. 
 const markup = `<ul class="dogs">${dogs.map(dog => `<li>${dog.name} is ${dog.age * 7}</li>`).join('')}</ul>`; 
 
 // Render
