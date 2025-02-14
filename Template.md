@@ -148,9 +148,7 @@ document.body.append(container);
 
 ```JavaScript
 // Data 
-let data = {
-	products: [ { item: 'Vara 1', price: 1000 }, { item: 'Vara 2',  price: 9000 } ]
-};
+let data = { products: [ { item: 'Vara 1', price: 1000 }, { item: 'Vara 2',  price: 9000 } ] };
 
 // Template 
 function template(data){
