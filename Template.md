@@ -38,14 +38,12 @@ document.body.innerHTML = markup;
 ```JavaScript
 // Data
 const headingText = 'I am a heading!';
-
 // Template
 const markup = `
     <div>
-        <h1> ${headingText} </h1>
+        <h1>${headingText}</h1>
     </div>
 `;
-
 // Render
 document.body.innerHTML = markup;
 ```
