@@ -65,12 +65,9 @@ const dogs = [
 
 
 // Template
-// Við fáum streng. map býr til nýtt fylki, en join býr til streng úr stökum í fylkinu og tengir þá saman. 
-const markup = `
-    <ul class="dogs">
-        ${dogs.map(dog => `<li> ${dog.name} is ${dog.age * 7} </li>`).join('')}
-    </ul>
-`;
+// Við fáum streng. Array.map býr til nýtt fylki, en Array.join býr til streng úr stökum í fylkinu og tengir þá saman. 
+const markup = `<ul class="dogs">${dogs.map(dog => `<li>${dog.name} is ${dog.age * 7}</li>`).join('')}</ul>`;
+
 // Render
 document.body.innerHTML = markup;
 ```
