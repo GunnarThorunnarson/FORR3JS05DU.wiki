@@ -65,7 +65,7 @@ const dogs = [
 
 
 // Template
-// map skilar fylki. join býr til streng úr stökum í fylki. 
+// Við fáum streng. map býr til nýtt fylki, en join býr til streng úr stökum í fylkinu og tengir þá saman. 
 const markup = `
     <ul class="dogs">
         ${dogs.map(dog => `<li> ${dog.name} is ${dog.age * 7} </li>`).join('')}
@@ -74,7 +74,7 @@ const markup = `
 // Render
 document.body.innerHTML = markup;
 ```
-Sjá nánari kóðaskýringar á  [.join()](https://www.javascripttutorial.net/javascript-array-join/) og [Templating html with template strings](https://wesbos.com/template-strings-html/)
+> Sjá nánari kóðaskýringar á  [.join()](https://www.javascripttutorial.net/javascript-array-join/) og [Templating html with template strings](https://wesbos.com/template-strings-html/)
 
 ---
 
@@ -141,7 +141,7 @@ heading.append(content);
 container.append(heading);
 document.body.append(container);
 ```
-Sjá einnig [append vs appendChild](https://dev.to/prof3ssorst3v3/dom-methods-append-vs-appendchild-1lf3)
+> Sjá einnig [append vs appendChild](https://dev.to/prof3ssorst3v3/dom-methods-append-vs-appendchild-1lf3)
 
 ---
 
@@ -167,7 +167,7 @@ function template(data){
 let tmpl = template(data.products);
 document.body.append(tmpl); // Birtum lista í html.
 ```
-Sjá nánar [Rest parameters and spread syntax](https://javascript.info/rest-parameters-spread#spread-syntax)
+> Sjá nánar [Rest parameters and spread syntax](https://javascript.info/rest-parameters-spread#spread-syntax)
 
 ---
 
@@ -190,7 +190,7 @@ fruits.forEach(function (fruit) {
 document.body.prepend(fragment);
 
 ```
-Sjá nánar [DocumentFragment](https://www.javascripttutorial.net/javascript-dom/javascript-documentfragment/)
+> Sjá nánar [DocumentFragment](https://www.javascripttutorial.net/javascript-dom/javascript-documentfragment/)
 
 ---
 
