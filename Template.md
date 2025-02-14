@@ -102,6 +102,7 @@ const person = {
     position: 'teacher',
     courses: ['JS', 'HTML', 'CSS']
 }
+
 // Template
 const markup = `
  <div class="person">
