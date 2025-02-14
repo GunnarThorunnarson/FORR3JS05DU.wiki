@@ -21,17 +21,11 @@ Með state-based UI nálgun þurfum við þrjá hluti:
 ### 1. String concatenation + innerHTML  
 
 ```JavaScript
-
+// Data
 const headingText = 'I am a heading!';
+// Template
 const markup = '<div><h1>' + headingText + '</h1></div>';
-
-// eða ...
-
-const markup = 
-  '<div>' +
-    '<h1>' + headingText + '</h1>' +
-  '</div>';
-
+// Render
 document.body.innerHTML = markup;
 ```
 > Ath. Þegar unnið er með InnerHTML og inntak frá notanda þá þarf að koma í veg fyrir XSS árásir með nota sanitizer fall eins og [DOMPurify](https://github.com/cure53/DOMPurify). 
@@ -42,13 +36,17 @@ document.body.innerHTML = markup;
 ### 2. [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) + innerHTML 
 
 ```JavaScript
+// Data
 const headingText = 'I am a heading!';
+
+// Template
 const markup = `
     <div>
         <h1> ${headingText} </h1>
     </div>
 `;
 
+// Render
 document.body.innerHTML = markup;
 ```
 ---
@@ -63,7 +61,6 @@ const dogs = [
     { name: 'Sunny', age: 1 }
 ];
 
-
 // Template
 // Array.map býr til array, Array.join býr til streng úr items í array og tengir þá saman í einn streng. 
 const markup = `<ul class="dogs">${dogs.map(dog => `<li>${dog.name} is ${dog.age * 7}</li>`).join('')}</ul>`; 
@@ -77,21 +74,22 @@ document.body.innerHTML = markup;
 
 ### 4. Template literals + map + [Ternary](https://gomakethings.com/ternary-operators/) + innerHTML
 
-
-
 Það er ekki hægt að nota `if` í template literals en það er hægt að nota `ternary`. <br>
 
-
 ```JavaScript
+// Data
 let wizards = ['Hermione', 'Neville', 'Gandalf', 'Radagast'];
+
+// State
 let showHeading = true;
+
+// Template
 let markup = `
     ${showHeading ? '<h1>Awesome Wizards</h1>' : ''}
-	<ul>
-		${wizards.map( wizard => { return `<li>${wizard}</li>`; } ).join('')}
-    </ul>
+	<ul>${wizards.map( wizard => { return `<li>${wizard}</li>`; } ).join('')}</ul>
 `;
-    
+
+// Render    
 document.body.innerHTML = markup;
 ```
 
@@ -120,6 +118,7 @@ const markup = `
 function tempList(arr) {
     return arr.map( item => { return `<li>${item}</li>`; } ).join('');
 }
+
 // Render
 document.body.innerHTML = markup;
 ```
@@ -129,13 +128,17 @@ document.body.innerHTML = markup;
 ### 6. createElement + append
 
 ```JavaScript
+// Data
 const headingText = 'I am a heading!';
+
+// Template
 const container = document.createElement('div');
 const heading = document.createElement('h1');
 const content = document.createTextNode(headingText)
-
 heading.append(content);
 container.append(heading);
+
+// Render
 document.body.append(container);
 ```
 > Sjá einnig [append vs appendChild](https://dev.to/prof3ssorst3v3/dom-methods-append-vs-appendchild-1lf3)
@@ -145,7 +148,7 @@ document.body.append(container);
 ### 7. createElement API + template literal + map 
 
 ```JavaScript
-// Data object
+// Data 
 let data = {
 	products: [ { item: 'Vara 1', price: 1000 }, { item: 'Vara 2',  price: 9000 } ]
 };
@@ -162,6 +165,8 @@ function template(data){
     return ulNode;
 }
 let tmpl = template(data.products);
+
+// Render
 document.body.append(tmpl); // Birtum lista í html.
 ```
 > Sjá nánar [Rest parameters and spread syntax](https://javascript.info/rest-parameters-spread#spread-syntax)
@@ -183,6 +188,7 @@ fruits.forEach(function (fruit) {
   li.textContent = fruit
   fragment.append(li)
 })
+
 // Render
 document.body.prepend(fragment);
 
