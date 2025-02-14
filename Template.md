@@ -14,6 +14,8 @@ Með state-based UI nálgun þurfum við þrjá hluti:
 1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Template er fall sem vinnur með gögn og skilar markup streng.
 1. Fall til að rendera template í DOM (html síðu).
 
+> Ítarefni: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/) 
+
 ---
 
 ## Sýnidæmi
@@ -194,7 +196,6 @@ document.body.prepend(fragment);
 
 ---
 
-> Ítarefni [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/) 
 
 
 <!-- 
