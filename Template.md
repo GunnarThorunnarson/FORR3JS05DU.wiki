@@ -65,13 +65,13 @@ const dogs = [
 
 
 // Template
-// Við fáum streng. Array.map býr til nýtt fylki, en Array.join býr til streng úr stökum í fylkinu og tengir þá saman. 
-const markup = `<ul class="dogs">${dogs.map(dog => `<li>${dog.name} is ${dog.age * 7}</li>`).join('')}</ul>`;
+// Array.map býr til nýtt fylki, en Array.join býr til streng úr stökum í fylkinu og tengir þá saman í einn streng. 
+const markup = `<ul class="dogs">${dogs.map(dog => `<li>${dog.name} is ${dog.age * 7}</li>`).join('')}</ul>`; 
 
 // Render
 document.body.innerHTML = markup;
 ```
-> Sjá nánari kóðaskýringar á  [.join()](https://www.javascripttutorial.net/javascript-array-join/) og [Templating html with template strings](https://wesbos.com/template-strings-html/)
+> Sjá nánar [.join()](https://www.javascripttutorial.net/javascript-array-join/) og [Templating html with template strings](https://wesbos.com/template-strings-html/)
 
 ---
 
