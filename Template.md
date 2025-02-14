@@ -158,7 +158,7 @@ function template(data){
     	li.textContent = `${obj.item}: ${obj.price} kr.`;
     	return li;
     });
-    ulNode.append(...nodes) // Bætum li við ul með append og spread syntax.
+    ulNode.append(...nodes) // Bætum li við ul með append og spread syntax (turns array into a list of arguments)
     return ulNode;
 }
 let tmpl = template(data.products);
