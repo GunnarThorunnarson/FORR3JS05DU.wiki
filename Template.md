@@ -83,9 +83,7 @@ let showHeading = true;
 
 // Template
 let markup = `
-    ${showHeading ? '<h1>Awesome Wizards</h1>' : ''}
-	<ul>${wizards.map( wizard => { return `<li>${wizard}</li>`; } ).join('')}</ul>
-`;
+    ${showHeading ? '<h1>Awesome Wizards</h1>' : ''}<ul>${wizards.map( wizard => { return `<li>${wizard}</li>`; } ).join('')}</ul>`;
 
 // Render    
 document.body.innerHTML = markup;
