@@ -103,7 +103,7 @@ const person = {
     name: 'Gunnar',
     position: 'teacher',
     courses: ['JS', 'HTML', 'CSS']
-}
+};
 
 // Template
 const markup = `
@@ -135,7 +135,7 @@ const headingText = 'I am a heading!';
 // Template
 const container = document.createElement('div');
 const heading = document.createElement('h1');
-const content = document.createTextNode(headingText)
+const content = document.createTextNode(headingText);
 heading.append(content);
 container.append(heading);
 
@@ -160,7 +160,7 @@ function template(data){
     	li.textContent = `${obj.item}: ${obj.price} kr.`;
     	return li;
     });
-    ulNode.append(...nodes) // Bætum li við ul með append og spread syntax (turns array into a list of arguments)
+    ulNode.append(...nodes); // Bætum li við ul með append og spread syntax (turns array into a list of arguments)
     return ulNode;
 }
 let tmpl = template(data.products);
@@ -178,14 +178,14 @@ Hægt er að nota document fragments (sem eyðist eftir notkun) í stað þess a
 
 ```JavaScript
 // Data
-let fruits = ['Apple', 'Orange', 'Banana', 'Melon']
+let fruits = ['Apple', 'Orange', 'Banana', 'Melon'];
 
 // Template
 let fragment = new DocumentFragment() // document.createDocumentFragment();
 fruits.forEach(function (fruit) {
-  let li = document.createElement('li')
-  li.textContent = fruit
-  fragment.append(li)
+  let li = document.createElement('li');
+  li.textContent = fruit;
+  fragment.append(li);
 })
 
 // Render
