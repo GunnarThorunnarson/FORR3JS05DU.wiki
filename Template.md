@@ -8,7 +8,7 @@ Með state-based UI nálgun þurfum við þrjá hluti:
 1. Data object, þar sem við geymum gögnin okkar. Ath. gera skal ráð fyrir að gögnin geta breyst (dynamískt).
    ```JavaScript
    let data = {
-      listItems: [ 'Veterinarian', 'Beach Bum', 'Web Developer' ]
+      listItems: [ 'Veterinarian', 'Beach Bum', 'Web Developer' ];
    };
    ```
 1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Template er fall sem vinnur með gögn og skilar markup streng.
