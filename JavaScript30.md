@@ -3,7 +3,9 @@
 * Skilaðu á Innu html með CSS og JavaScript ásamt skýringum á virkni (efst í comments). 
 -->
 
-#### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
+### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
+
+Veldu þér dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 
 - Day  1: Drum kit  (keyCode, data attribute) 
 - Day  2: CSS + JS Clock (setInterval, CSS style)
@@ -36,5 +38,4 @@
 - Day 29: Countdown Clock (setInterval, Date, submit)
 - Day 30: Whack a mole game (textContent, setTimeout, click)
 
-> Veldu þér einn dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 
