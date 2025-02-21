@@ -19,9 +19,9 @@
 
 ### DOM vefgreinar  
 1. [JavaScript in the Browser: How the DOM and Events Work](https://www.freecodecamp.org/news/javascript-in-the-browser-dom-and-events/) 
+1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(mörg kóðasýnidæmi)_
 1. [Codeguage: HTML DOM](https://www.codeguage.com/courses/js/html-dom-introduction) _Basics, Nodes, Elements, Attributes, Selecting Elements_
 1. [javascript.info: DOM](https://javascript.info/document)
-1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(ýmis sýnidæmi)_
 
 
 <!--
