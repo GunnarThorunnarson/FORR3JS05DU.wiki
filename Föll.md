@@ -6,7 +6,6 @@
 1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 1. [rest vs spread](https://javascript.info/rest-parameters-spread)
-1. [Object methods, og `this`](https://javascript.info/object-methods)
 
 
 
