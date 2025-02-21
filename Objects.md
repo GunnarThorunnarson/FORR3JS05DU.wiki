@@ -1,5 +1,6 @@
 * [JavaScript Fundamentals: Object](https://javascript.info/object)
 * [Object references and copying](https://javascript.info/object-copy)
+* [Object methods, og `this`](https://javascript.info/object-methods)
 * [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
 
 <!--
