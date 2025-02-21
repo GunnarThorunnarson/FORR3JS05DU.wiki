@@ -3,7 +3,7 @@
 * Skilaðu á Innu html með CSS og JavaScript ásamt skýringum á virkni (efst í comments). 
 -->
 
-### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
+#### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
 Veldu þér dag og breyttu hegðun og útliti með DOM aðgerðum í JavaScript, frjáls útfærsla.
 
