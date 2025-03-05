@@ -1,3 +1,26 @@
+## Vikuáætlun  Vor 2025 (spönn 2)
+
+| Vika ........... | Þriðjudagar (2x50mín) | Miðvikuudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
+| --- | --- | --- | --- | --- |
+| 03.03-09.03 | x  | x | Datatypes | Functions |  
+| 10.03-16.03 | V1 | V1 | V1 | V1 |  
+| 17.03-23.03 | Objects | Class | V1 | **Próf 1**  |  
+| 24.03-30.03 |  Canvas  | Kvikun | leikjagerð | V2 |  
+| 31.03-06.04 |  V2 | V2 | V2 | V2 |  
+| 07.04-13.04 | DOM fyrirspurnir  | DOM meðhöndlun | Events | **Próf 2**  |  
+| 14.04-20.04 |  Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
+| 21.04-27.04 |  Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
+| 28.04-04.05 | Fetch | Template | _1.maí/frí_ | V3 |  
+| 05.05-11.05 | V3 | V3 | V3 | V3 |  
+| 12.05-18.05 | V3 | V3 | V3 | V3 |  
+| 19.05-25.05 | _Starfsdagur_ | x | x | x |  
+
+- 6 og 7 mars (spönn byrjar)
+- 1 maí (fimmtudagur)
+
+
+<!--
+
 ### Vikuáætlun  Vor 2025 (spönn 1)
 
 | Vika .............. | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
@@ -24,3 +47,4 @@
 - Verkefni 2: Tölvuleikur í Canvas (20%)
 - Próf 2: DOM og Events (15%)
 - Verkefni 3: Vefapp (35%)
+-->
