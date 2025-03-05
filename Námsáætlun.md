@@ -5,12 +5,12 @@
 | 03.03-09.03 | x  | x | Datatypes | Functions |  
 | 10.03-16.03 | V1 | V1 | V1 | V1 |  
 | 17.03-23.03 | Objects | Class | V1 | **Próf 1**  |  
-| 24.03-30.03 |  Canvas  | Kvikun | leikjagerð | V2 |  
-| 31.03-06.04 |  V2 | V2 | V2 | V2 |  
-| 07.04-13.04 | DOM fyrirspurnir  | DOM meðhöndlun | Events | **Próf 2**  |  
-| 14.04-20.04 |  Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
-| 21.04-27.04 |  Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
-| 28.04-04.05 | Fetch | Template | _1.maí/frí_ | V3 |  
+| 24.03-30.03 | Canvas  | Kvikun | leikjagerð | V2 |  
+| 31.03-06.04 | V2 | V2 | V2 | V2 |  
+| 07.04-13.04 | DOM fyrirspurnir  | DOM meðhöndlun | Events | Events |  
+| 14.04-20.04 | Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
+| 21.04-27.04 | Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
+| 28.04-04.05 | Fetch | Template | _1.maí/frí_ | **Próf 2**  |  
 | 05.05-11.05 | V3 | V3 | V3 | V3 |  
 | 12.05-18.05 | V3 | V3 | V3 | V3 |  
 | 19.05-25.05 | _Starfsdagur_ | x | x | x |  
