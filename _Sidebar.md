@@ -19,7 +19,7 @@
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 
-### 28.04-18.05
+### 28.04-16.05
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
 1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
