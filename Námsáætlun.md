@@ -15,7 +15,7 @@
 | 12.05-18.05 | V3 | V3 | V3 | V3 |  
 | 19.05-25.05 | _Starfsdagur_ | x | x | x |  
 
-- 6. mars (spönn byrjar)
+- 6 mars (spönn byrjar)
 - 1 maí (fimmtudagur)
 
 
