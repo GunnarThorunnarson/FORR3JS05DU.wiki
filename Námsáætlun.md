@@ -1,6 +1,6 @@
 ## Vikuáætlun  Vor 2025 (spönn 2)
 
-| Vika .............. | Þriðjudagar (2x50mín) | Miðvikuudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
+| Vika .............. | Þriðjudagar (2x50mín) | Miðvikudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
 | --- | --- | --- | --- | --- |
 | 03.03-09.03 | x  | x | Datatypes | Functions |  
 | 10.03-16.03 | V1 | V1 | V1 | V1 |  
