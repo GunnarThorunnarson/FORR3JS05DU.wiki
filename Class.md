@@ -9,7 +9,7 @@
 
 ---
 
-#### Prototype _(ítarefni, má sleppa)_
+#### Prototype _(ítarefni, sleppa)_
 
 1. [Prototype-based programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
 1. [Prototypal Inheritance: Visualized](https://dev.to/lydiahallie/javascript-visualized-prototypal-inheritance-47co)
