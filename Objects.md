@@ -2,7 +2,8 @@
 * [Object references and copying](https://javascript.info/object-copy)
 * [Object methods, og `this`](https://javascript.info/object-methods)
 * [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
-> [Map and Set](https://javascript.info/map-set)
+
+> [Map and Set](https://javascript.info/map-set) _ítarefni_
 
 <!--
 * [Host Objects (web apis)](https://developer.mozilla.org/en-US/docs/Web/API)
