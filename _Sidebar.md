@@ -22,7 +22,7 @@
 
 ### 28.04-16.05
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
-1. [Fetch](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
+1. [Asynchronous](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fetch)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 
 <!--
