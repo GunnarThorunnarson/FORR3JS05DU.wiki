@@ -5,7 +5,7 @@
 | 03.03-09.03 | x  | x | Datatypes | Functions |  
 | 10.03-16.03 | V1 | V1 | V1 | V1 |  
 | 17.03-23.03 | Objects | Class | V1 | **Próf 1**  |  
-| 24.03-30.03 | Canvas  | Kvikun | Leikjagerð | Pointer events |  
+| 24.03-30.03 | Canvas  | Kvikun | Leikjagerð | Stjórnun |  
 | 31.03-06.04 | V2 | V2 | V2 | V2 |  
 | 07.04-13.04 | DOM fyrirspurnir  | DOM meðhöndlun | Events | Events |  
 | 14.04-20.04 | Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
