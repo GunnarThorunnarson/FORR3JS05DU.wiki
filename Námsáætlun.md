@@ -10,7 +10,7 @@
 | 07.04-13.04 | DOM fyrirspurnir  | DOM meðhöndlun | Events | Events |  
 | 14.04-20.04 | Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
 | 21.04-27.04 | Páskafrí | Páskafrí | Páskafrí | Páskafrí |  
-| 28.04-04.05 | Fetch | Template | _1.maí/frí_ | **Próf 2**  |  
+| 28.04-04.05 | Asynchronous | Template | _1.maí/frí_ | **Próf 2**  |  
 | 05.05-11.05 | V3 | V3 | V3 | V3 |  
 | 12.05-18.05 | V3 | V3 | V3 | V3 |  
 | 19.05-25.05 | _Starfsdagur_ | x | x | x |  
