@@ -22,11 +22,12 @@
 1. [Mastering DOM manipulation](https://phuoc.ng/collection/html-dom/) _(kóðasýnidæmi)_
 
 ### Ítarefni
-1. [Codeguage: HTML DOM](https://www.codeguage.com/courses/js/html-dom-introduction) _Basics, Nodes, Elements, Attributes, Selecting Elements_
 1. [javascript.info: DOM](https://javascript.info/document)
 
 
 <!--
+1. [Codeguage: HTML DOM](https://www.codeguage.com/courses/js/html-dom-introduction) _Basics, Nodes, Elements, Attributes, Selecting Elements_
+
 1. Myndbönd
    1. [Selecting & Changing Website Elements (DOM manipulation)](https://www.youtube.com/watch?v=eaLKqoB9Fu0&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=1)
    1. [CSS styles in JavaScript (setting and getting) ](https://www.youtube.com/watch?v=z_mSgK-6pOQ&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=2)
