@@ -1,11 +1,11 @@
 #### Vefgreinar
 1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
-1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation, Mouse Events, Keyboard Events_
 1. [javascript.info: Introduction to Events](https://javascript.info/events) og [UI Events](https://javascript.info/event-details) _mouse og keyboard_
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
 
 
 <!--
+1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation, Mouse Events, Keyboard Events_
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
 1. [AddEventListener (myndband)](https://www.youtube.com/watch?v=F3odgpghXzY&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=4)
 1. [Using bind()](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e) og [myndband](https://www.youtube.com/watch?v=sxRnmKldiBs)
