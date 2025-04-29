@@ -2,8 +2,8 @@ Fetch er notað til að sækja gögn t.d. JSON skrá (local og yfir netið)  me�
 
 - [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)
 - [Async/await](https://javascript.info/async-await)
-- [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) (tutorial/myndband)
 - [Fetch með Async Await](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/fetch_async_await.md) (kóðasýnidæmi)
+- [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) (tutorial/myndband)
 
 <br>
 
