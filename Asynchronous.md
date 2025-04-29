@@ -6,6 +6,8 @@ Fetch er notað til að sækja gögn t.d. JSON skrá (local og yfir netið)  me�
 - [Fetch með Async Await](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/fetch_async_await.md) (kóðasýnidæmi)
 - [Fetch með .then](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/synidaemi.fetch_promise_json.html)  (kóðasýnidæmi)
 
+<br>
+
 > [Callbacks vs Promises vs Async/Await: The Ultimate Guide to Asynchronous Javascript](https://dev.to/shubhamtiwari909/callbacks-vs-promises-vs-asyncawait-the-ultimate-guide-to-asynchronous-javascript-1j5n)
 <!--
 1. [Að færa JSON gögn í fylki](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/nyttfylki.html)
