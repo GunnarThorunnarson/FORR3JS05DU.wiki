@@ -13,7 +13,6 @@ Með state-based UI nálgun þurfum við þrjá hluti:
 1. Template þ.e. hvernig viðmót (UI) á að líta út byggt á mismunandi stöðu gagna. Template er fall sem vinnur með gögn og skilar markup streng.
 1. Fall til að rendera template í DOM (html síðu).
 
-<br>
 
 Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY).
 
