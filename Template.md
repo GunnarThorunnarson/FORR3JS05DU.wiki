@@ -14,6 +14,7 @@ Með state-based UI nálgun þurfum við þrjá hluti:
 1. Fall til að rendera template í DOM (html síðu).
 
 <br>
+
 Sjá nánar [State based UI vs. manual DOM manipulation](https://gomakethings.com/state-based-ui-vs.-manual-dom-manipulation/) ásamt [kóðadæmi](https://codepen.io/cferdinandi/pen/yZgQyY).
 
 > Ítarefni: [How to create a state-based UI component](https://gomakethings.com/how-to-create-a-state-based-ui-component-with-vanilla-js/) 
