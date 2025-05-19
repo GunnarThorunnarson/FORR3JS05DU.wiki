@@ -22,11 +22,11 @@
 
 ### 28.04-16.05
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
-<!-- 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage) -->
 1. [Asynchronous](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Asynchronous)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 
 <!--
+1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage) 
 1. [SVG](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/SVG)
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Kvikun)
 1. [Símaskynjarar](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/S%C3%ADmaskynjarar) 
