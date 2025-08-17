@@ -8,6 +8,6 @@
 | 08.09-14.09 | Verkefni 2 | Verkefni 2  | Verkefni 2  | Verkefni 2 |  
 | 15.09-21.09 | DOM fyrirspurnir | DOM meðhöndlun | Template | _Námsmat_ |  
 | 22.09-28.09 | Events | Events | _Tækniskóladagur_ | **Próf 2** |  
-| 29.09-05.10 | Asynchronous | Verkefni 3  | Verkefni 3  | Verkefni 3 |  
+| 29.09-05.10 | Asynchronous & JSON | Verkefni 3 | Verkefni 3  | Verkefni 3 |  
 | 06.10-12.10 | Verkefni 3 | Verkefni 3  | Verkefni 3  | Verkefni 3 |  
 | 13.10-19.10 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
