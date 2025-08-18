@@ -2,7 +2,7 @@
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 * [Verkefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Verkefni)
 
-### 08.08-31.08
+### 18.08-29.08
 <!-- 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) -->
 1. [Datatypes](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Functions](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
