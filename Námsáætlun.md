@@ -2,7 +2,7 @@
 
 | Vika .............. | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
-| 08.08-24.08 | Datatypes  | Functions and scope | Function expression | Object methods, this |  
+| 18.08-24.08 | Datatypes  | Functions and scope | Function expression | Object methods, this |  
 | 25.08-31.08 | Class | Verkefni 1 | Verkefni 1 | **Próf 1** |  
 | 01.09-07.09 | Canvas | Kvikun | Leikjagerð | Stjórnun |  
 | 08.09-14.09 | Verkefni 2 | Verkefni 2  | Verkefni 2  | Verkefni 2 |  
