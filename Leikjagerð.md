@@ -21,10 +21,11 @@
 
 ---
 
+<!-- 
 ### Leikir (nemendur)
-<!-- - [V2024: Gyro símaleikur](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) -->
+- [V2024: Gyro símaleikur](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) 
 - [V2023: PacMan](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 - [H2023: PacMan](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
 
 > ath. þessir leikir eru með mismunandi útfærslur og ekki sömu kröfur 
-
+-->
