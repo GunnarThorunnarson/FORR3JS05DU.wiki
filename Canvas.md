@@ -27,9 +27,7 @@
 Sjá nánar [Halló heimur með JavaScript í HTML](https://javascript.info/hello-world)
 
 
----
-
-### Tutorials:  
+--- 
 
 1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&t=167) _myndband_
 1. [Drawing Elements](https://youtu.be/83L6B13ixQ0?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) _myndband_ (rectangles, lines, arcs/circles)
