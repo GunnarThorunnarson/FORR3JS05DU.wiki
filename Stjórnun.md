@@ -12,7 +12,7 @@
    
 ### Hnitin x og y
 
-[clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
+Samanburður: [clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81) _grein_
 
 ![Mynd](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/pageY_clientY_screenY.png)
 
