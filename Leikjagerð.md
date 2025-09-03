@@ -22,13 +22,13 @@
 ---
 
 
-### PacManLeikir (nemendur)
+### PacMan leikir (nemendur)
 
 
 - [H2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
 - [V2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
 
-> ath. þessir leikir eru með mismunandi útfærslur og ekki sömu kröfur 
+> ath. þessir leikir eru með mismunandi útfærslur og byggðir á mismunandi verkefnalýsingum.
 
 
 <!-- [V2024: Gyro símaleikur](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) -->
