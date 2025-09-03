@@ -1,7 +1,7 @@
 ### Lyklaborð
 
 - [Keyboard events](https://javascript.info/keyboard-events)
-- [Kóðasýnidæmi]()
+- [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/Lyklabord.html)
 - [Object handlers: handleEvent](https://javascript.info/introduction-browser-events#object-handlers-handleevent)
 
 ---
