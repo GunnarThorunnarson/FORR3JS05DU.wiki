@@ -2,6 +2,7 @@
 
 - [Keyboard events](https://javascript.info/keyboard-events)
 - [Kóðasýnidæmi]()
+- [Object handlers: handleEvent](https://javascript.info/introduction-browser-events#object-handlers-handleevent)
 
 ---
 
