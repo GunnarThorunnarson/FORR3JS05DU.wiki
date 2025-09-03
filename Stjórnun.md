@@ -14,7 +14,6 @@
 ---
    
 ### Hnitin x og y
-- Vefgrein, [clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
 
 ![Mynd](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/pageY_clientY_screenY.png)
 - The screenX Property	The Screen area
@@ -22,4 +21,4 @@
 - The pageX Property	The Page (Document)
 - The offsetX Property	The target Element (parent element), pointer’s position relative to the element that you interacted with.
 
-
+> [clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
