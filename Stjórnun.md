@@ -15,7 +15,7 @@ Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visuals
 
 ---
    
-### Hnitin x og y
+### Hnitin (x og y)
 
 ![Mynd](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/pageY_clientY_screenY.png)
 - The screenX Property	The Screen area
