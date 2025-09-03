@@ -10,7 +10,9 @@
 - [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
 - [Kóðasýnidæmi: Teikna með fingri](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/PointerEvents_1.html)
    
-#### Hnitin x og y
+### Hnitin x og y
+
+[clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
 
 ![Mynd](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/pageY_clientY_screenY.png)
 
@@ -19,5 +21,4 @@
 - The pageX Property	The Page (Document)
 - The offsetX Property	The target Element (parent element), pointer’s position relative to the element that you interacted with.
 
-[clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
 
