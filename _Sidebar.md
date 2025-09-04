@@ -14,6 +14,7 @@
 ### 01.09-14.09
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
+1. [Stjórnun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Stj%C3%B3rnun)
 
 ### 15.09-28.09
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
