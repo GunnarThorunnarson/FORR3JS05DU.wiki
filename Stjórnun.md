@@ -2,7 +2,7 @@
 
 - [Keyboard events](https://javascript.info/keyboard-events)
 - [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Code/Lyklabord)
-- [Object handlers: handleEvent](https://javascript.info/introduction-browser-events#object-handlers-handleevent)
+<!-- - [Object handlers: handleEvent](https://javascript.info/introduction-browser-events#object-handlers-handleevent) -->
 
 ---
 
