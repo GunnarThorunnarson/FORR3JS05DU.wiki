@@ -20,11 +20,12 @@
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
-<!-- 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30) -->
-
-### 29.09-12.10
 1. [Asynchronous](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Asynchronous)
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
+
+<!-- 1. [JS30](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30) -->
+
+
 
 <!--
 1. [Web Storage](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Web-Storage) 
