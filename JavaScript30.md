@@ -1,6 +1,6 @@
 ## Æfingaverkefni (tutorials) í DOM og Events 
 
-Veldu þér valda daga til að fylgja eftir. Prófaðu svo að breyta aðeins hegðun og útliti með DOM og Events aðgerðum í JavaScript (frjáls útfærsla).
+Veldu þér valda daga til að fylgja eftir. Prófaðu svo að breyta aðeins hegðun og útliti með DOM aðgerðum og Events í JavaScript (frjáls útfærsla).
 
 ### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
