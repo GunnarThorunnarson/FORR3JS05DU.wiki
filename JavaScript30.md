@@ -2,7 +2,7 @@
 
 Veldu þér valda daga til að fylgja eftir. Prófaðu svo að breyta aðeins hegðun og útliti með DOM aðgerðum í JavaScript (frjáls útfærsla).
 
-#### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
+### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
 
 - Day  1: Drum kit  (keyCode, data attribute) 
