@@ -2,6 +2,7 @@
 
 1. [JavaScript in the Browser: How the DOM and Events Work](https://www.freecodecamp.org/news/javascript-in-the-browser-dom-and-events/) 
 
+<br>
 
 ### DOM tré  
 
