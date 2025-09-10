@@ -5,8 +5,6 @@
 > _Ítarefni:_ [javascript.info: DOM](https://javascript.info/document)
 
 
----
-
 ### DOM tré  
 
 1. [BOM](https://javascript.info/browser-environment)
