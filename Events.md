@@ -6,8 +6,6 @@
 <!-- 1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) -->
 <!-- 1. [UI Events](https://javascript.info/event-details) _Mouse, Keyboard, Pointer, Scrolling. -->
 <!-- 1. [Event loop](https://www.lydiahallie.com/blog/event-loop) -->
-
-
 <!--
 1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation, Mouse Events, Keyboard Events_
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
@@ -15,12 +13,15 @@
 1. [Using bind()](https://medium.com/@trekinbami/its-not-magic-using-bind-in-javascript-18834e95cd8e) og [myndband](https://www.youtube.com/watch?v=sxRnmKldiBs)
 -->
 
+---
+
 #### Kóðasýnidæmi
 1. [Samanburður á Event Listeners](https://codepen.io/gunnith/pen/YzdVjJr)
 1. [Event Listener (nánari útfærslur)](https://codepen.io/gunnith/pen/EKgoZy)
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
 1. [Event Delegation  (Event listener á parent element)](https://codepen.io/gunnith/pen/MyjQbm?editors=1010)
 
+---
 
 #### DOM & Events æfingaverkefni
 - [30 Day JS Coding Challenge](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
