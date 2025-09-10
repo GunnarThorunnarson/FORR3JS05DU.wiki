@@ -2,6 +2,8 @@
 
 [How the DOM and Events Work](https://www.freecodecamp.org/news/javascript-in-the-browser-dom-and-events/) 
 
+<br>
+
 ---
 
 ### DOM tré  
@@ -17,7 +19,6 @@
 ![DOM Tree](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/DOMTree.png)
 
 
-<br>
 
 > _Ítarefni:_ [javascript.info: DOM](https://javascript.info/document)
 
