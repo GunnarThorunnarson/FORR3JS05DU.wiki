@@ -1,6 +1,5 @@
 #### Vefgreinar
 1. [Introduction to Events](https://javascript.info/events) 
-1. [Object handlers](https://javascript.info/introduction-browser-events#object-handlers-handleevent)
 1. [Handling Events](https://eloquentjavascript.net/15_event.html)
 
 
