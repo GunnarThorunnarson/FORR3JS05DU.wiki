@@ -1,7 +1,10 @@
 #### Vefgreinar
-1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) 
-1. [javascript.info: Introduction to Events](https://javascript.info/events) og [UI Events](https://javascript.info/event-details) _mouse og keyboard_
-1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
+1. [Introduction to Events](https://javascript.info/events) 
+1. [Handling Events](https://eloquentjavascript.net/15_event.html)
+
+<!-- 1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) -->
+<!-- 1. [UI Events](https://javascript.info/event-details) _Mouse, Keyboard, Pointer, Scrolling. -->
+<!-- 1. [Event loop](https://www.lydiahallie.com/blog/event-loop) -->
 
 
 <!--
