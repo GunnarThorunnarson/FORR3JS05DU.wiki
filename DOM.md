@@ -3,6 +3,8 @@
 - [How the DOM and Events Work](https://www.freecodecamp.org/news/javascript-in-the-browser-dom-and-events/) _vefgrein_
 - [DOM tré](https://www.yout-ube.com/watch?v=BWVoPxob5DU&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=5) _myndband_
 
+> _Ítarefni:_ [javascript.info: DOM](https://javascript.info/document)
+
 ---
 
 ### DOM tré  
@@ -43,7 +45,6 @@ document.getElementsByName()			// live NodeList
 		
 <br>
 
-> _Ítarefni:_ [javascript.info: DOM](https://javascript.info/document)
 
 
 <!--
