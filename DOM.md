@@ -32,7 +32,6 @@
 	- live:    		Breytingar í DOM er uppfært sjálfvirkt og aðgengilegt í safni (e. collection).
 	- static:		Breytingar í DOM hefur ekki áhrif á innihald í safni.
 	- Öll HTMLCollections eru live
-- Ef þú villt ávallt ítra yfir uppfært DOM þá notar þú Live NodeList eða HTMLCollection. 
 
 
 ```JavaScript
