@@ -20,7 +20,7 @@
 
 ---
 
-#### NodeList og HTMLCollection
+### NodeList og HTMLCollection
 
 [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) (live and static) and [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
 
