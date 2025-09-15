@@ -19,6 +19,28 @@
 ![DOM Tree](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/DOMTree.png)
 
 
+#### NodeList og HTMLCollection
+
+- Bæði NodeList og HTMLCollection eru safn of nodes. 
+- NodeList getur innihaldið öll nodes (element, attribute, text, document, comment osfrv). 
+- HTMLCollection inniheldur aðeins HTML elements (tags)
+- Nodelist og HTMLCollection hafa mismunandi aðferðir sem hægt er að nota. Við getum td. ekki notað t.d. push/pop/splice/filter og fleiri array aðferðir þar sem þetta eru ekki fylki.
+- NodeList objects eru static eða live
+	- live:    		Breytingar í DOM er uppfært sjálfvirkt og aðgengilegt í safni (e. collection).
+	- static:		Breytingar í DOM hefur ekki áhrif á innihald í safni.
+	- Öll HTMLCollections eru live
+- Ef þú villt ávallt ítra yfir uppfært DOM þá notar þú Live NodeList eða HTMLCollection. 
+
+
+```JavaScript
+document.querySelectorAll()				// Static NodeList
+document.getElementsByTagName()			// HTMLCollection
+document.getElementsByClassName()		// HTMLCollection
+document.getElementsByName()			// live NodeList
+```			
+		
+
+
 
 > _Ítarefni:_ [javascript.info: DOM](https://javascript.info/document)
 
