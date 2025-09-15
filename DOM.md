@@ -4,10 +4,11 @@
 ---
 
 ### DOM tré  
+[myndbandsskýring](https://www.yout-ube.com/watch?v=BWVoPxob5DU&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=5)
 
 1. [BOM](https://javascript.info/browser-environment)
 1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
-1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties) og [myndbandsskýring](https://www.youtube.com/watch?v=BWVoPxob5DU&list=PLWKjhJtqVAbllLK6r2dnGjUVWB_cFNcuO&index=5): 
+1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties): 
    1. [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) _“abstract” class, serving as a base for DOM nodes. Provides common DOM node properties._
    1. [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) _base class for DOM elements (HTML, XML, SVG). Provides generic element methods._
    1. [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement) _basic class for all HTML elements. Provides common HTML element methods._
