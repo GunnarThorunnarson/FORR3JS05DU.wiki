@@ -42,6 +42,7 @@ document.getElementsByClassName()		// HTMLCollection
 document.getElementsByName()			// live NodeList
 ```			
 		
+<br>
 
 > _Ítarefni:_ [javascript.info: DOM](https://javascript.info/document)
 
