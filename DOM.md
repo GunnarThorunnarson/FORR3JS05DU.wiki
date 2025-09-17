@@ -37,10 +37,10 @@
 
 
 ```JavaScript
-document.querySelectorAll()				// Static NodeList
+document.querySelectorAll()			// Static NodeList
 document.getElementsByTagName()			// HTMLCollection
 document.getElementsByClassName()		// HTMLCollection
-document.getElementsByName()			// live NodeList
+
 ```			
 		
 <br>
