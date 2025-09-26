@@ -17,12 +17,11 @@
 
 ```JavaScript
 	
-	// JavaScript object
-	let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
+// JavaScript object
+let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
 
-	// breytum object í JSON streng. 
-	let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
-	// We cannot access the properties with dot notation (like christmasListStr.mike)
+// breytum object í JSON streng. 
+let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
 
 ```
 1. [JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
@@ -32,7 +31,6 @@
 // Breytum JSON string í JavaScript object
 let christmasListObj = JSON.parse(christmasListStr); 
 
-// Núna er þetta object
 console.log(christmasListObj.mike); // Book
 
 // To print a stringified object with formatting, add "null" and "4" as parameters:
