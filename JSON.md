@@ -20,22 +20,16 @@
 	// JavaScript object
 	let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
 
-	// breytum JS object í JSON streng. 
-	// We cannot access the properties with dot notation (like christmasListStr.mike)
+	// breytum object í JSON streng. 
 	let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
+	// We cannot access the properties with dot notation (like christmasListStr.mike)
 
-	// Skoðum object í console
-	console.log(christmasList);
-
-	// Skoðum JSON streng í console
-	console.log(christmasListStr);
 ```
 1. [JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
 ```JavaScript
-// Deserialize (JSON.parse) JSON String to object
 
-	// Let’s convert it to an JavaScript object
+	// Breytum JSON string í JavaScript object
 	let christmasListObj = JSON.parse(christmasListStr); 
 
 	// Now that it is an object, we use dot notation
