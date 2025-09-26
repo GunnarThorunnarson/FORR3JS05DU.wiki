@@ -17,10 +17,10 @@
 
 ```JavaScript
 	
-// JavaScript object
+// object
 let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
 
-// breytum object í JSON streng. 
+// breytum object í JSON string. 
 let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
 
 ```
@@ -28,7 +28,7 @@ let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason"
 
 ```JavaScript
 
-// Breytum JSON string í JavaScript object
+// Breytum JSON string í object
 let christmasListObj = JSON.parse(christmasListStr); 
 
 console.log(christmasListObj.mike); // Book
