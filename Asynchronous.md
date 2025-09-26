@@ -1,8 +1,8 @@
 Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) til að sækja gögn t.d. JSON skrá (local og yfir netið) með http request án þess að endurhlaða (reload) vefsíðunni. Með Asynchronous aðgerðum þá getur forritið haldið áfram að keyra á meðan beðið er eftir svari, og komið þannig í veg fyrir að það frjósi. fetch() aðferðin skilar Loforði (e. Promise), og er async/await almennt notuð til að meðhöndla þessar ósamstilltu aðgerðir og nálgast gögnin úr svarinu á snyrtilegri og læsilegri hátt, [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/async.html).
 
-> **Ath:** Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server eins og [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (extension í VSCode). <br>
+<br>
 
-
+**Ath:** Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server eins og [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (extension í VSCode). <br>
 
 
 1. [Promises](https://www.javascripttutorial.net/es6/javascript-promises/) _(vefgrein)_
