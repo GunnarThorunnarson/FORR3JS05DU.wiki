@@ -1,4 +1,4 @@
-Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) til að sækja gögn t.d. JSON skrá (local og yfir netið) með http request án þess að endurhlaða (reload) vefsíðunni. Með Asynchronous aðgerðum þá getur forritið haldið áfram að keyra á meðan beðið er eftir svari, og komið þannig í veg fyrir að það frjósi. fetch() aðferðin skilar Loforði (e. Promise), og er async/await almennt notuð til að meðhöndla þessar ósamstilltu aðgerðir og nálgast gögnin úr svarinu á snyrtilegri og læsilegri hátt.
+Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) til að sækja gögn t.d. JSON skrá (local og yfir netið) með http request án þess að endurhlaða (reload) vefsíðunni. Með Asynchronous aðgerðum þá getur forritið haldið áfram að keyra á meðan beðið er eftir svari, og komið þannig í veg fyrir að það frjósi. fetch() aðferðin skilar Loforði (e. Promise), og er async/await almennt notuð til að meðhöndla þessar ósamstilltu aðgerðir og nálgast gögnin úr svarinu á snyrtilegri og læsilegri hátt, [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/async.html).
 
 > **Ath:** Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server eins og [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (extension í VSCode). <br>
 
@@ -9,7 +9,7 @@ Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 1. [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)  _(vefgrein)_
 1. [Async/await](https://javascript.info/async-await)  _(vefgrein)_
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) (mynband tutorial)
-1. [Fetch með Async Await](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/async.html) (kóðasýnidæmi)
+1
 
 <br>
 
