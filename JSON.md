@@ -8,7 +8,6 @@
 * key verður að vera með tvöföldum gæsalöppum og vera strengur
 * value geta verið; string, numbers, boolean (true/false), array, object, null
 * JSON strengir verða að vera með tvöföldum gæsalöppum
-* JSON hefur ekki föll
 * Ekki er hægt að commenta í JSON skrá
 * JSON skráarsnið er með .json endingu
 
