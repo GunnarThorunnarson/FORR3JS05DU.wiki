@@ -15,15 +15,15 @@
 
 1. [JSON Stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify) (serialize) object to string
 
-```JavaScript
+  ```JavaScript
 	
-// object
-let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
+  // object
+  let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
 
-// breytum object í JSON string. 
-let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
+  // breytum object í JSON string. 
+  let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
 
-```
+  ```
 1. [JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse) (deserialize) string to object
 
 ```JavaScript
