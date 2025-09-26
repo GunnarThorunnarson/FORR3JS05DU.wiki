@@ -13,7 +13,7 @@
 
 ### Kóðasýnidæmi
 
-1. [JSON Stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify) (Serialize) Object to string
+1. [JSON Stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify) (serialize) object to string
 
 ```JavaScript
 	
@@ -24,7 +24,7 @@ let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
 let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
 
 ```
-1. [JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
+1. [JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse) (deserialize) string to object
 
 ```JavaScript
 
