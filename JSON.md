@@ -3,7 +3,7 @@
 1. [JSON Lint validator](https://jsonlint.com/) til að kanna villur.
 1. [Learn JSON in 10 Minutes  _youtube video_](yout-ube.com/watch?v=iiADhChRriM)
 
-#### Uppbygging
+### Uppbygging
 * key/value parasamband
 * key verður að vera með tvöföldum gæsalöppum og vera strengur
 * value geta verið; string, numbers, boolean (true/false), array, object, null
@@ -11,7 +11,7 @@
 * Ekki er hægt að commenta í JSON skrá
 * JSON skráarsnið er með .json endingu
 
-#### Kóðasýnidæmi
+### Kóðasýnidæmi
 
 1. [JSON Stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify) (Serialize) Object to string
 
