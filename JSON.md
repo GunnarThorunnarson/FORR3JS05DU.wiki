@@ -35,8 +35,8 @@
 	// Now that it is an object, we use dot notation
 	console.log(christmasListObj.mike); // Book
 
-       // To print a stringified object with formatting, add "null" and "4" as parameters:
-       console.log(JSON.stringify (christmasList, null, 4));
+        // To print a stringified object with formatting, add "null" and "4" as parameters:
+        console.log(JSON.stringify (christmasList, null, 4));
 ```
 <!--
 - [JSON og Stringify og Parse aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/1_JSON_stingify_parse.js)
