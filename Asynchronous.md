@@ -5,10 +5,11 @@ Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 
 
 1. [Promises](https://www.javascripttutorial.net/es6/javascript-promises/) _(vefgrein)_
-1. [Async/await](https://javascript.info/async-await)  _(vefgrein)_
+1. [Async/await](https://www.javascripttutorial.net/javascript-async-await/) _(vefgrein)_
 1. [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)  _(vefgrein)_
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) (myndband tutorial)
 
+<!-- https://javascript.info/async-await -->
 
 <br>
 
