@@ -16,23 +16,21 @@
 1. [JSON Stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify) (serialize) object to string
 
   ```JavaScript
-	
   // object
   let christmasList = {mike:"Book", jason:"sweater", chelsea:"iPad" }
 
   // breytum object í JSON string. 
   let christmasListStr = JSON.stringify(christmasList); // "{"mike":"Book","jason":"sweater","chels":"iPad"}"
-
   ```
 1. [JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse) (deserialize) string to object
 
 ```JavaScript
-
 // Breytum JSON string í object
 let christmasListObj = JSON.parse(christmasListStr); 
 
 console.log(christmasListObj.mike); // Book
 ```
+
 <!--
 - [JSON og Stringify og Parse aðferðir](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/1_JSON_stingify_parse.js)
 -->
