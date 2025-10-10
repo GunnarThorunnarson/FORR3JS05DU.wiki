@@ -1,4 +1,4 @@
-## Vikuáætlun  Haus 2025 
+## Vikuáætlun  Haust 2025 
 
 | Vika .............. | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
