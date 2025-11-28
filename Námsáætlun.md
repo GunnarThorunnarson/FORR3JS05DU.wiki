@@ -1,4 +1,4 @@
-## Vikuáætlun  Vor 2026 _í vinnslu_ 
+## Tímaáætlun  Vor 2026 _í vinnslu_ 
 
 <!-- 
 | Vika .............. | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur |
