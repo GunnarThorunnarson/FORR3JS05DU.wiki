@@ -1,4 +1,4 @@
-## Námsáætlun: Vor 2026 _drög_ 
+### Vor 2026 _drög_ 
 
 | Vika .............. | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
