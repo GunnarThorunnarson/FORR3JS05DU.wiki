@@ -2,7 +2,7 @@
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 * [Verkefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Verkefni)
 
-### 18.08-29.08
+### 05.01-18.01
 <!-- 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) -->
 1. [Datatypes](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Functions](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
@@ -11,12 +11,12 @@
 
 <!-- 1. [Array methods](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Array-methods) -->
 
-### 01.09-14.09
+### 19.01-01.02
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [Stjórnun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Stj%C3%B3rnun)
 
-### 15.09-28.09
+### 02.02-15.02
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [Template](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
