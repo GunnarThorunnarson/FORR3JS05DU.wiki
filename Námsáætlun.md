@@ -7,7 +7,7 @@
 | 19.01-25.01 | **Próf 1** | Canvas og kvikun | Leikjagerð | Stjórnun |  
 | 26.01-01.02 | Verkefni 2 | Verkefni 2 | Verkefni 2 | Verkefni 2 |  
 | 02.02-08.02 | DOM fyrirspurnir | DOM meðhöndlun | Template | Events |  
-| 09.02-15.02 | _námsmat_ | Events | Asynchronous & JSON  | æfingar |  
+| 09.02-15.02 | _námsmat_ | Events | Asynchronous & JSON  | Verkefni 3 |  
 | 16.02-22.02 | **Próf 2** | Verkefni 3 | _skólafundur_  | _vetrarfrí_ |  
 | 23.02-01.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _starfsþróunardagur_ |  
 | 02.03-08.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _námsmat_ |  
