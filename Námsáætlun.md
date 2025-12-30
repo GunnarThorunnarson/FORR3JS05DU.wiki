@@ -1,4 +1,4 @@
-### Vor 2026 _drög_ 
+### Vor 2026 _(drög)_ 
 
 | Vika .............. | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
