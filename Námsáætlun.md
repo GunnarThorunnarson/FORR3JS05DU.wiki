@@ -2,7 +2,7 @@
 
 | Vika .............. | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
-| 05.01-11.01 | Datatypes | Functions and scope | Function expression | æfingar |  
+| 05.01-11.01 | Datatypes | Functions and scope | Function expression | Verkefni 1 |  
 | 12.01-18.01 | Objects | Object methods, this | Class | Map & Set |  
 | 19.01-25.01 | **Próf 1** | Canvas og kvikun | Leikjagerð | Stjórnun |  
 | 26.01-01.02 | Verkefni 2 | Verkefni 2 | Verkefni 2 | Verkefni 2 |  
