@@ -1,15 +1,13 @@
-## Námsáætlun  Vor 2026 _í vinnslu_ 
+## Námsáætlun: Vor 2026 _drög_ 
 
-<!-- 
 | Vika .............. | Mánudagur | Þriðjudagur | Miðvikudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
-| 18.08-24.08 | Datatypes  | Functions and scope | Function expression | Objects |  
-| 25.08-31.08 | Object methods, this | Map and Set  | Class | Canvas  |  
-| 01.09-07.09 | Canvas (Kvikun) | Leikjagerð | Stjórnun | Verkefni 2  |  
-| 08.09-14.09 | Verkefni 2 | Verkefni 2  | Verkefni 2 | **Próf 1** |  
-| 15.09-21.09 | DOM fyrirspurnir | DOM meðhöndlun | Template | x |  
-| 22.09-28.09 | Events | DOM & Events æfingar | _Tækniskóladagur_ | Asynchronous & JSON  |  
-| 29.09-05.10 | Verkefni 3 | Verkefni 3 | Verkefni 3  | **Próf 2** |  
-| 06.10-12.10 | Verkefni 3 | Verkefni 3  | Verkefni 3  | Verkefni 3 |  
-| 13.10-19.10 | x | x | x | x |  
--->
+| 05.01-11.01 | Datatypes | Functions and scope | Function expression | æfingar |  
+| 12.01-18.01 | Objects | Object methods, this | Class | Map & Set |  
+| 19.01-25.01 | **Próf 1** | Canvas og kvikun | Leikjagerð | Stjórnun |  
+| 26.01-01.02 | Verkefni 2 | Verkefni 2 | Verkefni 2 | Verkefni 2 |  
+| 02.02-08.02 | DOM fyrirspurnir | DOM meðhöndlun | Template | Events |  
+| 09.02-15.02 | _námsmat_ | Events | Asynchronous & JSON  | æfingar |  
+| 16.02-22.02 | **Próf 2** | Verkefni 3 | _skólafundur_  | _vetrarfrí_ |  
+| 23.02-01.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _starfsþróunardagur_ |  
+| 02.03-08.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _námsmat_ |  
