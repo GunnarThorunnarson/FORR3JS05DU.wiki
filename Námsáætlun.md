@@ -11,3 +11,13 @@
 | 16.02-22.02 | **Próf 2** | Verkefni 3 | _skólafundur_  | _vetrarfrí_ |  
 | 23.02-01.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _starfsþróunardagur_ |  
 | 02.03-08.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _námsmat_ |  
+
+---
+
+<!--
+- Verkefni 1:  5% 
+- Verkefni 2: 20% 
+- Verkefni 3: 25%  
+- Próf 1: 25% (lykilmatsþáttur)
+- Próf 2: 25% (lykilmatsþáttur) 
+-->
