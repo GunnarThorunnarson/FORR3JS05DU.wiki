@@ -1,12 +1,12 @@
 
 
-1. [Yfirlit](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types)
-1. [Sýnidæmi](https://javascript.info/types)
+1. [Data types](https://javascript.info/types)
 1. [use strict](https://javascript.info/strict-mode)
 
 > [Kynning á JavaScript grunnatriðum](https://www.youtube.com/watch?v=W6NZfCO5SIk) (youtube)
 
 <!--
+1. [Yfirlit](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_structures_and_types)
 
 ---
 
