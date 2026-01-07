@@ -1,7 +1,6 @@
 
 1. [Basic Functions](https://javascript.info/function-basics) 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
-1. [Arrow Functions](https://javascript.info/arrow-functions-basics)
 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 1. [rest vs spread](https://javascript.info/rest-parameters-spread)
 
