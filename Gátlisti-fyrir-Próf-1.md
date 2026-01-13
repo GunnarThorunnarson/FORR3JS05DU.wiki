@@ -12,7 +12,7 @@ Efni og verkefni 1 á tímabilinu 05.01.26 - 18.01.26 er til prófs:
 - [ ] Scope (global, local, block, function)
 - [ ] Objects (complex data types), object methods, object references, this
 - [ ] Copying values vs. reference values 
-- [ ] Array and Array methods; forEach, push, pop, shift, unshift, splice, slice, indexOf, map, reduce, filter, some, find, sort, join
+- [ ] Array and Array methods; forEach, push, pop, shift, unshift, splice, slice, indexOf, map
 - [ ] Basic Data structures; Array of objects, nested objects
 - [ ] Rest parameters, spread
 - [ ] Map, Set
