@@ -9,7 +9,7 @@
 1. [Datatypes](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
 1. [Functions](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
-1. [Array methods](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Array-methods) 
+1. [Array](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Array-methods) 
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 
 
