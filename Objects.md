@@ -1,7 +1,7 @@
-* [JavaScript Fundamentals: Object](https://javascript.info/object)
-* [Object references and copying](https://javascript.info/object-copy)
-* [Object methods, og `this`](https://javascript.info/object-methods)
-* [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
+1. [JavaScript Fundamentals: Object](https://javascript.info/object)
+1. [Object references and copying](https://javascript.info/object-copy)
+1. [Object methods, og `this`](https://javascript.info/object-methods)
+1. [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
 
 <!--
 * [Host Objects (web apis)](https://developer.mozilla.org/en-US/docs/Web/API)
