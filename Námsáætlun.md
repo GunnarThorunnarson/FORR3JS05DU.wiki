@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 05.01-11.01 | Datatypes | Functions and scope | Function expression | Verkefni 1 |  
 | 12.01-18.01 | Objects | Object methods, this | Map & Set, Array | Class |  
-| 19.01-25.01 | **Próf 1** [gátlisti](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/G%C3%A1tlisti-fyrir-Pr%C3%B3f-1) | Canvas og kvikun | Leikjagerð | Stjórnun |  
+| 19.01-25.01 | **Próf 1**, sjá [gátlista](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/G%C3%A1tlisti-fyrir-Pr%C3%B3f-1) | Canvas og kvikun | Leikjagerð | Stjórnun |  
 | 26.01-01.02 | Verkefni 2 | Verkefni 2 | Verkefni 2 | Verkefni 2 |  
 | 02.02-08.02 | Verkefni 2 | DOM fyrirspurnir | DOM meðhöndlun | Template | 
 | 09.02-15.02 | _námsmat_ | Events | Asynchronous & JSON  | Modules |  
