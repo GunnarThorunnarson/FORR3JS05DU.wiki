@@ -1,5 +1,3 @@
-
-### Array
 1. [Array](https://www.javascripttutorial.net/javascript-array/) _(length, push, pop, shift, unshift, indexOf)_
 1. [JavaScript 30](https://javascript30.com/) _myndbönd_
    - Day 4:    Array Cardio Day 1 _(filter, map, sort, reduce) (23 mín)_
