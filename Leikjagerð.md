@@ -14,25 +14,9 @@
 - [Bouncing balls](https://mdn.github.io/learning-area/javascript/oojs/bouncing-balls/index-finished.html), [vefgrein](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object_building_practice) og [kóðaskrár](https://github.com/mdn/learning-area/tree/main/javascript/oojs/bouncing-balls)
 - [HTML5 Canvas and JavaScript Game Tutorial](https://www.youtube.com/watch?v=eI9idPTT0c4&list=PLpPnRKq7eNW16Wq1GQjQjpTo_E0taH0La&index=1&t=2879s&ab_channel=ChrisCourses) 
 
-> _Ítarefni:  [Franks laboratory](https://www.youtube.com/@Frankslaboratory/featured)_
 
 <!--
+- [Franks laboratory](https://www.youtube.com/@Frankslaboratory/featured)_
 - [Pacman (Chris)](https://www.youtube.com/watch?v=5IMXpp3rohQ&ab_channel=ChrisCourses) og [kóði](https://github.com/chriscourses/pacman) _með **tilemap**_
 - [Pacman (Adam)](https://www.youtube.com/watch?v=Tk48dQCdQ3E&ab_channel=CodingWithAdam) og [kóði](https://github.com/CodingWith-Adam/pacman) _með **tilemap**_
 -->
-
----
-
-<!--
-### PacMan leikir (nemendur)
-
-
-- [H2025]()
-- [H2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/H23V4/)
-- [V2023](https://gunnarthorunnarson.github.io/FORR3JS05DU/) 
-
-> ath. þessir leikir eru ekki með sömu verkefnalýsingu og með mismunandi útfærslur.
-
--->
-
-<!-- [V2024: Gyro símaleikur](https://gunnarthorunnarson.github.io/FORR3JS05DU/V24/V3/index.html) -->
