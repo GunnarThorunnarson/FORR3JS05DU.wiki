@@ -3,8 +3,9 @@
    1. [Collision Detection Between Circles](https://www.youtube.com/watch?v=rtBCVe3j_24) _myndband_ 
    1. [Collision (1-n)](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/Leikjagerd/collision_1-n.html) _kóðadæmi_
 
-
+<!--
 > _Ítarefni: [math-based movement](https://www.oreilly.com/library/view/html5-canvas/9781449308032/ch05.html)_
+-->
 
 <!-- 1. [Collision Detection Between Rectangles](https://www.youtube.com/watch?v=r0sy-Cr6WHY) _myndband_ -->
 
