@@ -18,6 +18,7 @@
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
 1. [Stjórnun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Stj%C3%B3rnun)
+1. [Git & GitHub](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/GitogGitHub)
 
 ### 02.02-15.02
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
