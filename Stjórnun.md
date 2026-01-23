@@ -20,8 +20,8 @@ Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visuals
 [clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
 
 ![Mynd](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/pageY_clientY_screenY.png)
-- The screenX Property	The Screen area
-- The clientX Property	The Window area
-- The pageX Property	The Page (Document)
-- The offsetX Property	The target Element (parent element), pointer’s position relative to the element that triggered the event.
+- The screenY Property	The Screen area
+- The clientY Property	The Window area
+- The pageY Property	The Page (Document)
+- The offsetY Property	The target Element (parent element), pointer’s position relative to the element that triggered the event.
 
