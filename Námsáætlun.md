@@ -12,7 +12,7 @@
 | 09.02-15.02 | _**Endurtektarpróf** (próf 1)_ | Events | Asynchronous & JSON  | Modules |  
 | 16.02-22.02 | **Próf 2** | Verkefni 3 | _skólafundur_ | _vetrarfrí_ |  
 | 23.02-01.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _starfsþróunardagur_ |  
-| 02.03-08.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _námsmat_ |  
+| 02.03-08.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _**Endurtektarpróf** (próf 2)_ |  
 
 ---
 
