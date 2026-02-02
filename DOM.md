@@ -27,9 +27,7 @@
 
 ### NodeList og HTMLCollection
 
-[NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) (live and static) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
-
-- Bæði NodeList og HTMLCollection eru safn of nodes. 
+- Bæði [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) (live and static) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection) eru safn of nodes. 
 - NodeList getur innihaldið öll nodes (element, attribute, text, document, comment osfrv). 
 - HTMLCollection inniheldur aðeins HTML elements (tags)
 - Nodelist og HTMLCollection hafa mismunandi aðferðir sem hægt er að nota. Við getum td. ekki notað t.d. push/pop/splice/filter og fleiri array aðferðir þar sem þetta eru ekki fylki.
