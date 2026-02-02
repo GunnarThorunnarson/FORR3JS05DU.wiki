@@ -13,15 +13,15 @@
 
 ### DOM tré  
 
-1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
-1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties): 
+1. [DOM og CSSOM tré](https://web.dev/critical-rendering-path-constructing-the-object-model/)
+1. DOM nodes og elements: 
+   ![DOM Tree](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/DOMTree.png)
    1. [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) _“abstract” class, serving as a base for DOM nodes. Provides common DOM node properties._
    1. [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) _base class for DOM elements (HTML, XML, SVG). Provides generic element methods._
    1. [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement) _basic class for all HTML elements. Provides common HTML element methods._
 
-<!--
-![DOM Tree](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/DOMTree.png)
--->
+
+<!-- yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties) -->
 
 ---
 
