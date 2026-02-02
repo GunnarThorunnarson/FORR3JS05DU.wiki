@@ -1,4 +1,6 @@
 #### Vefgreinar
+1. [Working with Events (með quiz)](https://www.javascripttutorial.net/javascript-dom/) _(Section 7 og 8)_
+
 1. [Introduction to Events](https://javascript.info/events) 
 1. [Handling Events](https://eloquentjavascript.net/15_event.html)
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
