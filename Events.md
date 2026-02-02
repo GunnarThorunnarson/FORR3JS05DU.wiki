@@ -1,12 +1,12 @@
 #### Vefgreinar
 1. [Section 7: Working with Events](https://www.javascripttutorial.net/javascript-dom/#:~:text=Section%207.%20Working%20with%20Events)
-1. [Introduction to Events](https://javascript.info/events) 
-1. [Handling Events](https://eloquentjavascript.net/15_event.html)
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
 
-<!-- 1. [Event API](https://developer.mozilla.org/en-US/docs/Web/API/Event) -->
-<!-- 1. [UI Events](https://javascript.info/event-details) _Mouse, Keyboard, Pointer, Scrolling. -->
-<!--  -->
+<!--
+1. [Introduction to Events](https://javascript.info/events) 
+1. [Handling Events](https://eloquentjavascript.net/15_event.html)
+-->
+
 <!--
 1. [Events](https://www.codeguage.com/courses/js/events-basics) _Basics, Event Objects, Event Propagation, Mouse Events, Keyboard Events_
 1. [Callback](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/callback.md)
