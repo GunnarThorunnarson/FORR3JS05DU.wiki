@@ -38,7 +38,7 @@
 
     ```JavaScript
     document.querySelectorAll()         // Static NodeList
-    document.getElementsByTagName()	// HTMLCollection
+    document.getElementsByTagName()	  // HTMLCollection
     document.getElementsByClassName()	// HTMLCollection
 
      ```			
