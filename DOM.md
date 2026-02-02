@@ -13,7 +13,7 @@
 ### DOM tré  
 
 
-1. [BOM](https://javascript.info/browser-environment)
+1. [Browser environment](https://javascript.info/browser-environment)
 1. [DOM and CSSOM trees](https://web.dev/critical-rendering-path-constructing-the-object-model/)
 1. Yfirlit yfir [DOM nodes og elements](https://javascript.info/basic-dom-node-properties): 
    1. [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) _“abstract” class, serving as a base for DOM nodes. Provides common DOM node properties._
