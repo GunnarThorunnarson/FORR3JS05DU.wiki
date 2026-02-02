@@ -1,7 +1,7 @@
 DOM stendur fyrir Document Object Model og er forritunarviðmót sem gerir okkur kleift að búa til, breyta eða fjarlægja stak (e. element) eins og html og texta úr skjalinu (vefsíðu). Venjulega bætum við eða fjarlægjum CSS klasa með JavaScript, við breytum ekki CSS reglum en það er líka mögulegt. 
 
 1. [Browser environment](https://javascript.info/browser-environment)
-1. [JavaScript DOM (með quiz)](https://www.javascripttutorial.net/javascript-dom/) 
+1. [JavaScript DOM (með quiz)](https://www.javascripttutorial.net/javascript-dom/) _(Section: 1 - 6)_
 
 <!-- 
 - [How the DOM and Events Work](https://www.freecodecamp.org/news/javascript-in-the-browser-dom-and-events/) _vefgrein_
