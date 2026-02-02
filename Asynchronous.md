@@ -1,3 +1,4 @@
+
 Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) til að sækja gögn t.d. JSON skrá með http request og asynchronous án þess að endurhlaða (reload) vefsíðunni. Með Asynchronous aðgerðum þá getur forritið haldið áfram að keyra á meðan beðið er eftir svari, og komið þannig í veg fyrir að það frjósi. fetch() aðferðin skilar Loforði (e. Promise), og er async/await almennt notuð til að meðhöndla þessar ósamstilltu aðgerðir og nálgast gögnin úr svarinu á snyrtilegri og læsilegri hátt, [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/async.html).
 
 
@@ -28,3 +29,8 @@ Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 - [Að birta JSON gögn með for lykkju](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/forlykkja.html)
 - [Fetching data from the server](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data). 
 -->
+
+---
+
+## Modules
+- [Modules (export, import)](https://www.javascripttutorial.net/#:~:text=an%20async%20generator.-,Section%2011.%20Modules,-Modules%20%E2%80%93%20learn%20how)
