@@ -23,6 +23,7 @@ Efni til prófs; DOM, EVENTS, Template, Asynchronous, JSON, Modules.
 1. [ ] Page Load Events: DOMContentLoaded, load, beforeunload, unload
 1. [ ] pointer events: pointerdown, pointermove, pointerup
 1. [ ] keyboard events: key vs code, keyup/keydown.
+1. [ ] mouse events: click, mousedown, mouseup
 1. [ ] Focus Events, hashchange Event
 
 #### Asynchronous, JSON, Modules
