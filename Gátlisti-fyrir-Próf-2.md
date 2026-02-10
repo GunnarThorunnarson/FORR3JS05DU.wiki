@@ -18,12 +18,10 @@ Efni til prófs; DOM, EVENTS, Template, Asynchronous, JSON.
 
 #### Events
 1. [ ] Event object (eigindi og aðferðir): .stopPropagation, .preventDefault, .target, .currentTarget, .type
-1. [ ] Event Handlers:  addEventListener (once, capture), removeEventListener, onclick (gamalt) 
+1. [ ] Event Handlers:  addEventListener (once, capture), removeEventListener, onclick (gamalt), Object Handlers 
 1. [ ] Event flow: bubbling and capturing (stop propagation)
-1. [ ] Object Handlers: handleEvent 
 1. [ ] Event delegation 
-1. [ ] .bind() vs eventhandler (this)
-1. [ ] eventloop and the stack
+1. [ ] Event Loop og stafli (stack)
 1. [ ] Page Load Events: DOMContentLoaded, load, beforeunload, unload
 1. [ ] pointer events: pointerdown, pointermove, pointerup
 1. [ ] keyboard events: key vs code, keyup/keydown.
