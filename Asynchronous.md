@@ -5,7 +5,6 @@ Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 **Ath:** Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server eins og [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (extension í VSCode). <br>
 
 
-1. [Promises](https://www.javascripttutorial.net/es6/javascript-promises/) _(vefgrein)_
 1. [Async/await](https://www.javascripttutorial.net/javascript-async-await/) _(vefgrein)_
 1. [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)  _(vefgrein)_
 1. [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) (myndband tutorial)
@@ -25,6 +24,7 @@ Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 -->
 
 <!-- 
+- [Promises](https://www.javascripttutorial.net/es6/javascript-promises/) _(vefgrein)_
 - [NodeJS](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server).
 - [Að birta JSON gögn með for lykkju](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/3_vinna_med_fylkimedobjectum(vinnsla)/forlykkja.html)
 - [Fetching data from the server](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data). 
