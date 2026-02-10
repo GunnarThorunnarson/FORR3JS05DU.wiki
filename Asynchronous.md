@@ -32,5 +32,7 @@ Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 
 ---
 
+<!-- 
 ## Modules
 - [Modules (export, import)](https://www.javascripttutorial.net/#:~:text=an%20async%20generator.-,Section%2011.%20Modules,-Modules%20%E2%80%93%20learn%20how)
+-->
