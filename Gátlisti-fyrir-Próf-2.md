@@ -1,5 +1,5 @@
 ### Gátlisti fyrir próf 2
-Efni til prófs; DOM, EVENTS, Template, Asynchronous, JSON, Modules.
+Efni til prófs; DOM, EVENTS, Template, Asynchronous, JSON.
 
 #### DOM 
 1. [ ] Skilja uppsetningu á Document Object Model (DOM) tré útfrá nodes (Node, Element, HTLMElement)
@@ -32,12 +32,12 @@ Efni til prófs; DOM, EVENTS, Template, Asynchronous, JSON, Modules.
 
 <!--  clientX/clientY -->
 
-#### Asynchronous, JSON, Modules
+#### Asynchronous, JSON
 1. [ ] promises
 1. [ ] .fetch og .then
 1. [ ] async/await 
 1. [ ] json uppbygging, .stringify, .parse
-1. [ ] Modules: import, export
+
 
 
    
