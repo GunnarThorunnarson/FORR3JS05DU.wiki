@@ -1,5 +1,7 @@
 #### Vefgreinar
+
 1. [Section 7: Working with Events](https://www.javascripttutorial.net/javascript-dom/#:~:text=Section%207.%20Working%20with%20Events)
+1. [Object handlers: handleEvent](https://javascript.info/introduction-browser-events#object-handlers-handleevent) 
 1. [Event loop](https://www.lydiahallie.com/blog/event-loop)
 
 <!--
