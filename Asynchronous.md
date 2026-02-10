@@ -12,8 +12,9 @@ Við getum notað [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 <!-- https://javascript.info/async-await -->
 
 <br>
-
+<!--
 > [Callbacks vs Promises vs Async/Await: The Ultimate Guide to Asynchronous Javascript](https://dev.to/shubhamtiwari909/callbacks-vs-promises-vs-asyncawait-the-ultimate-guide-to-asynchronous-javascript-1j5n)
+-->
 <!--
 - [Fetch með .then](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/2_SaekjaJSONYfirNetid/synidaemi.fetch_promise_json.html)  (kóðasýnidæmi)
 
