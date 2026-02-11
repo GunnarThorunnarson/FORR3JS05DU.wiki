@@ -35,11 +35,10 @@ data-* og .dataset
 
 -->
 
-#### Asynchronous, JSON
-1. [ ] promises
-1. [ ] .fetch og .then
-1. [ ] async/await 
+#### JSON, Asynchronous 
 1. [ ] json uppbygging, .stringify, .parse
+1. [ ] promises, async/await, .fetch, .then
+
 
 
 
