@@ -8,12 +8,13 @@ Efni til prófs; DOM, EVENTS, Template, Asynchronous, JSON.
 1. [ ] Traversing elements: .parentNode, .firstChild/.lastChild, .childNodes/.children, .nextSibling/.previouSibling
 1. [ ] Manipulating elements: .nodeValue, .textContent, innerText, .createElement, .innerHTML/.outerHTML, DocumentFragment
 1. [ ] Manipulationg elements: .append/.prepend, .after/.before, .insertAdjacentHTML, .remove 
-1. [ ] Attribute Nodes: .setAttributeNode, .getAttribute, .removeAttribute, .hasAttribute, data-* og .dataset 
+1. [ ] Attribute Nodes: .setAttributeNode, .getAttribute, .removeAttribute, .hasAttribute
 1. [ ] Manipulating styles (CSS): .className, .classList, .style, .getComputedStyle 
 1. [ ] NodeList (statc og live), HTMLCollection
 
 <!-- 
 .firstElementChild/.lastElementChild, .nextElementSibling/.previousElementSibling
+data-* og .dataset 
 -->
 
 #### Events
@@ -22,13 +23,17 @@ Efni til prófs; DOM, EVENTS, Template, Asynchronous, JSON.
 1. [ ] Event flow: bubbling and capturing (stop propagation)
 1. [ ] Event delegation 
 1. [ ] Event Loop og stafli (stack)
-1. [ ] Page Load Events: DOMContentLoaded, load, beforeunload, unload
 1. [ ] pointer events: pointerdown, pointermove, pointerup
 1. [ ] keyboard events: key vs code, keyup/keydown.
 1. [ ] mouse events: click, mousedown, mouseup
-1. [ ] Focus Events, hashchange Event
 
-<!--  clientX/clientY -->
+
+<!--  
+- clientX/clientY 
+- Focus Events, hashchange Event
+1. [ ] Page Load Events: DOMContentLoaded, load, beforeunload, unload
+
+-->
 
 #### Asynchronous, JSON
 1. [ ] promises
