@@ -12,7 +12,7 @@
 | 09.02-15.02 | _**Endurtökupróf** (próf 1)_ | Events | Asynchronous & JSON  | Æfingar |  
 | 16.02-22.02 | **Próf 2** ([gátlisti](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/G%C3%A1tlisti-fyrir-Pr%C3%B3f-2)) | Verkefni 3 | _skólafundur_ | _vetrarfrí_ |  
 | 23.02-01.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _starfsþróunardagur_ |  
-| 02.03-08.03 | Verkefni 3 | Verkefni 3 | Verkefni 3 | _námsmat_ |  
+| 02.03-08.03 | Verkefni 3 | Verkefni 3 | _**Endurtökupróf** (próf 2)_ | _námsmat_ |  
 
 ---
 
