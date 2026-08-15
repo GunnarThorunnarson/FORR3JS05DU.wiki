@@ -23,8 +23,3 @@
 1. [Event Listener (nánari útfærslur)](https://codepen.io/gunnith/pen/EKgoZy)
 1. [Event Capture, Propagation and Bubbling](https://codepen.io/gunnith/pen/dyRZpYv) og [myndband](https://www.youtube.com/watch?v=F1anRyL37lE)
 1. [Event Delegation  (Event listener á parent element)](https://codepen.io/gunnith/pen/MyjQbm?editors=1010)
-
-
-<!--
-> [Todo App From Start To Finish](https://codingthesmartway.com/building-a-vanilla-javascript-todo-app-from-start-to-finish-ep-1-introduction-project-setup/) _(5 myndbönd)_ 
--->
