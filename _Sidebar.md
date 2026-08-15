@@ -12,13 +12,13 @@
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
 1. [Leikjagerð](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
+1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [Stjórnun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Stj%C3%B3rnun)
-1. [Git & GitHub](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/GitogGitHub)
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [State-Based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/State%E2%80%90Based-UI)
-1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
 1. [Asynchronous](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Asynchronous)
+1. [Git & GitHub](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/GitogGitHub)
 
 <br>
 
