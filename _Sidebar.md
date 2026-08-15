@@ -18,7 +18,7 @@
 1. [State-Based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/State%E2%80%90Based-UI)
 1. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON)
 1. [Asynchronous](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Asynchronous)
-1. [Git & GitHub](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/GitogGitHub)
+1. [Git & GitHub](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Git-&-GitHub)
 
 <br>
 
