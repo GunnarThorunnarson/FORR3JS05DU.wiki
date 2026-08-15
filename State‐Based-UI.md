@@ -1,4 +1,3 @@
-## State Based UI 
 Þú notar JavaScript til að búa til DOM (HTML & CSS) byggt á núverandi gagnastöðu. Út frá gögnum þá á DOM að líta ákveðið út. Síðan er uppsetning (layout) uppfærð (render) í html.
 
 Með state-based UI nálgun þurfum við þrjá hluti:
