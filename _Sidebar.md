@@ -5,13 +5,13 @@
 -->
 
 <!-- 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) -->
-1. [Datatypes](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Gagnategundir)
+1. [Datatypes](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Data-types)
 1. [Functions](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/F%C3%B6ll)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Array, Map, Set](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Array) 
 1. [Class](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Class)
 1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. [Game development](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Leikjager%C3%B0)
+1. [Game development](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Game-development)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [Controls](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Stj%C3%B3rnun)
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
