@@ -45,7 +45,7 @@ DOM stendur fyrir Document Object Model og er forritunarviðmót sem gerir okkur
 ---
 
 
-#### Æfingaverkefni
+### Æfingaverkefni
 - [Simple Todo List](https://courses.webdevsimplified.com/view/courses/javascript-simplified-beginner/521736-Basic-DOM/1510717-43-Simple-Todo-List) _(myndband)_ 
 - [30 Day JS Coding Challenge](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JavaScript30)
 
