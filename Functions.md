@@ -3,9 +3,10 @@
 1. [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
 1. [rest vs spread](https://javascript.info/rest-parameters-spread)
 
+
 <!-- 
 
-1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd) -->
+1. [Scope: JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd) 
 1. [Function Definitions in JavaScript](https://mariusschulz.com/blog/function-definitions-in-javascript)
 
 - ítarefni [Understanding Higher-Order Functions](https://blog.bitsrc.io/understanding-higher-order-functions-in-javascript-75461803bad) og [EloquentJS](https://eloquentjavascript.net/05_higher_order.html)_
