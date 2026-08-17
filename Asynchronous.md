@@ -1,7 +1,7 @@
 
 Við getum notað [Fetch API](https://javascript.info/fetch) til að sækja gögn t.d. [JSON](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/JSON) skrá með http request og asynchronous án þess að endurhlaða (reload) vefsíðunni. Með Asynchronous aðgerðum þá getur forritið haldið áfram að keyra á meðan beðið er eftir svari, og komið þannig í veg fyrir að það frjósi. fetch() aðferðin skilar Loforði (e. Promise), og er async/await almennt notuð til að meðhöndla þessar ósamstilltu aðgerðir og nálgast gögnin úr svarinu á snyrtilegri og læsilegri hátt, [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Code/async.html).
 
-- [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) (myndband tutorial)
+- [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) 
 - [Callbacks vs Promises vs Async/Await: The Ultimate Guide to Asynchronous Javascript](https://dev.to/shubhamtiwari909/callbacks-vs-promises-vs-asyncawait-the-ultimate-guide-to-asynchronous-javascript-1j5n)
 
 <br>
