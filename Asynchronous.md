@@ -4,9 +4,11 @@ Við getum notað [Fetch API](https://javascript.info/fetch) til að sækja gög
 - [Day 6: AJAX Type Ahead (filter, fetch, callback, promise)](https://javascript30.com/) (myndband tutorial)
 - [Callbacks vs Promises vs Async/Await: The Ultimate Guide to Asynchronous Javascript](https://dev.to/shubhamtiwari909/callbacks-vs-promises-vs-asyncawait-the-ultimate-guide-to-asynchronous-javascript-1j5n)
 
+<br>
+
 **Ath:** Fetch sækir ekki JSON skrá í tölvunni þinni nema þú notar local server eins og [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (extension í VSCode). <br>
 
-<br>
+
 <!--
 1. [Async/await](https://www.javascripttutorial.net/javascript-async-await/) _(vefgrein)_
 1. [Fetch API](https://www.javascripttutorial.net/javascript-fetch-api/)  _(vefgrein)_
@@ -26,7 +28,6 @@ Við getum notað [Fetch API](https://javascript.info/fetch) til að sækja gög
 - [Fetching data from the server](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data). 
 -->
 
----
 
 <!-- 
 ## Modules
