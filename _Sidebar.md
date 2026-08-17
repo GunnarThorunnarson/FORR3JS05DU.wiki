@@ -17,7 +17,7 @@
 <!--
 * [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/N%C3%A1ms%C3%A1%C3%A6tlun)
 * [Verkefni](https://github.com/GunnarThorunnarson/FORR3JS05DU/tree/master/Verkefni)
-1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) -->
+1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) 
 1. [Fundamentals](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fundamentals)
 1. [Functions](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Functions)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
