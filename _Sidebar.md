@@ -5,7 +5,7 @@
 -->
 
 <!-- 1. [VSCode](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/VSCode) -->
-1. [Datatypes](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Data-types)
+1. [Fundamentals](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Fundamentals)
 1. [Functions](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Functions)
 1. [Objects](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Objects)
 1. [Array, Map, Set](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Array) 
