@@ -1,7 +1,6 @@
 
-
-1. [Data types](https://javascript.info/types)
-1. [use strict](https://javascript.info/strict-mode)
+1. [An introduction](https://javascript.info/getting-started)
+1. [Fundamentals](https://javascript.info/types). _geymum _
 
 <!--
 > [Kynning á JavaScript grunnatriðum](https://www.youtube.com/watch?v=W6NZfCO5SIk) (youtube)
