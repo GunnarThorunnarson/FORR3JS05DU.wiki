@@ -1,6 +1,6 @@
 
 1. [An introduction](https://javascript.info/getting-started)
-1. [Fundamentals](https://javascript.info/types). _geymum _
+1. [JavaScript Fundamentals](https://javascript.info/types)
 
 <!--
 > [Kynning á JavaScript grunnatriðum](https://www.youtube.com/watch?v=W6NZfCO5SIk) (youtube)
