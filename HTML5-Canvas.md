@@ -30,7 +30,7 @@ HTML5 <canvas> gerir okkur kleift að teikna og birta grafík á vefsíðu með 
 ```
 </details>
 
-#### Bjargir:
+### Bjargir:
 1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&t=167) _myndband_
 1. [Drawing Elements](https://youtu.be/83L6B13ixQ0?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) _myndband_ (rectangles, lines, arcs/circles)
 1. [Drawing shapes](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes) 
