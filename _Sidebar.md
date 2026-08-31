@@ -2,8 +2,7 @@
 
 
 
-1. [Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Canvas)
-1. [Game development](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Game-development)
+1. [HTML5 Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Game-development)
 1. [Events](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Events)
 1. [DOM](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/DOM)
 1. [State-Based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/State%E2%80%90Based-UI)
