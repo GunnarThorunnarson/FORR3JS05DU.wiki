@@ -6,6 +6,7 @@ HTML5 <canvas> gerir okkur kleift að teikna og birta grafík á vefsíðu með 
 <summary>Canvas kóðadæmi</summary>
 
 <br>
+
 ```HTML
 <!DOCTYPE html>
 <html>
@@ -28,7 +29,6 @@ HTML5 <canvas> gerir okkur kleift að teikna og birta grafík á vefsíðu með 
     </script>
 </body>
 </html>
-
 ```
 </details>
 
