@@ -30,7 +30,7 @@ HTML5 <canvas> gerir okkur kleift að teikna og birta grafík á vefsíðu með 
 </html>
 
 ```
-<details>
+</details>
 
 #### Bjargir:
 1. [Creating and resizing your Canvas](https://youtu.be/EO6OkltgudE?list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL&t=167) _myndband_
