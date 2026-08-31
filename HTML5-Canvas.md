@@ -1,5 +1,3 @@
-### HTML5 Canvas 
-
 HTML5 <canvas> gerir okkur kleift að teikna og birta grafík á vefsíðu með JavaScript. Við getum notað <canvas> til að búa til 2D-grafík, td. teikningar, myndir, leiki og gröf. Einnig er hægt að nota 3D-grafík með WebGL, sem gerir okkur kleift að búa til flóknari 3D-senur, leiki og gagnvirkt myndefni í vafranum.
 
 <details>
