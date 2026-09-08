@@ -1,7 +1,5 @@
 ## Æfingaverkefni (tutorials) í DOM og Events 
 
-Veldu þér áhugaverða daga til að fylgja eftir. 
-
 ### [30 Day Vanilla JS Coding Challenge](https://javascript30.com/) og [kóðaskrár](https://github.com/wesbos/JavaScript30):
 
 
