@@ -28,20 +28,36 @@ DOM stendur fyrir Document Object Model og er forritunarviðmót sem gerir okkur
 
 ### NodeList og HTMLCollection
 
-- Bæði [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) (live and static) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection) eru safn of nodes. 
+- Bæði [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList) (live and static) og [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection) eru safn (e. collection) af nodes. 
 - NodeList getur innihaldið öll nodes (element, attribute, text, document, comment osfrv). 
 - HTMLCollection inniheldur aðeins HTML elements (tags)
 - Nodelist og HTMLCollection hafa mismunandi aðferðir sem hægt er að nota. Við getum td. ekki notað t.d. push/pop/splice/filter og fleiri array aðferðir þar sem þetta eru ekki fylki.
 - NodeList objects eru static eða live
-	- live:    		Breytingar í DOM er uppfært sjálfvirkt og aðgengilegt í safni (e. collection).
-	- static:		Breytingar í DOM hefur ekki áhrif á innihald í safni.
+	- live:    		safn er uppfært ef það eru breytingar í DOM.
+	- static:		safn er **ekki** uppfært dýnamískt ef það eru breytingar í DOM.
 	- Öll HTMLCollections eru live
     ```JavaScript
     document.querySelectorAll()  // Static NodeList
     document.getElementsByTagName()  // HTMLCollection
     document.getElementsByClassName()  // HTMLCollection
     ```			
-		
+<details>
+<summary>Dæmi</summary>
+```HTML
+<main id="container">
+    <div></div>
+    <div></div>
+    <div></div>
+</main>
+```
+```JavaScript
+let list = document.querySelectorAll('div');	
+let newDiv = document.createElement('div');
+document.getElementById('container').appendChild(newDiv);
+console.log(list.length); // 3
+```
+</details>
+	
 ---
 
 
