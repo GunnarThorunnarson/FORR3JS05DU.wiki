@@ -1,4 +1,4 @@
-### Skriflegt próf (35%)
+## Skriflegt próf (35%)
 
 - Skriflegt próf í JavaScript verður á miðvikudaginn **23. september** kl: 14:35 - 16:15 í Hátíðarsalnum.
 - Prófið gildir **35%** og er lykilmatsþáttur (það þarf að ná lágmarkseinkunn 5.0 í prófinu til að standast próf, upptökupróf verður 13.10.26)
