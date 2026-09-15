@@ -45,17 +45,17 @@ DOM stendur fyrir Document Object Model og er forritunarviðmót sem gerir okkur
   <summary>Sýnidæmi: Static NodeList</summary>
 
   ```HTML
-<main id="container">
-    <div></div>
-    <div></div>
-    <div></div>
-</main>
+  <main id="container">
+      <div></div>
+      <div></div>
+      <div></div>
+  </main>
   ```
   ```JavaScript
-let list = document.querySelectorAll('div');	
-let newDiv = document.createElement('div');
-document.getElementById('container').appendChild(newDiv);
-console.log(list.length); // 3
+  let list = document.querySelectorAll('div');	
+  let newDiv = document.createElement('div');
+  document.getElementById('container').appendChild(newDiv);
+  console.log(list.length); // 3
   ```
   </details>
 	
