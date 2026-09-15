@@ -1,4 +1,4 @@
-# Undirbúningur: Skriflegt próf 
+## Undirbúningur: 
 
 - Skriflegt próf í JavaScript verður á miðvikudaginn **23. september** kl: 14:35 - 16:15 í Hátíðarsalnum.
 - Prófið gildir **35%** og er lykilmatsþáttur (það þarf að ná lágmarkseinkunn 5.0 í prófinu til að standast próf, upptökupróf verður 13.10.26)
@@ -7,7 +7,6 @@
 - Prófað er úr **skilningi** á öllu efni áfangans skv. [kennsluáætlun í Canvas](https://canvas.tskoli.is/courses/1548/assignments/syllabus) á tímabilinu 17.08.26 - 20.09.26.
 - Það verður **ekki** prófað úr [HTML5 Canvas](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/HTML5-Canvas).
 
----
 
 ## Gátlisti (ekki tæmandi)
 
