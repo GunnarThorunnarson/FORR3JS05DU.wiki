@@ -52,8 +52,8 @@
 1. [ ] DOM Selectors: .querySelector, .querySelectorAll., .getElementById, .getElementsByName(), .getElementsByTagName, .getElementsByClassName
 1. [ ] CSS Selectors (notaðir með .querySelector/.querySelectorAll): [einfaldir](https://www.w3schools.com/cssref/css_selectors.php) og [samsettir](https://www.w3schools.com/cssref/css_ref_combinators.php)
 1. [ ] Traversing elements: .parentNode, .firstChild/.lastChild, .childNodes/.children, .nextSibling/.previouSibling
-1. [ ] Manipulating elements: .nodeValue, .textContent, innerText, .createElement, .innerHTML/.outerHTML, DocumentFragment
-1. [ ] Manipulationg elements: .append/.prepend, .after/.before,  .remove 
+1. [ ] Manipulating elements: .nodeValue, .textContent, innerText, .createElement, .innerHTML/.outerHTML, DocumentFragment, insertAdjacentHTML
+1. [ ] Manipulationg elements: .append/.prepend, .after/.before, .remove 
 1. [ ] Attribute Nodes: .setAttributeNode, .getAttribute, .removeAttribute, .hasAttribute, data-* og .dataset 
 1. [ ] Manipulating styles (CSS): .className, .classList, .style,
 
