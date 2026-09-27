@@ -6,6 +6,7 @@
 
 #### Stutta útskýringin með að nota VSCode og GitHub:
 
+1. búa til repo á Github
 1. ctrl +shift + p
 1. git:clone
 1. afrita slóð af github
