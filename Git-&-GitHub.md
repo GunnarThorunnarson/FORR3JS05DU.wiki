@@ -4,9 +4,8 @@
 
 ---
 
-#### Stutta útskýringin með að nota VSCode og GitHub:
+#### Stutta útskýringin með að nota VSCode og GitHub (búa til fyrst repo á Github):
 
-1. búa til repo á Github
 1. ctrl +shift + p
 1. git:clone
 1. afrita slóð af github
