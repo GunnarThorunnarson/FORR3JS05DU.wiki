@@ -1,10 +1,8 @@
 1. [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 1. [JSON Lint validator](https://jsonlint.com/) til að kanna villur.
 1. [Learn JSON in 10 Minutes  _youtube video_](yout-ube.com/watch?v=iiADhChRriM)
-
-<!-- 
 1. [JSON sýnidæmi](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/efnistok/1_JSON/2_JSON_EXAMPLES.json)
--->
+
 
 ### Uppbygging
 * key/value parasamband
